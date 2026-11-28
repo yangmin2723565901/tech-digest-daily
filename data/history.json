@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-28T18:38:07.703019",
+  "last_updated": "2026-11-28T23:59:18.259960",
   "sent_items": {
     "2d5494d6cc3072a8": {
       "date": "2026-10-29",
@@ -9630,6 +9630,51 @@
     "237b3857d1434ee7": {
       "date": "2026-11-28",
       "title": "Building The Wisp Family: Local Sub-30ms Code-Autocomplete Models Trained on One Mac",
+      "source": "devto"
+    },
+    "df1f915d7a9a2a3e": {
+      "date": "2026-11-28",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "source": "hackernews"
+    },
+    "6cd974416386243a": {
+      "date": "2026-11-28",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "source": "hackernews"
+    },
+    "0471e892b71b790a": {
+      "date": "2026-11-28",
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "source": "hackernews"
+    },
+    "49dd66cd5806d279": {
+      "date": "2026-11-28",
+      "title": "PocketBase has moved off GitHub",
+      "source": "hackernews"
+    },
+    "347e66e8164dbc68": {
+      "date": "2026-11-28",
+      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "source": "hackernews"
+    },
+    "445f422a704d1b70": {
+      "date": "2026-11-28",
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "source": "hackernews"
+    },
+    "764111be6c7e4384": {
+      "date": "2026-11-28",
+      "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
+      "source": "devto"
+    },
+    "fdd9715d84543e9d": {
+      "date": "2026-11-28",
+      "title": "Per My Last Email.",
+      "source": "devto"
+    },
+    "50299f8299fceff8": {
+      "date": "2026-11-28",
+      "title": "I'm an AI engineer in Egypt. Here's what I've actually built.",
       "source": "devto"
     }
   }
