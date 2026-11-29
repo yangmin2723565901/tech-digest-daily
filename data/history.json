@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T06:30:29.025015",
+  "last_updated": "2026-11-29T13:42:05.413315",
   "sent_items": {
     "dffa6111b0b1771a": {
       "date": "2026-10-30",
@@ -9405,6 +9405,106 @@
     "eb04afdfa90f4044": {
       "date": "2026-11-29",
       "title": "Back to Programming: One Year, Three Continents, and a Little Rust",
+      "source": "devto"
+    },
+    "a0b316801db54e38": {
+      "date": "2026-11-29",
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "source": "hackernews"
+    },
+    "914adc758fd7021b": {
+      "date": "2026-11-29",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "source": "hackernews"
+    },
+    "b2b0d1c40d36a9e6": {
+      "date": "2026-11-29",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "source": "hackernews"
+    },
+    "3c2af98f4acd5ed6": {
+      "date": "2026-11-29",
+      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "source": "hackernews"
+    },
+    "20fe8b50cff12be6": {
+      "date": "2026-11-29",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "source": "hackernews"
+    },
+    "656e0664c545837f": {
+      "date": "2026-11-29",
+      "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+      "source": "hackernews"
+    },
+    "b4309d2225dfd343": {
+      "date": "2026-11-29",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "source": "hackernews"
+    },
+    "db7912174b3fb33d": {
+      "date": "2026-11-29",
+      "title": "Disk Utility needs loving care and attention",
+      "source": "hackernews"
+    },
+    "9ae75ec39219d890": {
+      "date": "2026-11-29",
+      "title": "An exhaustive review of design tool hover areas",
+      "source": "hackernews"
+    },
+    "cb368831e1af9408": {
+      "date": "2026-11-29",
+      "title": "PostMount",
+      "source": "producthunt"
+    },
+    "beefe3e023c0b041": {
+      "date": "2026-11-29",
+      "title": "Nextcloud Office Desktop",
+      "source": "producthunt"
+    },
+    "82c4e51005f39c22": {
+      "date": "2026-11-29",
+      "title": "Rudimate",
+      "source": "producthunt"
+    },
+    "adf13b6386f08ad0": {
+      "date": "2026-11-29",
+      "title": "T-Scriptor for iPhone & iPad",
+      "source": "producthunt"
+    },
+    "3ff845b8a0dd4517": {
+      "date": "2026-11-29",
+      "title": "Aide",
+      "source": "producthunt"
+    },
+    "bc727c3bfe4e6e22": {
+      "date": "2026-11-29",
+      "title": "GLM-5.4",
+      "source": "producthunt"
+    },
+    "d4e408f348b92524": {
+      "date": "2026-11-29",
+      "title": "mellow",
+      "source": "producthunt"
+    },
+    "ee7ce57d4d479e12": {
+      "date": "2026-11-29",
+      "title": "Bobble.do",
+      "source": "producthunt"
+    },
+    "5c822cadb22e885e": {
+      "date": "2026-11-29",
+      "title": "Node can finally mask WebSocket frames without a native addon",
+      "source": "devto"
+    },
+    "8dad5d466a070080": {
+      "date": "2026-11-29",
+      "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
+      "source": "devto"
+    },
+    "af6cb4e16589d43e": {
+      "date": "2026-11-29",
+      "title": "Why I Moved Some of My Packages from Python to Rust",
       "source": "devto"
     }
   }
