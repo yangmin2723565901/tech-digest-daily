@@ -1,332 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-28T23:59:18.259960",
+  "last_updated": "2026-11-29T06:30:29.025015",
   "sent_items": {
-    "2d5494d6cc3072a8": {
-      "date": "2026-10-29",
-      "title": "A Health Update",
-      "source": "hackernews"
-    },
-    "4bfc59df4e197fd1": {
-      "date": "2026-10-29",
-      "title": "GitLab Security Incident: Attempted Exploitation of CVE-2026-97229",
-      "source": "hackernews"
-    },
-    "012821cdaf2eaff1": {
-      "date": "2026-10-29",
-      "title": "Qwenputer: A functioning, deterministic RISC-V CPU inside Qwen3.5",
-      "source": "hackernews"
-    },
-    "4f1b34fd00adec42": {
-      "date": "2026-10-29",
-      "title": "MicroZig to Adopt Strict No LLM / No AI Policy",
-      "source": "hackernews"
-    },
-    "3a389809e57a68f3": {
-      "date": "2026-10-29",
-      "title": "The first wired XR glasses powered by Android XR",
-      "source": "hackernews"
-    },
-    "ef710b0b1e03ca87": {
-      "date": "2026-10-29",
-      "title": "TONKO",
-      "source": "producthunt"
-    },
-    "829d497017752215": {
-      "date": "2026-10-29",
-      "title": "Are You a Python Developer or a Python Expert? 7 Tests I Failed Building 3 Desktop Apps",
-      "source": "devto"
-    },
-    "12ec7164d7c6b458": {
-      "date": "2026-10-29",
-      "title": "StackOverflow now gets fewer than 1000 questions a month",
-      "source": "hackernews"
-    },
-    "4bcd41c9cc83467d": {
-      "date": "2026-10-29",
-      "title": "OpenAI's agents talked to each other through the CPU Cache",
-      "source": "hackernews"
-    },
-    "754d2cea822a6fb4": {
-      "date": "2026-10-29",
-      "title": "A new faster algorithm to compute 64-bit signed floor division",
-      "source": "hackernews"
-    },
-    "c286b1a3c5d1591f": {
-      "date": "2026-10-29",
-      "title": "Cuba is skipping its November 1, 2026 clock change and staying on DST until 2027",
-      "source": "hackernews"
-    },
-    "7515036c8d982f91": {
-      "date": "2026-10-29",
-      "title": "Getting debug access on a Brother printer over Telnet",
-      "source": "hackernews"
-    },
-    "fd195faf2328a898": {
-      "date": "2026-10-29",
-      "title": "Forging a Microsoft Edge Full Chain with Logic Bugs Only",
-      "source": "hackernews"
-    },
-    "87c57687a0cf2edd": {
-      "date": "2026-10-29",
-      "title": "Notch Metrics",
-      "source": "producthunt"
-    },
-    "593fe56e2998cd18": {
-      "date": "2026-10-29",
-      "title": "AssemblyAI",
-      "source": "producthunt"
-    },
-    "12ac66b978985750": {
-      "date": "2026-10-29",
-      "title": "Enclave",
-      "source": "producthunt"
-    },
-    "db5f4bd850cba095": {
-      "date": "2026-10-29",
-      "title": "Radar",
-      "source": "producthunt"
-    },
-    "f6785983a199d09f": {
-      "date": "2026-10-29",
-      "title": "Arco",
-      "source": "producthunt"
-    },
-    "ab1737972e052087": {
-      "date": "2026-10-29",
-      "title": "Empacer",
-      "source": "producthunt"
-    },
-    "813684b27bf29b0d": {
-      "date": "2026-10-29",
-      "title": "Voxel51 Multimodal",
-      "source": "producthunt"
-    },
-    "552355b8b840bc2c": {
-      "date": "2026-10-29",
-      "title": "MAO",
-      "source": "producthunt"
-    },
-    "242a4ef30c7ff690": {
-      "date": "2026-10-29",
-      "title": "AI Engineering Is Easy. Do We Really Have to Change How We Work?",
-      "source": "devto"
-    },
-    "be2e89fab52df6ac": {
-      "date": "2026-10-29",
-      "title": "El Altar que Habla: A Día de los Muertos Ofrenda Built with Gemma 4",
-      "source": "devto"
-    },
-    "5becb035466cc405": {
-      "date": "2026-10-29",
-      "title": "Zero click, silent, remote Android DoS",
-      "source": "hackernews"
-    },
-    "44fb2b6837ef0c09": {
-      "date": "2026-10-29",
-      "title": "MiniLake Is a Local Databricks API Emulator with SQL, Delta Lake and Spark",
-      "source": "hackernews"
-    },
-    "80b48353c09efe56": {
-      "date": "2026-10-29",
-      "title": "Gemini 4 Carbon",
-      "source": "producthunt"
-    },
-    "51be7bb4b12a523a": {
-      "date": "2026-10-29",
-      "title": "Reset Alerts",
-      "source": "producthunt"
-    },
-    "ec8155ede7e63acd": {
-      "date": "2026-10-29",
-      "title": "Smart Jelly",
-      "source": "producthunt"
-    },
-    "8e2eb9abf945ce12": {
-      "date": "2026-10-29",
-      "title": "Floot in ChatGPT",
-      "source": "producthunt"
-    },
-    "51e0af3f7b8a5d8e": {
-      "date": "2026-10-29",
-      "title": "No Human Will Ever Write Code Better Than LLMs? Better at What?",
-      "source": "devto"
-    },
-    "f2b453ac868d1b18": {
-      "date": "2026-10-29",
-      "title": "Last Witness: an AI detective for a dead 1999 website, graded on its ghosts",
-      "source": "devto"
-    },
-    "dadd3c3edc521580": {
-      "date": "2026-10-29",
-      "title": "Ghost in the Shell: Can a Log File Hijack an AI?",
-      "source": "devto"
-    },
-    "6c6686c0a35727e0": {
-      "date": "2026-10-29",
-      "title": "milind-soni / OpenMausBot",
-      "source": "github"
-    },
-    "16f7fc85f764ecd5": {
-      "date": "2026-10-29",
-      "title": "CopilotKit / OpenBot",
-      "source": "github"
-    },
-    "92509c4f30bfa957": {
-      "date": "2026-10-29",
-      "title": "Donchitos / Claude-Code-Game-Studios",
-      "source": "github"
-    },
-    "aa6b452fb675c833": {
-      "date": "2026-10-29",
-      "title": "Mistral Large 4 (Le Chonk) is now Open Weight",
-      "source": "hackernews"
-    },
-    "eb8119bd32da6e22": {
-      "date": "2026-10-29",
-      "title": "Read the letter the FBI sent MLK to try to convince him to kill himself (2014)",
-      "source": "hackernews"
-    },
-    "15f5bd966043d9a8": {
-      "date": "2026-10-29",
-      "title": "Gemini 4 Carbon is the new #1 on the Artificial Analysis Intelligence Index v5",
-      "source": "hackernews"
-    },
-    "dc0da6be6fc27434": {
-      "date": "2026-10-29",
-      "title": "Chained PHP2Shell Exploit Roots 25 Servers, Including US Government Servers",
-      "source": "hackernews"
-    },
-    "0fbe2d6925856616": {
-      "date": "2026-10-29",
-      "title": "DoorDash is acquiring Instacart for $17B",
-      "source": "hackernews"
-    },
-    "c40fcb823ebd8eec": {
-      "date": "2026-10-29",
-      "title": "Finland investigate Google over destruction of 250k trees",
-      "source": "hackernews"
-    },
-    "b724f0052ce2f399": {
-      "date": "2026-10-29",
-      "title": "React.lazy, Suspense and the Hidden 300 ms Delay",
-      "source": "hackernews"
-    },
-    "067a29534590a6e9": {
-      "date": "2026-10-29",
-      "title": "Open Sound Connect – Control Sony Headphones from Your Mac",
-      "source": "hackernews"
-    },
-    "c48b1073e26931f7": {
-      "date": "2026-10-29",
-      "title": "Confetti",
-      "source": "producthunt"
-    },
-    "93f4e76d7d8b5c2f": {
-      "date": "2026-10-29",
-      "title": "IFTTT.ai",
-      "source": "producthunt"
-    },
-    "f74943086f734370": {
-      "date": "2026-10-29",
-      "title": "Intrascope 2.0",
-      "source": "producthunt"
-    },
-    "b8c0d4e70d165db2": {
-      "date": "2026-10-29",
-      "title": "AutoShelf 2.6",
-      "source": "producthunt"
-    },
-    "2013a0297268cea9": {
-      "date": "2026-10-29",
-      "title": "Flatbread",
-      "source": "producthunt"
-    },
-    "6f9d4d2f08e78c81": {
-      "date": "2026-10-29",
-      "title": "I Almost Paid ₹1,499 for Prime Video I Never Use. An Open-Source AI Model Caught It.",
-      "source": "devto"
-    },
-    "e7cea8aa70c1ec26": {
-      "date": "2026-10-29",
-      "title": "Every App Eventually Becomes a Dashboard. Please Make It Stop.",
-      "source": "devto"
-    },
-    "9ad783105dd6337b": {
-      "date": "2026-10-29",
-      "title": "I spent a year on dev, and I'm not happy about it...",
-      "source": "devto"
-    },
-    "a7718cf475e8d81b": {
-      "date": "2026-10-29",
-      "title": "Patrick Stewart has died",
-      "source": "hackernews"
-    },
-    "cc94df8ce96b8f40": {
-      "date": "2026-10-29",
-      "title": "H.264 Is Magic (2016)",
-      "source": "hackernews"
-    },
-    "fc4f9138596eb899": {
-      "date": "2026-10-29",
-      "title": "Alleged Chinese spy had 'close relationship' with Nvidia boss Jensen Huang",
-      "source": "hackernews"
-    },
-    "957c6cb5ea500f49": {
-      "date": "2026-10-29",
-      "title": "After 28 years walking across the globe, he's almost home",
-      "source": "hackernews"
-    },
-    "82bd546de98ec2a0": {
-      "date": "2026-10-29",
-      "title": "Show HN: Auto Dismiss Mac OS \"Allow <app> to find devices on local networks?\"",
-      "source": "hackernews"
-    },
-    "b74c4c0dae355615": {
-      "date": "2026-10-29",
-      "title": "The importance of communities around software",
-      "source": "hackernews"
-    },
-    "00b796d1076ac133": {
-      "date": "2026-10-29",
-      "title": "Duet is the future of chatbot interaction",
-      "source": "hackernews"
-    },
-    "44282d4bb9ce96ea": {
-      "date": "2026-10-29",
-      "title": "One reviewer per layer: splitting code review by the way code is read",
-      "source": "hackernews"
-    },
-    "8dbf09de29f44f6a": {
-      "date": "2026-10-29",
-      "title": "JIMMY",
-      "source": "producthunt"
-    },
-    "cffb170fc942fc52": {
-      "date": "2026-10-29",
-      "title": "StoreLocale",
-      "source": "producthunt"
-    },
-    "9bbb7ebbf5213d85": {
-      "date": "2026-10-29",
-      "title": "Yes, {} + [] = 0. No, JavaScript Isn’t Broken",
-      "source": "devto"
-    },
-    "ab3f416909f3ea51": {
-      "date": "2026-10-29",
-      "title": "💀I'm the last mail carrier in the land of the dead. An open-weight model writes all the mail.",
-      "source": "devto"
-    },
-    "3137e9d51d0fb542": {
-      "date": "2026-10-29",
-      "title": "Is Tech Actually Welcoming to Beginners, or Do We Just Say It Is?",
-      "source": "devto"
-    },
-    "a467c96d886a4818": {
-      "date": "2026-10-29",
-      "title": "Exorcist: a ghost hunter for your package.json",
-      "source": "devto"
-    },
     "dffa6111b0b1771a": {
       "date": "2026-10-30",
       "title": "Binance-hacker-1029 – $5.6B stolen from Binance",
@@ -9675,6 +9350,61 @@
     "50299f8299fceff8": {
       "date": "2026-11-28",
       "title": "I'm an AI engineer in Egypt. Here's what I've actually built.",
+      "source": "devto"
+    },
+    "046699d5377fbbf6": {
+      "date": "2026-11-29",
+      "title": "The importance of understanding what the fuck is going on",
+      "source": "hackernews"
+    },
+    "323e299e2a1cd4ea": {
+      "date": "2026-11-29",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "source": "hackernews"
+    },
+    "fe8efe20376f3db5": {
+      "date": "2026-11-29",
+      "title": "Optimizing Rustc's next trait solver",
+      "source": "hackernews"
+    },
+    "bea8d666256d76ae": {
+      "date": "2026-11-29",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "source": "hackernews"
+    },
+    "6e6bf811ac0e255c": {
+      "date": "2026-11-29",
+      "title": "The Rise of Low Precision Floating Point",
+      "source": "hackernews"
+    },
+    "f4fcd1ca20842430": {
+      "date": "2026-11-29",
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "source": "hackernews"
+    },
+    "f903181cdafb343b": {
+      "date": "2026-11-29",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "source": "hackernews"
+    },
+    "642ecc3b531ae116": {
+      "date": "2026-11-29",
+      "title": "Can AI agents maintain our software architecture documentation?",
+      "source": "devto"
+    },
+    "2f976c07e66eb59d": {
+      "date": "2026-11-29",
+      "title": "Your MCP tool is an API for an unreliable caller",
+      "source": "devto"
+    },
+    "d24cf7cdb90d4b1d": {
+      "date": "2026-11-29",
+      "title": "Build a Portfolio That Opens Doors and Launch It as a Website with AI.",
+      "source": "devto"
+    },
+    "eb04afdfa90f4044": {
+      "date": "2026-11-29",
+      "title": "Back to Programming: One Year, Three Continents, and a Little Rust",
       "source": "devto"
     }
   }
