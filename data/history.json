@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T13:42:05.413315",
+  "last_updated": "2026-11-29T15:50:09.601487",
   "sent_items": {
     "dffa6111b0b1771a": {
       "date": "2026-10-30",
@@ -9505,6 +9505,46 @@
     "af6cb4e16589d43e": {
       "date": "2026-11-29",
       "title": "Why I Moved Some of My Packages from Python to Rust",
+      "source": "devto"
+    },
+    "7ab61205debb3c03": {
+      "date": "2026-11-29",
+      "title": "Google account banned due to Gemini usage",
+      "source": "hackernews"
+    },
+    "8148c3dcc18f9fdf": {
+      "date": "2026-11-29",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "source": "hackernews"
+    },
+    "16d47e3eaa30a4f4": {
+      "date": "2026-11-29",
+      "title": "Your family should have a shared two-factor authentication code",
+      "source": "hackernews"
+    },
+    "cd11586c43073d6d": {
+      "date": "2026-11-29",
+      "title": "Voice Cursor",
+      "source": "producthunt"
+    },
+    "a9f703c06df23ec9": {
+      "date": "2026-11-29",
+      "title": "Yalqen Browser",
+      "source": "producthunt"
+    },
+    "436df540586f60df": {
+      "date": "2026-11-29",
+      "title": "DissNation",
+      "source": "producthunt"
+    },
+    "3dc084713f9ccabf": {
+      "date": "2026-11-29",
+      "title": "🐾 DEV Pet Corner #8: Show Us Your Pets!",
+      "source": "devto"
+    },
+    "87bd0ec62fe49d80": {
+      "date": "2026-11-29",
+      "title": "I planted 7 bugs in my Terraform for local LLMs to find. The best find was one I didn't plant.",
       "source": "devto"
     }
   }
