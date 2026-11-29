@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T15:50:09.601487",
+  "last_updated": "2026-11-29T22:24:30.870342",
   "sent_items": {
     "dffa6111b0b1771a": {
       "date": "2026-10-30",
@@ -9545,6 +9545,86 @@
     "87bd0ec62fe49d80": {
       "date": "2026-11-29",
       "title": "I planted 7 bugs in my Terraform for local LLMs to find. The best find was one I didn't plant.",
+      "source": "devto"
+    },
+    "0c0069559b9cb2f8": {
+      "date": "2026-11-29",
+      "title": "Why I can't sell you a €1 email inbox",
+      "source": "hackernews"
+    },
+    "391a8805ce46d4e1": {
+      "date": "2026-11-29",
+      "title": "If you want failover to work well, use it often",
+      "source": "hackernews"
+    },
+    "9a5961f7f12fd285": {
+      "date": "2026-11-29",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "source": "hackernews"
+    },
+    "3f44aef14997cbf3": {
+      "date": "2026-11-29",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "source": "hackernews"
+    },
+    "648ac0e95385574d": {
+      "date": "2026-11-29",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "source": "hackernews"
+    },
+    "08c29f83f3faab57": {
+      "date": "2026-11-29",
+      "title": "I Fucking Hate Snaps",
+      "source": "hackernews"
+    },
+    "4522925eae48c4e3": {
+      "date": "2026-11-29",
+      "title": "Microplastics in household dust",
+      "source": "hackernews"
+    },
+    "a640df61b0d8f27a": {
+      "date": "2026-11-29",
+      "title": "How the US Economy Works – an interactive map",
+      "source": "hackernews"
+    },
+    "0630ccfa5dadc9cb": {
+      "date": "2026-11-29",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "source": "hackernews"
+    },
+    "78ce8c3ef6e6767c": {
+      "date": "2026-11-29",
+      "title": "Pulldog",
+      "source": "producthunt"
+    },
+    "57e9f2243c27490f": {
+      "date": "2026-11-29",
+      "title": "🍲 Welcome to the OSS Potluck Party! 🎉",
+      "source": "devto"
+    },
+    "b4c10eee651dc093": {
+      "date": "2026-11-29",
+      "title": "I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly ",
+      "source": "devto"
+    },
+    "21cff4b3dc2fd2e6": {
+      "date": "2026-11-29",
+      "title": "No model grades the model. Then who grades the gate?",
+      "source": "devto"
+    },
+    "2e936e9b1f12221c": {
+      "date": "2026-11-29",
+      "title": "A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome",
+      "source": "devto"
+    },
+    "958c4c231e391193": {
+      "date": "2026-11-29",
+      "title": "C# 15 Unpacked: Collection Expressions Finally Take Arguments",
+      "source": "devto"
+    },
+    "a12538f01d65afe0": {
+      "date": "2026-11-29",
+      "title": "Day 95: An Empty List That Is True and an Empty List That Is Not",
       "source": "devto"
     }
   }
