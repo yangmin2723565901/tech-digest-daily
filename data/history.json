@@ -1,337 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T22:24:30.870342",
+  "last_updated": "2026-11-30T03:41:12.951719",
   "sent_items": {
-    "dffa6111b0b1771a": {
-      "date": "2026-10-30",
-      "title": "Binance-hacker-1029 – $5.6B stolen from Binance",
-      "source": "hackernews"
-    },
-    "2fcdf3e17e015973": {
-      "date": "2026-10-30",
-      "title": "We ran AI agent swarms in Minecraft and Mindustry",
-      "source": "hackernews"
-    },
-    "69b74bd69c4ba10d": {
-      "date": "2026-10-30",
-      "title": "A tiny world model running games on a Raspberry Pi Pico 2 W",
-      "source": "hackernews"
-    },
-    "fb2ad309a3ec13de": {
-      "date": "2026-10-30",
-      "title": "El Niño Is Flooding California's Coasts with the Highest Tides to Come",
-      "source": "hackernews"
-    },
-    "bd5a9342bd30a200": {
-      "date": "2026-10-30",
-      "title": "Proton goes all in on using AI",
-      "source": "hackernews"
-    },
-    "8e156b8007898f73": {
-      "date": "2026-10-30",
-      "title": "The Great American Rascal: Tom Sawyer at 150",
-      "source": "hackernews"
-    },
-    "842750ece1d95797": {
-      "date": "2026-10-30",
-      "title": "A Pig, the State, and War: Porco Rosso (Kurenai No Buta) (2014)",
-      "source": "hackernews"
-    },
-    "e9930f0c5d02c24d": {
-      "date": "2026-10-30",
-      "title": "Kin",
-      "source": "producthunt"
-    },
-    "e58642a94bbadda3": {
-      "date": "2026-10-30",
-      "title": "LLM Voice",
-      "source": "hackernews"
-    },
-    "6dedb8912dfde084": {
-      "date": "2026-10-30",
-      "title": "Herdr has released native app",
-      "source": "hackernews"
-    },
-    "5072f66bbfcd0cdf": {
-      "date": "2026-10-30",
-      "title": "Astroterm: A Planetarium for Your Terminal",
-      "source": "hackernews"
-    },
-    "83a4c2353bb96f67": {
-      "date": "2026-10-30",
-      "title": "Cuis: The Modern Smalltalk-80",
-      "source": "hackernews"
-    },
-    "5caa4b9a645a7f99": {
-      "date": "2026-10-30",
-      "title": "I'm so bad at billiards that I ended up in the hyperbolic plane [video]",
-      "source": "hackernews"
-    },
-    "cea9f393ecf17a8e": {
-      "date": "2026-10-30",
-      "title": "Polylane for ChatGPT",
-      "source": "producthunt"
-    },
-    "49cc78a3ba8afbb8": {
-      "date": "2026-10-30",
-      "title": "Suno MCP",
-      "source": "producthunt"
-    },
-    "d99024bef6d256b2": {
-      "date": "2026-10-30",
-      "title": "ilse",
-      "source": "producthunt"
-    },
-    "d3f7f4858414aaf3": {
-      "date": "2026-10-30",
-      "title": "Faylee",
-      "source": "producthunt"
-    },
-    "c6612a74272128f8": {
-      "date": "2026-10-30",
-      "title": "Teable Mobile",
-      "source": "producthunt"
-    },
-    "dbc4800c4f21d6e9": {
-      "date": "2026-10-30",
-      "title": "Kestrix",
-      "source": "producthunt"
-    },
-    "a2b1f0f82404f1aa": {
-      "date": "2026-10-30",
-      "title": "SparkBots AI (Powered by Jev)",
-      "source": "producthunt"
-    },
-    "9877c79aa9f759ba": {
-      "date": "2026-10-30",
-      "title": "Axonnic",
-      "source": "producthunt"
-    },
-    "c146b0b5fd83ec16": {
-      "date": "2026-10-30",
-      "title": "Norah Studio",
-      "source": "producthunt"
-    },
-    "1f48ba6852ba660a": {
-      "date": "2026-10-30",
-      "title": "Gilgamesh by Simon Armitage review – an ancient epic is brilliantly translated",
-      "source": "hackernews"
-    },
-    "f012b32a40ac6ac6": {
-      "date": "2026-10-30",
-      "title": "Artificial Analysis v5 and the benchmarker's dilemma",
-      "source": "hackernews"
-    },
-    "bed6c99eb6c9a31b": {
-      "date": "2026-10-30",
-      "title": "How Do You Take a Picture of a Black Hole?",
-      "source": "hackernews"
-    },
-    "65fee4c455e69881": {
-      "date": "2026-10-30",
-      "title": "Stop Using Default Node.js fetch() in Production Without These Two Fixes",
-      "source": "devto"
-    },
-    "8ea9b800facf6061": {
-      "date": "2026-10-30",
-      "title": "Giving AI Pain: The Architecture of Synthetic Scars & The Rapid-Regret Miner",
-      "source": "devto"
-    },
-    "98b1204915826ea1": {
-      "date": "2026-10-30",
-      "title": "A Message From Our Founder: On the Winding Down of LaaSy™",
-      "source": "devto"
-    },
-    "60d8caccff446b86": {
-      "date": "2026-10-30",
-      "title": "Deno 2.9's task cache turns a 4-second build into a 10-millisecond skip",
-      "source": "devto"
-    },
-    "60d0c02ed0466b48": {
-      "date": "2026-10-30",
-      "title": "Sixty Feet, Six Inches of October",
-      "source": "devto"
-    },
-    "ea97e2f9b3078078": {
-      "date": "2026-10-30",
-      "title": "anthropics / skills",
-      "source": "github"
-    },
-    "3e5bc6114122e8e4": {
-      "date": "2026-10-30",
-      "title": "lightpanda-io / browser",
-      "source": "github"
-    },
-    "48c3875fc77930f1": {
-      "date": "2026-10-30",
-      "title": "Backdoors in official Claude Code extensions",
-      "source": "hackernews"
-    },
-    "bb808c2ecd5f7719": {
-      "date": "2026-10-30",
-      "title": "Anthropic hacked to deliver remote access trojan",
-      "source": "hackernews"
-    },
-    "3c378952716949cb": {
-      "date": "2026-10-30",
-      "title": "elect.horse",
-      "source": "hackernews"
-    },
-    "3233413c4b34eb47": {
-      "date": "2026-10-30",
-      "title": "Azure's Weakest Link – Five Full Cross-Tenant Compromises",
-      "source": "hackernews"
-    },
-    "f012958e1f7271d4": {
-      "date": "2026-10-30",
-      "title": "Knocket AI",
-      "source": "producthunt"
-    },
-    "453a9c15e205fcdb": {
-      "date": "2026-10-30",
-      "title": "iSurge",
-      "source": "producthunt"
-    },
-    "9d1573f61ab4fb20": {
-      "date": "2026-10-30",
-      "title": "Nocto",
-      "source": "producthunt"
-    },
-    "203fa5edcb724033": {
-      "date": "2026-10-30",
-      "title": "A trojanized Claude Code extension plants an SSH backdoor: the 7-point audit for your machine",
-      "source": "devto"
-    },
-    "5957dd5482066c15": {
-      "date": "2026-10-30",
-      "title": "Undead Agent - My AI Agent Dies, Comes Back, and Tells Me What It Saw(Gemma + Ollama + Temporal)",
-      "source": "devto"
-    },
-    "23c31ba859c71680": {
-      "date": "2026-10-30",
-      "title": "sitesolide",
-      "source": "producthunt"
-    },
-    "f29a5734fb3e481a": {
-      "date": "2026-10-30",
-      "title": "Vaani Developer Platform",
-      "source": "producthunt"
-    },
-    "438450ae0a0c1c2f": {
-      "date": "2026-10-30",
-      "title": "StepGrab",
-      "source": "producthunt"
-    },
-    "6890dfa24a77946f": {
-      "date": "2026-10-30",
-      "title": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
-      "source": "hackernews"
-    },
-    "bb369b2281c04574": {
-      "date": "2026-10-30",
-      "title": "AI isn't replacing SREs, it's deskilling them",
-      "source": "hackernews"
-    },
-    "cf1c8e54dd8758a3": {
-      "date": "2026-10-30",
-      "title": "Northflank Breached",
-      "source": "hackernews"
-    },
-    "4877b7ec4c095a35": {
-      "date": "2026-10-30",
-      "title": "US tech stocks see sharp falls over AI cost fears",
-      "source": "hackernews"
-    },
-    "443d56e727047ad4": {
-      "date": "2026-10-30",
-      "title": "The federated code forge",
-      "source": "hackernews"
-    },
-    "2affa81707c44d53": {
-      "date": "2026-10-30",
-      "title": "A Working Nintendo in ~1GB of Qwen Weights",
-      "source": "hackernews"
-    },
-    "e2217cc19b6775cd": {
-      "date": "2026-10-30",
-      "title": "Florilegium: Procedural Flowers in LaTeX",
-      "source": "hackernews"
-    },
-    "84f4ee9eb7758130": {
-      "date": "2026-10-30",
-      "title": "Breaking the open web won't stop the bad bots",
-      "source": "hackernews"
-    },
-    "5ac2ceac13b03610": {
-      "date": "2026-10-30",
-      "title": "My favourite PowerMac is a Nintendo Wii",
-      "source": "hackernews"
-    },
-    "13fda1acbbe014f2": {
-      "date": "2026-10-30",
-      "title": "What was your win this week?",
-      "source": "devto"
-    },
-    "7a60e4ac0074b6fd": {
-      "date": "2026-10-30",
-      "title": "We Need to Talk About How Gross Modern Web Design Has Become (And How We Built an AI to Catch It)",
-      "source": "devto"
-    },
-    "1b804c6d56310d41": {
-      "date": "2026-10-30",
-      "title": "Four GPUs, One Quantization Ladder: Gemma 4 E2B From a 4 GB Laptop to an NVIDIA L4",
-      "source": "devto"
-    },
-    "436c987784d5d19c": {
-      "date": "2026-10-30",
-      "title": "My open source project is brand new and already has contributors. Here's what I did.",
-      "source": "devto"
-    },
-    "2fc9b6812d4a6a62": {
-      "date": "2026-10-30",
-      "title": "Ofrenda: Yaadon ka Diya — Virtual Remembrance Altar with Open-Weight AI",
-      "source": "devto"
-    },
-    "10a18708688361a4": {
-      "date": "2026-10-30",
-      "title": "Marigold /router - A Private Ofrenda for the Memories We Refuse to Lose",
-      "source": "devto"
-    },
-    "3c4fcd1ad94df96a": {
-      "date": "2026-10-30",
-      "title": "StereoLift Live",
-      "source": "producthunt"
-    },
-    "9bce1a72ebe67522": {
-      "date": "2026-10-30",
-      "title": "Bunny CDN Security Incident",
-      "source": "hackernews"
-    },
-    "73f21c7226074c60": {
-      "date": "2026-10-30",
-      "title": "Infinite Mac: BeOS",
-      "source": "hackernews"
-    },
-    "4ea8f3d9fc31e66e": {
-      "date": "2026-10-30",
-      "title": "Jules Verne's Lost Novel",
-      "source": "hackernews"
-    },
-    "43210f656321c508": {
-      "date": "2026-10-30",
-      "title": "Archive of our own (AO3) hacked",
-      "source": "hackernews"
-    },
-    "7285642267168694": {
-      "date": "2026-10-30",
-      "title": "MoE Offloading Isn’t Always Faster: I Tested 5 Models on a 16GB GPU",
-      "source": "devto"
-    },
-    "f50ca301be549d0a": {
-      "date": "2026-10-30",
-      "title": "I Built 101 Indian Monuments in the Browser Using Only Code (No 3D Models)",
-      "source": "devto"
-    },
     "3b58246047dd0bfe": {
       "date": "2026-10-31",
       "title": "The $6.3B Binance hack was pulled off in just 20 minutes",
@@ -9625,6 +9295,61 @@
     "a12538f01d65afe0": {
       "date": "2026-11-29",
       "title": "Day 95: An Empty List That Is True and an Empty List That Is Not",
+      "source": "devto"
+    },
+    "726cb17a94282561": {
+      "date": "2026-11-30",
+      "title": "Banned from Google?",
+      "source": "hackernews"
+    },
+    "46f4a8a1bb1e495e": {
+      "date": "2026-11-30",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "source": "hackernews"
+    },
+    "39ddf24b717da94f": {
+      "date": "2026-11-30",
+      "title": "Claude and I found a dwarf planet candidate",
+      "source": "hackernews"
+    },
+    "04048d64bc691229": {
+      "date": "2026-11-30",
+      "title": "Post-Quantum Encryption Adoption",
+      "source": "hackernews"
+    },
+    "36ed469d2d4e8172": {
+      "date": "2026-11-30",
+      "title": "Self-hosted software development factory",
+      "source": "hackernews"
+    },
+    "56047620beb78009": {
+      "date": "2026-11-30",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "source": "hackernews"
+    },
+    "4110d6929546353f": {
+      "date": "2026-11-30",
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "source": "hackernews"
+    },
+    "61294944bcec8a81": {
+      "date": "2026-11-30",
+      "title": "How to Brew Solar Powered Coffee",
+      "source": "hackernews"
+    },
+    "103858afdf4e900e": {
+      "date": "2026-11-30",
+      "title": "DeskVac",
+      "source": "producthunt"
+    },
+    "e02ac0a0191bf502": {
+      "date": "2026-11-30",
+      "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
+      "source": "devto"
+    },
+    "8380a778f3d0a992": {
+      "date": "2026-11-30",
+      "title": "BeeLadybug: born from a daydream",
       "source": "devto"
     }
   }
