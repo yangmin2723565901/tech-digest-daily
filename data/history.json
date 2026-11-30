@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T03:41:12.951719",
+  "last_updated": "2026-11-30T14:46:46.031628",
   "sent_items": {
     "3b58246047dd0bfe": {
       "date": "2026-10-31",
@@ -9350,6 +9350,126 @@
     "8380a778f3d0a992": {
       "date": "2026-11-30",
       "title": "BeeLadybug: born from a daydream",
+      "source": "devto"
+    },
+    "2ada430cf63704df": {
+      "date": "2026-11-30",
+      "title": "fastn",
+      "source": "producthunt"
+    },
+    "9f3474ac9e76b38d": {
+      "date": "2026-11-30",
+      "title": "Trophy 2.0",
+      "source": "producthunt"
+    },
+    "02a676a83fa6f5e6": {
+      "date": "2026-11-30",
+      "title": "nullfar",
+      "source": "producthunt"
+    },
+    "ddce92d7aaf807de": {
+      "date": "2026-11-30",
+      "title": "Stackpulse",
+      "source": "producthunt"
+    },
+    "cf54c72bb5f87bb0": {
+      "date": "2026-11-30",
+      "title": "not24get.me",
+      "source": "producthunt"
+    },
+    "3d3bafd9da32ccce": {
+      "date": "2026-11-30",
+      "title": "August Cyber",
+      "source": "producthunt"
+    },
+    "b1d367c4bb29e7b1": {
+      "date": "2026-11-30",
+      "title": "AdCtrl",
+      "source": "producthunt"
+    },
+    "7a5ad53b632b4dbd": {
+      "date": "2026-11-30",
+      "title": "Parallel AI for Google Ads",
+      "source": "producthunt"
+    },
+    "49ea31092dc4bd88": {
+      "date": "2026-11-30",
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "source": "hackernews"
+    },
+    "482595392a615ffb": {
+      "date": "2026-11-30",
+      "title": "Sudoku's Hidden Rule",
+      "source": "hackernews"
+    },
+    "e57e928bc3d250c3": {
+      "date": "2026-11-30",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "source": "hackernews"
+    },
+    "3cbb0093f4402b2d": {
+      "date": "2026-11-30",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "source": "hackernews"
+    },
+    "73868ef479b886e3": {
+      "date": "2026-11-30",
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "source": "hackernews"
+    },
+    "2cbe99a8401724ae": {
+      "date": "2026-11-30",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "source": "hackernews"
+    },
+    "13127ea593fad836": {
+      "date": "2026-11-30",
+      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+      "source": "hackernews"
+    },
+    "9df69e6cacc0f91a": {
+      "date": "2026-11-30",
+      "title": "Zen of Palm (2003) [pdf]",
+      "source": "hackernews"
+    },
+    "fe3de3b231b05270": {
+      "date": "2026-11-30",
+      "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+      "source": "hackernews"
+    },
+    "e100c2642280c986": {
+      "date": "2026-11-30",
+      "title": "Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance",
+      "source": "hackernews"
+    },
+    "d1ef801048399f88": {
+      "date": "2026-11-30",
+      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
+      "source": "devto"
+    },
+    "5bda4906946258f0": {
+      "date": "2026-11-30",
+      "title": "The Third Cup: Still Unfinished Things",
+      "source": "devto"
+    },
+    "590fe513b9601794": {
+      "date": "2026-11-30",
+      "title": "Meme Monday",
+      "source": "devto"
+    },
+    "76af65dfce97543b": {
+      "date": "2026-11-30",
+      "title": "How a Language Made Me Cry Before I Even Started Learning It",
+      "source": "devto"
+    },
+    "cd0f161f89b2c161": {
+      "date": "2026-11-30",
+      "title": "LiteLLM Rust vs Bifrost: Which AI Gateway Can Handle Production Traffic?",
+      "source": "devto"
+    },
+    "b7e942ef1c460646": {
+      "date": "2026-11-30",
+      "title": "Who Pages You When Your Incident Bot Breaks?",
       "source": "devto"
     }
   }
