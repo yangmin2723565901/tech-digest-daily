@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T14:46:46.031628",
+  "last_updated": "2026-11-30T16:02:11.242884",
   "sent_items": {
     "3b58246047dd0bfe": {
       "date": "2026-10-31",
@@ -9470,6 +9470,51 @@
     "b7e942ef1c460646": {
       "date": "2026-11-30",
       "title": "Who Pages You When Your Incident Bot Breaks?",
+      "source": "devto"
+    },
+    "fcbc80ea83a45a41": {
+      "date": "2026-11-30",
+      "title": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
+      "source": "hackernews"
+    },
+    "2e6250d568cae778": {
+      "date": "2026-11-30",
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "source": "hackernews"
+    },
+    "2ba30bc34fc0ab0f": {
+      "date": "2026-11-30",
+      "title": "Letter to a Junior Technical Writer",
+      "source": "hackernews"
+    },
+    "96380e985f093394": {
+      "date": "2026-11-30",
+      "title": "The TV Mahjong Game: Straight and to the Point",
+      "source": "hackernews"
+    },
+    "3ae71ca393be344d": {
+      "date": "2026-11-30",
+      "title": "Kogvio 2.0",
+      "source": "producthunt"
+    },
+    "df9f1c37e1cc5b28": {
+      "date": "2026-11-30",
+      "title": "Velocity CMS",
+      "source": "producthunt"
+    },
+    "1202ce4b94e00b94": {
+      "date": "2026-11-30",
+      "title": "🗓️ Monthly Dev Report: November 2026",
+      "source": "devto"
+    },
+    "56fadcec54b75c63": {
+      "date": "2026-11-30",
+      "title": "ModelDex Hit 200+ Visitors — Here’s What I Shipped From Your Comments (v1.3.0)",
+      "source": "devto"
+    },
+    "dadb40914481465a": {
+      "date": "2026-11-30",
+      "title": "Why I Switched from Linux Mint to Debian 13 🐧",
       "source": "devto"
     }
   }
