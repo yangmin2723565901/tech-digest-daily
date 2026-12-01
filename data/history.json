@@ -1,337 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T16:02:11.242884",
+  "last_updated": "2026-12-01T05:22:12.700401",
   "sent_items": {
-    "3b58246047dd0bfe": {
-      "date": "2026-10-31",
-      "title": "The $6.3B Binance hack was pulled off in just 20 minutes",
-      "source": "hackernews"
-    },
-    "34cf149ae95b35e2": {
-      "date": "2026-10-31",
-      "title": "Cloudflare Turnstile solver library (no headless browser required)",
-      "source": "hackernews"
-    },
-    "6cde81be67860e6c": {
-      "date": "2026-10-31",
-      "title": "Show HN: To Honor Sir Patrick Stewart, Enjoy the TNG Episode Guessing Game",
-      "source": "hackernews"
-    },
-    "33d5d01b26164d9c": {
-      "date": "2026-10-31",
-      "title": "fastbrowse",
-      "source": "producthunt"
-    },
-    "4db7ad93eded5b6c": {
-      "date": "2026-10-31",
-      "title": "👻 Ghostlet: While you’re away, the ghosts will play.",
-      "source": "devto"
-    },
-    "f332ba4aec30f4ee": {
-      "date": "2026-10-31",
-      "title": "The oldest ice disappears and the Stone Age emerges from it",
-      "source": "hackernews"
-    },
-    "68b6d22683537910": {
-      "date": "2026-10-31",
-      "title": "Longitudinal Changes InWearable-Captured PhysiologyBefore Sudden Cardiac Death",
-      "source": "hackernews"
-    },
-    "685e956eabf3db4d": {
-      "date": "2026-10-31",
-      "title": "Show HN: Samosa – Linter for Math Derivations",
-      "source": "hackernews"
-    },
-    "7f22b546870f4b51": {
-      "date": "2026-10-31",
-      "title": "ChainPoints",
-      "source": "producthunt"
-    },
-    "7150472d9770ad9c": {
-      "date": "2026-10-31",
-      "title": "SKI",
-      "source": "producthunt"
-    },
-    "08a5556c735dc0ad": {
-      "date": "2026-10-31",
-      "title": "Knucklebop",
-      "source": "producthunt"
-    },
-    "480c0115b83326c9": {
-      "date": "2026-10-31",
-      "title": "LumaFold: Screen Light",
-      "source": "producthunt"
-    },
-    "8c994da0aca74104": {
-      "date": "2026-10-31",
-      "title": "Pluto Door",
-      "source": "producthunt"
-    },
-    "68319c3c26e6044f": {
-      "date": "2026-10-31",
-      "title": "BaseTab AI",
-      "source": "producthunt"
-    },
-    "f67860b77320324d": {
-      "date": "2026-10-31",
-      "title": "AwaitIO",
-      "source": "producthunt"
-    },
-    "0afa8ca0049e7da2": {
-      "date": "2026-10-31",
-      "title": "AC Bridge",
-      "source": "producthunt"
-    },
-    "f84eeda43b45a888": {
-      "date": "2026-10-31",
-      "title": "Singularity News :: CCG",
-      "source": "devto"
-    },
-    "8c301acf4db362d2": {
-      "date": "2026-10-31",
-      "title": "How I Made Yet Another Project During a Global Teen Hackathon with Prizes",
-      "source": "devto"
-    },
-    "b3e7a611ca22b396": {
-      "date": "2026-10-31",
-      "title": "Neon Realtime vs Supabase Realtime",
-      "source": "devto"
-    },
-    "e2bb336db260d339": {
-      "date": "2026-10-31",
-      "title": "Same Evidence, Different Judgment? A Small Experiment on Implied Conclusions and Evidence Ordering",
-      "source": "devto"
-    },
-    "d9c2b9b5c4dbaf60": {
-      "date": "2026-10-31",
-      "title": "Switch Lowering in GCC",
-      "source": "hackernews"
-    },
-    "247117263a8df9b9": {
-      "date": "2026-10-31",
-      "title": "Show HN: Marelleo, an open-source story box I built for my kids using ESP32",
-      "source": "hackernews"
-    },
-    "cb0987e4c264f2fc": {
-      "date": "2026-10-31",
-      "title": "Digital Minimalism",
-      "source": "hackernews"
-    },
-    "57f4ab8c9a08bf11": {
-      "date": "2026-10-31",
-      "title": "Serbia just elected the world's brainiest parliament",
-      "source": "hackernews"
-    },
-    "98f717ecdc7df36f": {
-      "date": "2026-10-31",
-      "title": "Sneezecount (2018)",
-      "source": "hackernews"
-    },
-    "f42bbb68f63b7916": {
-      "date": "2026-10-31",
-      "title": "Seqora",
-      "source": "producthunt"
-    },
-    "e15a4d087f60aed2": {
-      "date": "2026-10-31",
-      "title": "telemetry.dev",
-      "source": "producthunt"
-    },
-    "867012374cd2fce6": {
-      "date": "2026-10-31",
-      "title": "Backenly",
-      "source": "producthunt"
-    },
-    "f3b3bea9a64f1143": {
-      "date": "2026-10-31",
-      "title": "Hemmed",
-      "source": "producthunt"
-    },
-    "ffcaeec27b6ce661": {
-      "date": "2026-10-31",
-      "title": "Agnos",
-      "source": "producthunt"
-    },
-    "b73417c7bd176133": {
-      "date": "2026-10-31",
-      "title": "Godwit",
-      "source": "producthunt"
-    },
-    "a00512190a16977d": {
-      "date": "2026-10-31",
-      "title": "I held a séance for 31 dead websites. The most honest ghost said \"that never made it into my HTML.\"",
-      "source": "devto"
-    },
-    "cf9827198cd4046b": {
-      "date": "2026-10-31",
-      "title": "We Took over ChatGPT Accounts",
-      "source": "hackernews"
-    },
-    "ab59995cacbb125b": {
-      "date": "2026-10-31",
-      "title": "Molly(Signal fork) has not been updated since 3 months and is vulnerable",
-      "source": "hackernews"
-    },
-    "d85c5059bd5b253b": {
-      "date": "2026-10-31",
-      "title": "AI, Lean, and the Future of Formal Verification, with Lean Creator Leo de Moura",
-      "source": "hackernews"
-    },
-    "878f89c2281bade8": {
-      "date": "2026-10-31",
-      "title": "Prospero: A new coding harness for a more civilized age",
-      "source": "hackernews"
-    },
-    "4e834c0937ec8f52": {
-      "date": "2026-10-31",
-      "title": "Simple circuits can create complex behaviors",
-      "source": "hackernews"
-    },
-    "35e5990d81fc01d4": {
-      "date": "2026-10-31",
-      "title": "Rewrite Everything in Java: Not Rust",
-      "source": "devto"
-    },
-    "05d76cea53edba09": {
-      "date": "2026-10-31",
-      "title": "Orkas-AI / Orkas",
-      "source": "github"
-    },
-    "c2f4cce08f408ce8": {
-      "date": "2026-10-31",
-      "title": "THU-MAIC / OpenMAIC",
-      "source": "github"
-    },
-    "7d8c130e960bb1d9": {
-      "date": "2026-10-31",
-      "title": "bregman-arie / devops-exercises",
-      "source": "github"
-    },
-    "b66db9609a1a862c": {
-      "date": "2026-10-31",
-      "title": "vorssaint / vorssaint-utils",
-      "source": "github"
-    },
-    "e4fb9747a1653f6f": {
-      "date": "2026-10-31",
-      "title": "Casio Watches of the 1980s",
-      "source": "hackernews"
-    },
-    "8a928e766aec2104": {
-      "date": "2026-10-31",
-      "title": "UK Green party drops longstanding opposition to nuclear power",
-      "source": "hackernews"
-    },
-    "a0daf673dc00a16e": {
-      "date": "2026-10-31",
-      "title": "Jepsen: ParticleDB 1.1.4",
-      "source": "hackernews"
-    },
-    "b5b4b27199f5503a": {
-      "date": "2026-10-31",
-      "title": "Reading and writing are less symmetric than you (probably) think",
-      "source": "hackernews"
-    },
-    "e5e77a37d5b41cc5": {
-      "date": "2026-10-31",
-      "title": "A/SIDE – Private photo sharing and encrypted messages",
-      "source": "hackernews"
-    },
-    "27a4dd43a0269f2f": {
-      "date": "2026-10-31",
-      "title": "Redox: Ring Buffers Project Summary",
-      "source": "hackernews"
-    },
-    "801007b7477aea9e": {
-      "date": "2026-10-31",
-      "title": "I post trained a model on Demoscenes",
-      "source": "hackernews"
-    },
-    "74c8d3d0fb37a271": {
-      "date": "2026-10-31",
-      "title": "GitHub Copilot Fusion",
-      "source": "producthunt"
-    },
-    "15335ba82abbb34e": {
-      "date": "2026-10-31",
-      "title": "A Two-Line Function Caught AI Collusion Better Than the AI Did",
-      "source": "devto"
-    },
-    "0e8b4c1c3fb0cc53": {
-      "date": "2026-10-31",
-      "title": "From One Chatbot to Five Agents: My AWS Agent Engineer Nanodegree",
-      "source": "devto"
-    },
-    "426a42ba1df915bc": {
-      "date": "2026-10-31",
-      "title": "GhostCache: Deleting the file didn't delete the secret",
-      "source": "devto"
-    },
-    "4583e78a9294295d": {
-      "date": "2026-10-31",
-      "title": "Debugging in the Agentic Era",
-      "source": "devto"
-    },
-    "91a61e61f66b745d": {
-      "date": "2026-10-31",
-      "title": "HackerTube: YouTube built from videos recommended by HN",
-      "source": "hackernews"
-    },
-    "b3d72d5cb2227022": {
-      "date": "2026-10-31",
-      "title": "TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8",
-      "source": "hackernews"
-    },
-    "33b5e989a5b1cab1": {
-      "date": "2026-10-31",
-      "title": "GPT-5.6 Sol can beat Factorio on peaceful mode",
-      "source": "hackernews"
-    },
-    "2cbb6a1e767a9766": {
-      "date": "2026-10-31",
-      "title": "It's the Memory Latency, Stupid",
-      "source": "hackernews"
-    },
-    "5859df24cbb5864d": {
-      "date": "2026-10-31",
-      "title": "The Duty of a Scholar",
-      "source": "hackernews"
-    },
-    "39acba9fb168b06a": {
-      "date": "2026-10-31",
-      "title": "Show HN: A language model that lives in a boot sector",
-      "source": "hackernews"
-    },
-    "4d55a245bc0002e4": {
-      "date": "2026-10-31",
-      "title": "Much Ado About None: Sentinel Values in Python",
-      "source": "hackernews"
-    },
-    "c2c721467d424f09": {
-      "date": "2026-10-31",
-      "title": "Show HN: NES Contra (1987) port (ASM –> C and then C –> WebAssembly)",
-      "source": "hackernews"
-    },
-    "a016056d4cef1767": {
-      "date": "2026-10-31",
-      "title": "I Retested My MoE Offloading Benchmarks. Some of My Conclusions Changed.",
-      "source": "devto"
-    },
-    "d62a128e6c0516ca": {
-      "date": "2026-10-31",
-      "title": "Every Codebase Has a '// DO NOT TOUCH' File. I Built an AI Necromancer to Summon the Ghost of the De",
-      "source": "devto"
-    },
-    "4735024eb46f129d": {
-      "date": "2026-10-31",
-      "title": "Desert Hours: Mapping When Transit Disappears With Amazon Location Service",
-      "source": "devto"
-    },
-    "0fc6e57614aaa444": {
-      "date": "2026-10-31",
-      "title": "Aoandon: Hearn's ghost stories in Japanese, retold at five JLPT levels",
-      "source": "devto"
-    },
     "5ee6c85034d7c99e": {
       "date": "2026-11-01",
       "title": "An Italian farmer found some unknown seeds in his attic and planted them",
@@ -9515,6 +9185,96 @@
     "dadb40914481465a": {
       "date": "2026-11-30",
       "title": "Why I Switched from Linux Mint to Debian 13 🐧",
+      "source": "devto"
+    },
+    "ee05ccb0cb31f21b": {
+      "date": "2026-12-01",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "source": "hackernews"
+    },
+    "6fe4d8f1e646b281": {
+      "date": "2026-12-01",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "source": "hackernews"
+    },
+    "98a009051d032f76": {
+      "date": "2026-12-01",
+      "title": "Best Buy will officially sell physical media in stores again",
+      "source": "hackernews"
+    },
+    "b5e5f9cdf7d82eb3": {
+      "date": "2026-12-01",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "source": "hackernews"
+    },
+    "a3cf768beb04b02a": {
+      "date": "2026-12-01",
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "source": "hackernews"
+    },
+    "6eed03434833293f": {
+      "date": "2026-12-01",
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "source": "hackernews"
+    },
+    "2e01e60a6be4d82f": {
+      "date": "2026-12-01",
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "source": "hackernews"
+    },
+    "73b8a7ea39752560": {
+      "date": "2026-12-01",
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "source": "hackernews"
+    },
+    "d5671b2584847e09": {
+      "date": "2026-12-01",
+      "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
+      "source": "hackernews"
+    },
+    "b11fcc8ece4abe51": {
+      "date": "2026-12-01",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "source": "hackernews"
+    },
+    "2053abf6a265f49c": {
+      "date": "2026-12-01",
+      "title": "HeyArlo",
+      "source": "producthunt"
+    },
+    "4099b7d7ceb1a826": {
+      "date": "2026-12-01",
+      "title": "Placeholder não é instrução: uma lição de UX no meu MVP",
+      "source": "devto"
+    },
+    "bc98f0b9f5018f84": {
+      "date": "2026-12-01",
+      "title": "2026 Developer Advent Calendars.",
+      "source": "devto"
+    },
+    "f07b71b69b0ae92a": {
+      "date": "2026-12-01",
+      "title": "What to do when users create multiple accounts to abuse your AI",
+      "source": "devto"
+    },
+    "af5c16b957191a98": {
+      "date": "2026-12-01",
+      "title": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?",
+      "source": "devto"
+    },
+    "993444833640d507": {
+      "date": "2026-12-01",
+      "title": "Should you split your agent's brain from its hands?",
+      "source": "devto"
+    },
+    "3d3a044859d719af": {
+      "date": "2026-12-01",
+      "title": "Dev Insights and Predictions and their Relevance",
+      "source": "devto"
+    },
+    "8d6dc08cb394bf45": {
+      "date": "2026-12-01",
+      "title": "What do you do when your side project stops being fun?",
       "source": "devto"
     }
   }
