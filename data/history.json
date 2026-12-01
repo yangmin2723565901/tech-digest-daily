@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-01T05:22:12.700401",
+  "last_updated": "2026-12-01T23:00:28.898277",
   "sent_items": {
     "5ee6c85034d7c99e": {
       "date": "2026-11-01",
@@ -9275,6 +9275,146 @@
     "8d6dc08cb394bf45": {
       "date": "2026-12-01",
       "title": "What do you do when your side project stops being fun?",
+      "source": "devto"
+    },
+    "bc06204c311bf28f": {
+      "date": "2026-12-01",
+      "title": "AWS Quick Docs, Sheets & Slides",
+      "source": "producthunt"
+    },
+    "9f7f3676ab818234": {
+      "date": "2026-12-01",
+      "title": "Obvious",
+      "source": "producthunt"
+    },
+    "439cce19a5479c5a": {
+      "date": "2026-12-01",
+      "title": "Bare Page",
+      "source": "producthunt"
+    },
+    "2bd70440e7273ccf": {
+      "date": "2026-12-01",
+      "title": "Besydr",
+      "source": "producthunt"
+    },
+    "be6775bd35524056": {
+      "date": "2026-12-01",
+      "title": "Reckon",
+      "source": "producthunt"
+    },
+    "0cff7215e622292e": {
+      "date": "2026-12-01",
+      "title": "Inba : Slack for Agents & Humans",
+      "source": "producthunt"
+    },
+    "e5ac93b8c12d03d6": {
+      "date": "2026-12-01",
+      "title": "Mistral Clipstral",
+      "source": "producthunt"
+    },
+    "cf3788d18b9d10c9": {
+      "date": "2026-12-01",
+      "title": "Rho Incorporation",
+      "source": "producthunt"
+    },
+    "8d05515c5ba37a78": {
+      "date": "2026-12-01",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "source": "hackernews"
+    },
+    "95e1018e60936654": {
+      "date": "2026-12-01",
+      "title": "Cryptopocalypse",
+      "source": "hackernews"
+    },
+    "82935bd2bc163df9": {
+      "date": "2026-12-01",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "source": "hackernews"
+    },
+    "506640075bc515c5": {
+      "date": "2026-12-01",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "source": "hackernews"
+    },
+    "4120e03c855e0740": {
+      "date": "2026-12-01",
+      "title": "Advent of Code 2026",
+      "source": "hackernews"
+    },
+    "21aab45e076fdb71": {
+      "date": "2026-12-01",
+      "title": "ATProto's private data protocol is now in beta",
+      "source": "hackernews"
+    },
+    "3ae6b34a79f6efbd": {
+      "date": "2026-12-01",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "source": "hackernews"
+    },
+    "bba757b95aa667f1": {
+      "date": "2026-12-01",
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "source": "hackernews"
+    },
+    "64735358d2a635d7": {
+      "date": "2026-12-01",
+      "title": "Unnatural Maths",
+      "source": "hackernews"
+    },
+    "39777dfa6e909275": {
+      "date": "2026-12-01",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "source": "hackernews"
+    },
+    "fb9dac6334de3165": {
+      "date": "2026-12-01",
+      "title": "I didn't know what a \"git forge\" was until last month",
+      "source": "devto"
+    },
+    "18b674b6dba3c1a3": {
+      "date": "2026-12-01",
+      "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
+      "source": "devto"
+    },
+    "0e196c95b49f6216": {
+      "date": "2026-12-01",
+      "title": "Trying My Hand at Writing WGSL Shaders",
+      "source": "devto"
+    },
+    "7c045687e0232ca8": {
+      "date": "2026-12-01",
+      "title": "The Third Cup: Where Do I Go From Here?",
+      "source": "devto"
+    },
+    "e9d9d708b002cbe6": {
+      "date": "2026-12-01",
+      "title": "TorchTPU Performance: Execution Modes, XProf and Pallas Kernels",
+      "source": "devto"
+    },
+    "75f9c6a7b533a2d1": {
+      "date": "2026-12-01",
+      "title": "Your Network Is Your Net Worth. Does It Actually Matter?",
+      "source": "devto"
+    },
+    "3af11dd17f88a0c1": {
+      "date": "2026-12-01",
+      "title": "Connect Claude Code or Codex to a Raspberry Pi Without Sharing Your Password",
+      "source": "devto"
+    },
+    "3c714a2c34633a7d": {
+      "date": "2026-12-01",
+      "title": "Sealing My Own Experiment",
+      "source": "devto"
+    },
+    "cb8ab9ee8a5a4822": {
+      "date": "2026-12-01",
+      "title": "[Antigravity in Action] Building a Fully Automated Dev Team with Google Antigravity Swarm: Playbook ",
+      "source": "devto"
+    },
+    "8653f3a0b93b819c": {
+      "date": "2026-12-01",
+      "title": "My nightly backup job had been green for months. I never restored it once.",
       "source": "devto"
     }
   }
