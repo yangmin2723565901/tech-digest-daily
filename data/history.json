@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-02T00:17:02.381870",
+  "last_updated": "2026-12-02T21:41:37.848133",
   "sent_items": {
     "67e4d2704683af56": {
       "date": "2026-11-02",
@@ -9131,6 +9131,146 @@
       "date": "2026-12-02",
       "title": "Xiaomi-Lens-0",
       "source": "producthunt"
+    },
+    "390ce2ccc54b80cd": {
+      "date": "2026-12-02",
+      "title": "What to Make of the NSA Advisory",
+      "source": "hackernews"
+    },
+    "fec0ae7a209f5fa0": {
+      "date": "2026-12-02",
+      "title": "The end of freelance web development",
+      "source": "hackernews"
+    },
+    "ad37e15b29a03791": {
+      "date": "2026-12-02",
+      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "source": "hackernews"
+    },
+    "f2bf0bab508d930b": {
+      "date": "2026-12-02",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "source": "hackernews"
+    },
+    "a72d3f2be6b38cca": {
+      "date": "2026-12-02",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "source": "hackernews"
+    },
+    "adf518f62dbb8aec": {
+      "date": "2026-12-02",
+      "title": "Zig gets improved float parser/formatter",
+      "source": "hackernews"
+    },
+    "14636c9bc3144887": {
+      "date": "2026-12-02",
+      "title": "Subminute CI",
+      "source": "hackernews"
+    },
+    "868f1a3d36a8e9ce": {
+      "date": "2026-12-02",
+      "title": "Truss: A programming language optimized for agent-written software",
+      "source": "hackernews"
+    },
+    "e0f6a8cba4e2ead1": {
+      "date": "2026-12-02",
+      "title": "AI Adoption Is an Org Design Problem",
+      "source": "hackernews"
+    },
+    "b28f2c653960e97e": {
+      "date": "2026-12-02",
+      "title": "OpenSSH Post-Quantum Cryptography",
+      "source": "hackernews"
+    },
+    "da1be9aaae5c8000": {
+      "date": "2026-12-02",
+      "title": "Wellows 2.0",
+      "source": "producthunt"
+    },
+    "04197ad25a74f696": {
+      "date": "2026-12-02",
+      "title": "REA Cloud",
+      "source": "producthunt"
+    },
+    "a6146ee529b31588": {
+      "date": "2026-12-02",
+      "title": "Atelier by Drippy",
+      "source": "producthunt"
+    },
+    "fa2eb64c9b55a8aa": {
+      "date": "2026-12-02",
+      "title": "Phanera",
+      "source": "producthunt"
+    },
+    "0a8ff202eec25068": {
+      "date": "2026-12-02",
+      "title": "Ritemark",
+      "source": "producthunt"
+    },
+    "166d941ae0880a53": {
+      "date": "2026-12-02",
+      "title": "Rebound",
+      "source": "producthunt"
+    },
+    "e259658e2b631e63": {
+      "date": "2026-12-02",
+      "title": "jager.social",
+      "source": "producthunt"
+    },
+    "4509fa76e659ee8c": {
+      "date": "2026-12-02",
+      "title": "HobCrew",
+      "source": "producthunt"
+    },
+    "9f49e8adb0a3f9ae": {
+      "date": "2026-12-02",
+      "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
+      "source": "devto"
+    },
+    "f0a244bab546c946": {
+      "date": "2026-12-02",
+      "title": "Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught u",
+      "source": "devto"
+    },
+    "56093bb956d2d057": {
+      "date": "2026-12-02",
+      "title": "The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With Numbers You Can Check",
+      "source": "devto"
+    },
+    "03024c5c1e5317fd": {
+      "date": "2026-12-02",
+      "title": "I Provisioned My Keycloak Infrastructure With Terraform. Here’s What I’d Automate",
+      "source": "devto"
+    },
+    "336b4a2b97c7868a": {
+      "date": "2026-12-02",
+      "title": "Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?",
+      "source": "devto"
+    },
+    "361514c2e1cc1e96": {
+      "date": "2026-12-02",
+      "title": "Claude Code Sabotage: My engine ran 300x slower, every motion ballooned to 2,000 lines, and the logi",
+      "source": "devto"
+    },
+    "dd40838a95763f36": {
+      "date": "2026-12-02",
+      "title": "How a Small Team Ships Four Products: Our AI-Assisted Workflow, Start to Finish",
+      "source": "devto"
+    },
+    "35a9191d7e794aa6": {
+      "date": "2026-12-02",
+      "title": "Approved, but Locked Outside My Own House 🐝🔑",
+      "source": "devto"
+    },
+    "7c3c9f31bba035d2": {
+      "date": "2026-12-02",
+      "title": "Declarative WebMCP in React: Read the Form Before Updating State",
+      "source": "devto"
+    },
+    "b2d34f96fd44ca38": {
+      "date": "2026-12-02",
+      "title": "Does FastAPI's own code still pass the type checker it adopted?",
+      "source": "devto"
     }
   }
 }
