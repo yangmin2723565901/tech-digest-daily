@@ -1,327 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-01T23:00:28.898277",
+  "last_updated": "2026-12-02T00:17:02.381870",
   "sent_items": {
-    "5ee6c85034d7c99e": {
-      "date": "2026-11-01",
-      "title": "An Italian farmer found some unknown seeds in his attic and planted them",
-      "source": "hackernews"
-    },
-    "f32f16bde58a6b48": {
-      "date": "2026-11-01",
-      "title": "With 86% of the words, you might understand only 38% of an anime's lines",
-      "source": "hackernews"
-    },
-    "dcc959418216706f": {
-      "date": "2026-11-01",
-      "title": "Surviving \"The Graduate\"",
-      "source": "hackernews"
-    },
-    "ace8a6b3d58e6b5e": {
-      "date": "2026-11-01",
-      "title": "Memdoor: A team of 5 Qwen3.8-27B models beats Fable 5 on LiveCodeBench Hard",
-      "source": "hackernews"
-    },
-    "5a2a8f7bfacc0081": {
-      "date": "2026-11-01",
-      "title": "When electric cars were for women",
-      "source": "hackernews"
-    },
-    "1955b85dc12e5f12": {
-      "date": "2026-11-01",
-      "title": "First response from the Project Suncatcher prototype satellite",
-      "source": "hackernews"
-    },
-    "afc1ae3930775956": {
-      "date": "2026-11-01",
-      "title": "Altoids Project",
-      "source": "hackernews"
-    },
-    "7cafbebe6ae63f92": {
-      "date": "2026-11-01",
-      "title": "Mo",
-      "source": "producthunt"
-    },
-    "0146e19309333f0f": {
-      "date": "2026-11-01",
-      "title": "Trick or Type Guard? Surviving `unknown` with is-kit 🎃",
-      "source": "devto"
-    },
-    "d08aa708650c60c4": {
-      "date": "2026-11-01",
-      "title": "Zinc creep in cable spelter sockets brought down the Arecibo telescope in 2020",
-      "source": "hackernews"
-    },
-    "d5b0849d6dfd8c7c": {
-      "date": "2026-11-01",
-      "title": "Brazilian Court Sanctions Lawyers for Prompt Injection in Court Filing",
-      "source": "hackernews"
-    },
-    "84cf9329714eea16": {
-      "date": "2026-11-01",
-      "title": "Leaking Secrets from Air-Gap Computers by Spelling Radio Signals from RAM (2024)",
-      "source": "hackernews"
-    },
-    "4e9b6fc83b1ef058": {
-      "date": "2026-11-01",
-      "title": "Pilot-wave hydrodynamics (Quantum phenomena in macroscopic hydrodynamic systems)",
-      "source": "hackernews"
-    },
-    "4bbb65f434da13b7": {
-      "date": "2026-11-01",
-      "title": "My Local AI Invented 162 Python Packages. I Reran Everything From Scratch, and 161 Came Back.",
-      "source": "devto"
-    },
-    "3313423f1ce7b079": {
-      "date": "2026-11-01",
-      "title": "Here Lies My Toaster",
-      "source": "devto"
-    },
-    "cdde8fc9709a9b94": {
-      "date": "2026-11-01",
-      "title": "🕯️ Ofrenda: The Ghost in the Machine — An Offering to Abandoned Software",
-      "source": "devto"
-    },
-    "644cbf90641a3206": {
-      "date": "2026-11-01",
-      "title": "Butu 🧸: a friendly browser companion that gets lonely when you leave your work",
-      "source": "devto"
-    },
-    "4a7ccfc8a1c3e960": {
-      "date": "2026-11-01",
-      "title": "We took over ChatGPT accounts: the MathLive postMessage chain, and the 20-line audit for your own li",
-      "source": "devto"
-    },
-    "7382e28105c002b4": {
-      "date": "2026-11-01",
-      "title": "Running a bootstrapped SaaS for 20 years with my brother",
-      "source": "hackernews"
-    },
-    "00e1179c1314be94": {
-      "date": "2026-11-01",
-      "title": "The AI cost of JavaScript frameworks",
-      "source": "hackernews"
-    },
-    "61238019a2bce4db": {
-      "date": "2026-11-01",
-      "title": "Norway makes shithouses great again",
-      "source": "hackernews"
-    },
-    "36f6ab4d64fdf690": {
-      "date": "2026-11-01",
-      "title": "No AI, 52 min. Build all Linux Files utils in C by Hand [video]",
-      "source": "hackernews"
-    },
-    "3aa3d30fa60f4088": {
-      "date": "2026-11-01",
-      "title": "A tiny Pacific country rolls out universal basic income",
-      "source": "hackernews"
-    },
-    "4f979719378d8d9b": {
-      "date": "2026-11-01",
-      "title": "Embage",
-      "source": "producthunt"
-    },
-    "56229a58e0637e5f": {
-      "date": "2026-11-01",
-      "title": "ClawsGO Science",
-      "source": "producthunt"
-    },
-    "b3827bc9aa111b11": {
-      "date": "2026-11-01",
-      "title": "agentmash",
-      "source": "producthunt"
-    },
-    "afc19640c90a007f": {
-      "date": "2026-11-01",
-      "title": "Screen Studio 4.0",
-      "source": "producthunt"
-    },
-    "c972d3856e306572": {
-      "date": "2026-11-01",
-      "title": "Usage for Claude + ChatGPT 4.0",
-      "source": "producthunt"
-    },
-    "71917fa0247c0d70": {
-      "date": "2026-11-01",
-      "title": "Precise Edit by Ideogram",
-      "source": "producthunt"
-    },
-    "0922a6c73a549b68": {
-      "date": "2026-11-01",
-      "title": "Modelpeers",
-      "source": "producthunt"
-    },
-    "4e10ed6347391af8": {
-      "date": "2026-11-01",
-      "title": "Riverside Agents",
-      "source": "producthunt"
-    },
-    "64fddebb69c3fb08": {
-      "date": "2026-11-01",
-      "title": "Gravespeaker: Giving the Person Behind the Headstone a Voice",
-      "source": "devto"
-    },
-    "4ab2cd5ba94c211c": {
-      "date": "2026-11-01",
-      "title": "All That Glisters Is Softmax: Shiny-Object Interns, Airplane-Magazine Execs, and Why AI Labs Can Onl",
-      "source": "devto"
-    },
-    "1681f6936b6b0328": {
-      "date": "2026-11-01",
-      "title": "ESA's satellite is dead. Its ghost: 2,123 signals. TabPFN beat the published SOTA; 83¢ of Tinker sto",
-      "source": "devto"
-    },
-    "94ced2ad7d03188f": {
-      "date": "2026-11-01",
-      "title": "From a Simple \"Mark as Seen\" to Feedgrab & Ghostify: Story of My Life!",
-      "source": "devto"
-    },
-    "a55c819fccc2bf0d": {
-      "date": "2026-11-01",
-      "title": "public-apis / public-apis",
-      "source": "github"
-    },
-    "ed6cd510886ff02f": {
-      "date": "2026-11-01",
-      "title": "cjpais / Handy",
-      "source": "github"
-    },
-    "06db34233a176158": {
-      "date": "2026-11-01",
-      "title": "kornia / kornia",
-      "source": "github"
-    },
-    "af11c4a85f03c799": {
-      "date": "2026-11-01",
-      "title": "beenuar / AiSOC",
-      "source": "github"
-    },
-    "613a41025d1254b3": {
-      "date": "2026-11-01",
-      "title": "anomalyco / hex",
-      "source": "github"
-    },
-    "efa40a1e188a4896": {
-      "date": "2026-11-01",
-      "title": "patchy631 / ai-engineering-hub",
-      "source": "github"
-    },
-    "86cbdfd49e4b646b": {
-      "date": "2026-11-01",
-      "title": "Yuzu Sync",
-      "source": "producthunt"
-    },
-    "a5ddcc7eaeb69162": {
-      "date": "2026-11-01",
-      "title": "Raah.dev",
-      "source": "producthunt"
-    },
-    "84351118b32cce54": {
-      "date": "2026-11-01",
-      "title": "Hamdori",
-      "source": "producthunt"
-    },
-    "03de8b98e8f99cb4": {
-      "date": "2026-11-01",
-      "title": "Domain hacks with unusual Unicode characters (2018)",
-      "source": "hackernews"
-    },
-    "62d113b51aff066a": {
-      "date": "2026-11-01",
-      "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
-      "source": "hackernews"
-    },
-    "b149e19cb64e87a6": {
-      "date": "2026-11-01",
-      "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
-      "source": "hackernews"
-    },
-    "b9124c9d6c893136": {
-      "date": "2026-11-01",
-      "title": "Police chief unplugs Flock cameras after company ignores contract cancellation",
-      "source": "hackernews"
-    },
-    "d7d283f15067bc0c": {
-      "date": "2026-11-01",
-      "title": "Lenovo's 'encrypted' fingerprint USB is just an unencrypted SD card in a case",
-      "source": "hackernews"
-    },
-    "ddb8d6f8717eccb0": {
-      "date": "2026-11-01",
-      "title": "Patrick Stewart taught us what good men do with power",
-      "source": "hackernews"
-    },
-    "43a8fe31836aa3e4": {
-      "date": "2026-11-01",
-      "title": "Seoul Viosys begins production of rare-earth-free white light emitter",
-      "source": "hackernews"
-    },
-    "447d86b60f00db68": {
-      "date": "2026-11-01",
-      "title": "Novellas with Groff",
-      "source": "hackernews"
-    },
-    "58444f5e0ee13419": {
-      "date": "2026-11-01",
-      "title": "Copper – A minimal low-level programming language with OOP and generics",
-      "source": "hackernews"
-    },
-    "aa1a29bec620cc52": {
-      "date": "2026-11-01",
-      "title": "Bidirectional charging during grid outages",
-      "source": "hackernews"
-    },
-    "e57ac1c42888ac2d": {
-      "date": "2026-11-01",
-      "title": "Termy",
-      "source": "producthunt"
-    },
-    "5339cd9c54d8088a": {
-      "date": "2026-11-01",
-      "title": "🐾 DEV Pet Corner #4: Show Us Your Pets!",
-      "source": "devto"
-    },
-    "6c569c78ee154660": {
-      "date": "2026-11-01",
-      "title": "Agent Skills Drift: A Feedback Loop for Keeping One True",
-      "source": "devto"
-    },
-    "8066d6aa1d88a0ad": {
-      "date": "2026-11-01",
-      "title": "Mathematics has changed. Let's act like it",
-      "source": "hackernews"
-    },
-    "ab8e3a821dcd2803": {
-      "date": "2026-11-01",
-      "title": "Show HN: OmniDiff – Opensource, super fast, content aware Git difftool, in Rust",
-      "source": "hackernews"
-    },
-    "92d13c022ad7bfac": {
-      "date": "2026-11-01",
-      "title": "Nibnib: Image compression with extreme decompression speed",
-      "source": "hackernews"
-    },
-    "fc52fde1dd538d69": {
-      "date": "2026-11-01",
-      "title": "Tips for more effective fuzz testing with AFL++",
-      "source": "hackernews"
-    },
-    "e5bcba082d7275c3": {
-      "date": "2026-11-01",
-      "title": "New 3D thermal invisibility cloak makes objects disappear from infrared cameras",
-      "source": "hackernews"
-    },
-    "5f379a6e282abab5": {
-      "date": "2026-11-01",
-      "title": "Fluent 2",
-      "source": "producthunt"
-    },
-    "41043baf876e4c90": {
-      "date": "2026-11-01",
-      "title": "Not every ghost is here to scare you. Ward is the friendly one in your group chat",
-      "source": "devto"
-    },
     "67e4d2704683af56": {
       "date": "2026-11-02",
       "title": "Postgres 19 is late, and it's AI's fault",
@@ -9416,6 +9096,41 @@
       "date": "2026-12-01",
       "title": "My nightly backup job had been green for months. I never restored it once.",
       "source": "devto"
+    },
+    "7f2ed0b99ea6d538": {
+      "date": "2026-12-02",
+      "title": "Warren Buffett has died",
+      "source": "hackernews"
+    },
+    "bce55fc7e6e646cc": {
+      "date": "2026-12-02",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "source": "hackernews"
+    },
+    "33a6dfb488d8b3d1": {
+      "date": "2026-12-02",
+      "title": "The Moat Is Sinking",
+      "source": "hackernews"
+    },
+    "5cdfaf0b5561f10f": {
+      "date": "2026-12-02",
+      "title": "TrueDraft CAD",
+      "source": "producthunt"
+    },
+    "f47a7fd4ee7078d4": {
+      "date": "2026-12-02",
+      "title": "Aulopolis 2.0",
+      "source": "producthunt"
+    },
+    "42732129e22c59e7": {
+      "date": "2026-12-02",
+      "title": "Raybeam",
+      "source": "producthunt"
+    },
+    "0eb1552d24e89866": {
+      "date": "2026-12-02",
+      "title": "Xiaomi-Lens-0",
+      "source": "producthunt"
     }
   }
 }
