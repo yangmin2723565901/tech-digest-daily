@@ -1,317 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-02T21:41:37.848133",
+  "last_updated": "2026-12-03T04:11:49.500667",
   "sent_items": {
-    "67e4d2704683af56": {
-      "date": "2026-11-02",
-      "title": "Postgres 19 is late, and it's AI's fault",
-      "source": "hackernews"
-    },
-    "b2935324f75061b7": {
-      "date": "2026-11-02",
-      "title": "Keeping Up Appearances – The women taking over the funeral industry",
-      "source": "hackernews"
-    },
-    "9718aa1c8e1223bf": {
-      "date": "2026-11-02",
-      "title": "America on Data Centers: listen to 10,000+ city council comments",
-      "source": "hackernews"
-    },
-    "73662a17bd0f54a5": {
-      "date": "2026-11-02",
-      "title": "Your AI Agent Trusts Everything It Reads — A Field Guide to Hijacking Claude, GPT, Gemini & Copilot",
-      "source": "devto"
-    },
-    "669775b4575f8ca6": {
-      "date": "2026-11-02",
-      "title": "SQLite 3.54 stops rewriting an expression index when the indexed value hasn't changed",
-      "source": "devto"
-    },
-    "dc10bed22d8ab32b": {
-      "date": "2026-11-02",
-      "title": "Séance: Summon the Ghost of a Dead GitHub Repo",
-      "source": "devto"
-    },
-    "c0a5263c5fe19cbe": {
-      "date": "2026-11-02",
-      "title": "Hidden Objects: an escape room where the narrator would rather you stayed",
-      "source": "devto"
-    },
-    "c9b3d9bb5c2dad62": {
-      "date": "2026-11-02",
-      "title": "Show HN: Wikihack – HackerTube, but for Wikipedia articles mentioned on HN",
-      "source": "hackernews"
-    },
-    "fbb1cf8501e143ff": {
-      "date": "2026-11-02",
-      "title": "Mystery of 60-Second Fluctuations in Power Grids Solved",
-      "source": "hackernews"
-    },
-    "ca8385c317d46622": {
-      "date": "2026-11-02",
-      "title": "F/OSS Comics #13: BSD Unix, Part 3 – The Beginning of BSD Unix",
-      "source": "hackernews"
-    },
-    "0dcff159fd91cf55": {
-      "date": "2026-11-02",
-      "title": "Trigger.dev customer environment variables exposed",
-      "source": "hackernews"
-    },
-    "fe0b15bf8315d783": {
-      "date": "2026-11-02",
-      "title": "Bones may release proteins that slow aging and extend life span",
-      "source": "hackernews"
-    },
-    "54c92a897a915322": {
-      "date": "2026-11-02",
-      "title": "China's First Frontier AI Export Controls: Mofcom Announcement No. 48",
-      "source": "hackernews"
-    },
-    "cdea4e05756917ed": {
-      "date": "2026-11-02",
-      "title": "Hera",
-      "source": "producthunt"
-    },
-    "cca0519921fb2d13": {
-      "date": "2026-11-02",
-      "title": "Display 1.0",
-      "source": "producthunt"
-    },
-    "27fcee5edc8bc4fc": {
-      "date": "2026-11-02",
-      "title": "Widgeteer",
-      "source": "producthunt"
-    },
-    "d5a703d2857020be": {
-      "date": "2026-11-02",
-      "title": "Agent Inbox",
-      "source": "producthunt"
-    },
-    "8949acd40ede6643": {
-      "date": "2026-11-02",
-      "title": "diff-tour",
-      "source": "producthunt"
-    },
-    "73a75023de245f18": {
-      "date": "2026-11-02",
-      "title": "Hyperresearch",
-      "source": "producthunt"
-    },
-    "7b0876bf928e96f6": {
-      "date": "2026-11-02",
-      "title": "Help",
-      "source": "producthunt"
-    },
-    "5efa2e88c55fa604": {
-      "date": "2026-11-02",
-      "title": "Cedric AI for Meetings",
-      "source": "producthunt"
-    },
-    "f6adcf536b148773": {
-      "date": "2026-11-02",
-      "title": "I grepped for @ts-ignore and found zero. Then I grepped for the cast nobody bans",
-      "source": "devto"
-    },
-    "5820c291104d2a17": {
-      "date": "2026-11-02",
-      "title": "Can a research review leave a checkable record? Help me break this draft.",
-      "source": "devto"
-    },
-    "2990ae11e1a85cd0": {
-      "date": "2026-11-02",
-      "title": "Overbuilding Part 1: Discord Bot MVP",
-      "source": "devto"
-    },
-    "2a66a2645cf0d235": {
-      "date": "2026-11-02",
-      "title": "Profile Sprawl: Solving a Problem You Didn't Know You Had",
-      "source": "devto"
-    },
-    "4128c54cdf584047": {
-      "date": "2026-11-02",
-      "title": "I hid instructions in my server logs to see which models would follow them",
-      "source": "devto"
-    },
-    "e5989bee5a1c1483": {
-      "date": "2026-11-02",
-      "title": "My reflections on raising a daughter in the age of AI",
-      "source": "devto"
-    },
-    "c2469870e606a9f6": {
-      "date": "2026-11-02",
-      "title": "I Let AI Type the Code and Lost the Map",
-      "source": "devto"
-    },
-    "cbc580718eb38c03": {
-      "date": "2026-11-02",
-      "title": "Show HN: HackerHack – HackerBooks but for Posts Posted on HN",
-      "source": "hackernews"
-    },
-    "87ca30a03cb0eacc": {
-      "date": "2026-11-02",
-      "title": "Show HN: I've updated my Linux System Call website and API",
-      "source": "hackernews"
-    },
-    "d51dadd0d5601b54": {
-      "date": "2026-11-02",
-      "title": "Supermarket freezers across Europe hit by second suspected cyber-attack",
-      "source": "hackernews"
-    },
-    "a28138ed6566bdac": {
-      "date": "2026-11-02",
-      "title": "Xmind 2027",
-      "source": "producthunt"
-    },
-    "ecce19939883d176": {
-      "date": "2026-11-02",
-      "title": "Friday Work",
-      "source": "producthunt"
-    },
-    "b2e00e37c1f8f242": {
-      "date": "2026-11-02",
-      "title": "gp-grid: A Free, Open-Source TypeScript Data Grid for React, Vue, and Angular (No Paywalled Features",
-      "source": "devto"
-    },
-    "562d5a833c1601b6": {
-      "date": "2026-11-02",
-      "title": "Codex Was Torching Your SSD and Nobody Noticed for Months",
-      "source": "devto"
-    },
-    "19f509bcc95aced9": {
-      "date": "2026-11-02",
-      "title": "Overbuilding Part 2: Sharing is Caring",
-      "source": "devto"
-    },
-    "f3ff53581488ea83": {
-      "date": "2026-11-02",
-      "title": "vercel-labs / agent-desktop",
-      "source": "github"
-    },
-    "76a267c59bdc6676": {
-      "date": "2026-11-02",
-      "title": "D4Vinci / Scrapling",
-      "source": "github"
-    },
-    "3a0b0b37a392aba3": {
-      "date": "2026-11-02",
-      "title": "hyprwm / Hyprland",
-      "source": "github"
-    },
-    "586dee9a79c184f7": {
-      "date": "2026-11-02",
-      "title": "FlashML-org / FreeToken",
-      "source": "github"
-    },
-    "d8699931bd0d7791": {
-      "date": "2026-11-02",
-      "title": "JustVugg / colibri",
-      "source": "github"
-    },
-    "77049851f70b183b": {
-      "date": "2026-11-02",
-      "title": "max-sixty / worktrunk",
-      "source": "github"
-    },
-    "e596fc31d0dc4f76": {
-      "date": "2026-11-02",
-      "title": "paperclipai / paperclip",
-      "source": "github"
-    },
-    "971dc80d24870e3a": {
-      "date": "2026-11-02",
-      "title": "karpathy / nanochat",
-      "source": "github"
-    },
-    "d2f39386e20eb773": {
-      "date": "2026-11-02",
-      "title": "p-e-w / heretic",
-      "source": "github"
-    },
-    "177947c0cf68a969": {
-      "date": "2026-11-02",
-      "title": "WTF Ubuntu?",
-      "source": "hackernews"
-    },
-    "6e2e635382d98f72": {
-      "date": "2026-11-02",
-      "title": "Show HN: Subvocal – Talk to your computer without making noise",
-      "source": "hackernews"
-    },
-    "f4425d0b7b417940": {
-      "date": "2026-11-02",
-      "title": "If you love a website, back it up",
-      "source": "hackernews"
-    },
-    "c20faddd0182eec2": {
-      "date": "2026-11-02",
-      "title": "Anthropic's internal AI use, at retail prices, now exceeds its employee pay",
-      "source": "hackernews"
-    },
-    "676c6f9502305105": {
-      "date": "2026-11-02",
-      "title": "US boy names that became girl names and vice versa",
-      "source": "hackernews"
-    },
-    "f2c704bb3f56f7a9": {
-      "date": "2026-11-02",
-      "title": "Show HN: Warsaw in voxels – an interactive 3D map of the city centre",
-      "source": "hackernews"
-    },
-    "8c23996cc7fd0dbe": {
-      "date": "2026-11-02",
-      "title": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
-      "source": "hackernews"
-    },
-    "bdf0bd709a7a2c18": {
-      "date": "2026-11-02",
-      "title": "Astra can read and write weights to improve Qwen",
-      "source": "hackernews"
-    },
-    "a849735dbfbb6a58": {
-      "date": "2026-11-02",
-      "title": "Let Me Ch...",
-      "source": "hackernews"
-    },
-    "b978b6892f726b36": {
-      "date": "2026-11-02",
-      "title": "Agentic Backdoors via Pretraining Poisoning",
-      "source": "hackernews"
-    },
-    "ebad180f5aa6f0ea": {
-      "date": "2026-11-02",
-      "title": "This is my first HacktoberFest, and I don't know what to feel.",
-      "source": "devto"
-    },
-    "c8fda89917fbce50": {
-      "date": "2026-11-02",
-      "title": "I shipped my biggest project ever and felt… nothing",
-      "source": "devto"
-    },
-    "a899576c947d78d3": {
-      "date": "2026-11-02",
-      "title": "Gemma 4 in Rust on TorchTPU: Hands On With Colab",
-      "source": "devto"
-    },
-    "ef410c033264f1e6": {
-      "date": "2026-11-02",
-      "title": "Butter Scraped Over Too Much Bread",
-      "source": "devto"
-    },
-    "37f5853811a01582": {
-      "date": "2026-11-02",
-      "title": "Does AbortSignal Cancel a Node.js Database Query? 4 Drivers Tested",
-      "source": "devto"
-    },
-    "8291146b94bf1a94": {
-      "date": "2026-11-02",
-      "title": "Securing an Angular Firebase AI App with Email/Password Authentication (Part 1: Emulator, AuthServic",
-      "source": "devto"
-    },
-    "4edd8c13332c654c": {
-      "date": "2026-11-02",
-      "title": "Redis 8.12 RC2's SEXPIRE command cuts a set membership check from two round trips to one",
-      "source": "devto"
-    },
     "acdf7e3bc1bfecf9": {
       "date": "2026-11-03",
       "title": "The SEC Should Block Anthropic's IPO to Protect the Public",
@@ -9270,6 +8960,61 @@
     "b2d34f96fd44ca38": {
       "date": "2026-12-02",
       "title": "Does FastAPI's own code still pass the type checker it adopted?",
+      "source": "devto"
+    },
+    "e682cf2128f55a64": {
+      "date": "2026-12-03",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "source": "hackernews"
+    },
+    "b145a1d55fc14142": {
+      "date": "2026-12-03",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "source": "hackernews"
+    },
+    "022881abd294de2e": {
+      "date": "2026-12-03",
+      "title": "Laravel Go",
+      "source": "hackernews"
+    },
+    "ce8af713bfa35e86": {
+      "date": "2026-12-03",
+      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "source": "hackernews"
+    },
+    "5873263d5adfebce": {
+      "date": "2026-12-03",
+      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "source": "hackernews"
+    },
+    "f7f6d71626052468": {
+      "date": "2026-12-03",
+      "title": "Offreel",
+      "source": "producthunt"
+    },
+    "99b378792a0803a8": {
+      "date": "2026-12-03",
+      "title": "GWork",
+      "source": "producthunt"
+    },
+    "b60f33ec90cfdf26": {
+      "date": "2026-12-03",
+      "title": "Kai",
+      "source": "producthunt"
+    },
+    "5fe0e541d33a749f": {
+      "date": "2026-12-03",
+      "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
+      "source": "devto"
+    },
+    "4655ada87dffd31d": {
+      "date": "2026-12-03",
+      "title": "Pip the Robot Who Forgot Everything: A Storybook Guide to AI Agent Memory",
+      "source": "devto"
+    },
+    "272af45eac1ec870": {
+      "date": "2026-12-03",
+      "title": "🛠️🐈 Catbot's Job Hunting Tool",
       "source": "devto"
     }
   }
