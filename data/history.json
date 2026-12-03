@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-03T04:11:49.500667",
+  "last_updated": "2026-12-03T21:17:33.438638",
   "sent_items": {
     "acdf7e3bc1bfecf9": {
       "date": "2026-11-03",
@@ -9015,6 +9015,136 @@
     "272af45eac1ec870": {
       "date": "2026-12-03",
       "title": "🛠️🐈 Catbot's Job Hunting Tool",
+      "source": "devto"
+    },
+    "9082d1de55009edb": {
+      "date": "2026-12-03",
+      "title": "VoxFusion Command Mode",
+      "source": "producthunt"
+    },
+    "0330f52a41aa6ca4": {
+      "date": "2026-12-03",
+      "title": "CreateOS Sandbox OSS",
+      "source": "producthunt"
+    },
+    "7773acc9a509e6ee": {
+      "date": "2026-12-03",
+      "title": "Dockito",
+      "source": "producthunt"
+    },
+    "039b1297dbd0b9b9": {
+      "date": "2026-12-03",
+      "title": "Muse Charm",
+      "source": "producthunt"
+    },
+    "8bdb0700a1772f24": {
+      "date": "2026-12-03",
+      "title": "Reverbot",
+      "source": "producthunt"
+    },
+    "755c82b026df7dd8": {
+      "date": "2026-12-03",
+      "title": "Waku Agent",
+      "source": "producthunt"
+    },
+    "9b9d18ca767e2daa": {
+      "date": "2026-12-03",
+      "title": "athletedata MCP",
+      "source": "producthunt"
+    },
+    "53856343af5e183c": {
+      "date": "2026-12-03",
+      "title": "Dark Studio",
+      "source": "producthunt"
+    },
+    "f6c7bedde0bc9734": {
+      "date": "2026-12-03",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "source": "hackernews"
+    },
+    "3e1eb8dadbc0896e": {
+      "date": "2026-12-03",
+      "title": "Prelude 9B open European model",
+      "source": "hackernews"
+    },
+    "415b2476ba5337f6": {
+      "date": "2026-12-03",
+      "title": "Rex is now available to everyone",
+      "source": "hackernews"
+    },
+    "a7921dfae08071eb": {
+      "date": "2026-12-03",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "source": "hackernews"
+    },
+    "f95c9e59313a0c0b": {
+      "date": "2026-12-03",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "source": "hackernews"
+    },
+    "92c3c483f8c6dfa3": {
+      "date": "2026-12-03",
+      "title": "Laravel for COBOL",
+      "source": "hackernews"
+    },
+    "d1640a6d7ddc29cd": {
+      "date": "2026-12-03",
+      "title": "NixOS 26.11",
+      "source": "hackernews"
+    },
+    "605d62e0e167dc8c": {
+      "date": "2026-12-03",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "source": "hackernews"
+    },
+    "dd0652513b1d6a13": {
+      "date": "2026-12-03",
+      "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+      "source": "hackernews"
+    },
+    "3b69487d46c86748": {
+      "date": "2026-12-03",
+      "title": "Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency",
+      "source": "hackernews"
+    },
+    "98a768029e649892": {
+      "date": "2026-12-03",
+      "title": "The Third Cup: A Place to Land",
+      "source": "devto"
+    },
+    "0dd8f16bab27d788": {
+      "date": "2026-12-03",
+      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+      "source": "devto"
+    },
+    "861e1c4de9a3ee25": {
+      "date": "2026-12-03",
+      "title": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
+      "source": "devto"
+    },
+    "3a6870afa3a41aef": {
+      "date": "2026-12-03",
+      "title": "Gemma 4 E2B on an Intel Iris Xe Laptop: Vulkan, SYCL, OpenVINO or the CPU?",
+      "source": "devto"
+    },
+    "ddb4f6dc32313078": {
+      "date": "2026-12-03",
+      "title": "Gemma 4 E2B on a Laptop's Integrated Radeon GPU with llama.cpp Vulkan and a Speculative Drafter",
+      "source": "devto"
+    },
+    "47e5de7f02ce8b1c": {
+      "date": "2026-12-03",
+      "title": "Open source, but you have to pay 😂",
+      "source": "devto"
+    },
+    "586386c31cae7614": {
+      "date": "2026-12-03",
+      "title": "Trading maintenance branches for build complexity",
+      "source": "devto"
+    },
+    "7c124399dfd98022": {
+      "date": "2026-12-03",
+      "title": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
       "source": "devto"
     }
   }
