@@ -1,372 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-03T21:17:33.438638",
+  "last_updated": "2026-12-04T05:30:05.873135",
   "sent_items": {
-    "acdf7e3bc1bfecf9": {
-      "date": "2026-11-03",
-      "title": "The SEC Should Block Anthropic's IPO to Protect the Public",
-      "source": "hackernews"
-    },
-    "921a51f1a19b0865": {
-      "date": "2026-11-03",
-      "title": "Egoless Mathematics in the AI Era",
-      "source": "hackernews"
-    },
-    "e7b1315b2fec5a6e": {
-      "date": "2026-11-03",
-      "title": "Sneaking into the auditorium for the Windows 2000 launch rehearsal",
-      "source": "hackernews"
-    },
-    "2e9e520178924e72": {
-      "date": "2026-11-03",
-      "title": "Self-Employed? Solopreneur? NIST Has a Cybersecurity Guide Just for You",
-      "source": "hackernews"
-    },
-    "cd599c865fb39b82": {
-      "date": "2026-11-03",
-      "title": "Intel stock collapse worsens as $3.5T chip rout spreads",
-      "source": "hackernews"
-    },
-    "d6a665da7a8dede6": {
-      "date": "2026-11-03",
-      "title": "Two Truths and a Lie: Developer Edition.",
-      "source": "devto"
-    },
-    "25567fed756385b4": {
-      "date": "2026-11-03",
-      "title": "I built a 3D game about my Nigerian childhood (and I'm not a game developer)",
-      "source": "devto"
-    },
-    "e6f3cd816f5deaca": {
-      "date": "2026-11-03",
-      "title": "Gemma 4 in Rust on TorchTPU: A Native TPU Rig With PyO3 and MCP",
-      "source": "devto"
-    },
-    "5bc257d3b0c37cd6": {
-      "date": "2026-11-03",
-      "title": "I Built LLM Explained: 43 Interactive Pages That Take You From Tokens to AI Agents",
-      "source": "devto"
-    },
-    "32aa225393363bd0": {
-      "date": "2026-11-03",
-      "title": "Show HN: Hacker Times, a New York Times-inspired version of Hacker News",
-      "source": "hackernews"
-    },
-    "3c1e8db58a3eb1b9": {
-      "date": "2026-11-03",
-      "title": "DiscImageStudio: burn visible artwork onto CDs, DVDs and Blu-ray discs",
-      "source": "hackernews"
-    },
-    "48e5f3dbc23c4c6e": {
-      "date": "2026-11-03",
-      "title": "Resisting Cognitive Surrender",
-      "source": "hackernews"
-    },
-    "4042778d476a9136": {
-      "date": "2026-11-03",
-      "title": "European RISC-V Industrial Computing Initiative",
-      "source": "hackernews"
-    },
-    "c8f8658972c11327": {
-      "date": "2026-11-03",
-      "title": "Efficient algorithms, the Exponential Time Hypothesis, and losing the plot",
-      "source": "hackernews"
-    },
-    "f834f37a079d5d69": {
-      "date": "2026-11-03",
-      "title": "Toit v2.0.0",
-      "source": "hackernews"
-    },
-    "5fb2a08103b07f65": {
-      "date": "2026-11-03",
-      "title": "Nvidia – open-source auto-ontology",
-      "source": "hackernews"
-    },
-    "6d45bb01491e8f02": {
-      "date": "2026-11-03",
-      "title": "One Roof",
-      "source": "producthunt"
-    },
-    "d5e775c7490a9c42": {
-      "date": "2026-11-03",
-      "title": "Corvo",
-      "source": "producthunt"
-    },
-    "b19656038b33fece": {
-      "date": "2026-11-03",
-      "title": "HoldTalk",
-      "source": "producthunt"
-    },
-    "f7a3f2fdb5ce592e": {
-      "date": "2026-11-03",
-      "title": "MachineMail",
-      "source": "producthunt"
-    },
-    "29baa94d97bb37c4": {
-      "date": "2026-11-03",
-      "title": "Brink",
-      "source": "producthunt"
-    },
-    "a66cd0dc5512bfe2": {
-      "date": "2026-11-03",
-      "title": "Wavefunction",
-      "source": "producthunt"
-    },
-    "fb13a68a373946aa": {
-      "date": "2026-11-03",
-      "title": "IQ",
-      "source": "producthunt"
-    },
-    "fec681b887001ef3": {
-      "date": "2026-11-03",
-      "title": "Next.js Doesn't Render Pages Anymore. It Streams Something Stranger.",
-      "source": "devto"
-    },
-    "0e94fccdd27f00e2": {
-      "date": "2026-11-03",
-      "title": "I Built a Visual System Design Reference — Switch Any Architecture Between AWS, Azure, GCP & Open So",
-      "source": "devto"
-    },
-    "bb81e18676097368": {
-      "date": "2026-11-03",
-      "title": "Could a modern chess engine on a Pentium have defeated Kasparov in 1996?",
-      "source": "hackernews"
-    },
-    "39d352f2b33e7953": {
-      "date": "2026-11-03",
-      "title": "Katamari Damacy but it's The Met collection",
-      "source": "hackernews"
-    },
-    "160abb1e1f7da811": {
-      "date": "2026-11-03",
-      "title": "Vathographs: Photographic depth maps as creative expression",
-      "source": "hackernews"
-    },
-    "073b9e4e0e1b96aa": {
-      "date": "2026-11-03",
-      "title": "Prism",
-      "source": "producthunt"
-    },
-    "77afef12a618e670": {
-      "date": "2026-11-03",
-      "title": "nana",
-      "source": "producthunt"
-    },
-    "f58da6f79b2aa1f0": {
-      "date": "2026-11-03",
-      "title": "NEXUPIRA",
-      "source": "producthunt"
-    },
-    "2727314f39052f5f": {
-      "date": "2026-11-03",
-      "title": "Remote Gaze",
-      "source": "producthunt"
-    },
-    "a73f8d45977aeb76": {
-      "date": "2026-11-03",
-      "title": "People Search by Context.dev",
-      "source": "producthunt"
-    },
-    "bda3239c11f1130b": {
-      "date": "2026-11-03",
-      "title": "BRCKS Chat",
-      "source": "producthunt"
-    },
-    "63310d2895ea1f32": {
-      "date": "2026-11-03",
-      "title": "Use it, or lose it 🧠",
-      "source": "devto"
-    },
-    "b69151a6e6b427a0": {
-      "date": "2026-11-03",
-      "title": "FastAPI 0.162.0 fixes a required checkbox that was never actually required",
-      "source": "devto"
-    },
-    "718f925418e13cd0": {
-      "date": "2026-11-03",
-      "title": "My homepage took 8 seconds to load. I threw a CDN, a cache, and lazy-loading at it. It was still slo",
-      "source": "devto"
-    },
-    "76d7fff5eff11c64": {
-      "date": "2026-11-03",
-      "title": "spotify / portal-ai-plugins",
-      "source": "github"
-    },
-    "eeaf9b0a846d0e4c": {
-      "date": "2026-11-03",
-      "title": "floci-io / floci",
-      "source": "github"
-    },
-    "e693c29af62039d3": {
-      "date": "2026-11-03",
-      "title": "Usagi-org / ai-goofish-monitor",
-      "source": "github"
-    },
-    "6a5b7e099adb321a": {
-      "date": "2026-11-03",
-      "title": "The 'Astra can read and write weights to improve Qwen' post is misleading",
-      "source": "hackernews"
-    },
-    "a4df15e2609a100e": {
-      "date": "2026-11-03",
-      "title": "Fujifilm to boost tape production 5x as AI fuels archiving demand",
-      "source": "hackernews"
-    },
-    "cc29dcf2941a322e": {
-      "date": "2026-11-03",
-      "title": "AI is destroying my CS degree",
-      "source": "hackernews"
-    },
-    "70ab689058cef839": {
-      "date": "2026-11-03",
-      "title": "Jailbreaking my car's navigation system just so I can change the time",
-      "source": "hackernews"
-    },
-    "37b3119423f2edb7": {
-      "date": "2026-11-03",
-      "title": "Charles Tandy, the mastermind behind Radio Shack",
-      "source": "hackernews"
-    },
-    "e819141e3a92b7e7": {
-      "date": "2026-11-03",
-      "title": "Designing responsible AI for learning",
-      "source": "hackernews"
-    },
-    "1e3a27489755bad2": {
-      "date": "2026-11-03",
-      "title": "Writing seen in PHerc. 306B, for the first time in 2000 years",
-      "source": "hackernews"
-    },
-    "fcad98301edf103b": {
-      "date": "2026-11-03",
-      "title": "Tiny Basic for Arduino",
-      "source": "hackernews"
-    },
-    "9ff3668708d648cb": {
-      "date": "2026-11-03",
-      "title": "Show HN: Interactive notes on RLHF, attention, LoRA and LLM evals",
-      "source": "hackernews"
-    },
-    "388eee898204c124": {
-      "date": "2026-11-03",
-      "title": "Beamfy",
-      "source": "producthunt"
-    },
-    "4b17c2086b323453": {
-      "date": "2026-11-03",
-      "title": "Testifly",
-      "source": "producthunt"
-    },
-    "cfcc5fbebe1f0461": {
-      "date": "2026-11-03",
-      "title": "Scrawl",
-      "source": "producthunt"
-    },
-    "66b86240e4992322": {
-      "date": "2026-11-03",
-      "title": "Peji",
-      "source": "producthunt"
-    },
-    "7035c5e465652209": {
-      "date": "2026-11-03",
-      "title": "kwant",
-      "source": "producthunt"
-    },
-    "2e8f081678e0e7c5": {
-      "date": "2026-11-03",
-      "title": "I lost half a day to an n8n workflow that was \"working.\" It never ran.",
-      "source": "devto"
-    },
-    "834073b9e69ce4d5": {
-      "date": "2026-11-03",
-      "title": "I Let AI Build a Feature Without Giving It the Full Context",
-      "source": "devto"
-    },
-    "31b7ad4b44e7c68f": {
-      "date": "2026-11-03",
-      "title": "OpenRouter Alternatives: 5 AI API Gateways Worth Considering in 2026",
-      "source": "devto"
-    },
-    "6e15e90f248685fc": {
-      "date": "2026-11-03",
-      "title": "Rack Before You Remember",
-      "source": "devto"
-    },
-    "3893f38c25d1778b": {
-      "date": "2026-11-03",
-      "title": "Postman silently auto-installs AI plugins and attempts to share all API data",
-      "source": "hackernews"
-    },
-    "ab1728508583fdde": {
-      "date": "2026-11-03",
-      "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
-      "source": "hackernews"
-    },
-    "bc764ed3b8fcd533": {
-      "date": "2026-11-03",
-      "title": "Stringman, an $800 open-source room scale gripper robot",
-      "source": "hackernews"
-    },
-    "3bc1b0b8eaac3153": {
-      "date": "2026-11-03",
-      "title": "Show HN: HackerTV – HN's most-recommended Youtube videos as 24/7 TV channels",
-      "source": "hackernews"
-    },
-    "08270449f54384dd": {
-      "date": "2026-11-03",
-      "title": "macOS 27 does not support CoreStorage volumes",
-      "source": "hackernews"
-    },
-    "6df3218d19ba4435": {
-      "date": "2026-11-03",
-      "title": "Introduction to Programming in ATS",
-      "source": "hackernews"
-    },
-    "957f56d221d95890": {
-      "date": "2026-11-03",
-      "title": "Safari introduces Adaptive Dark Mode in 27.3",
-      "source": "hackernews"
-    },
-    "f6211dd695228fcc": {
-      "date": "2026-11-03",
-      "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
-      "source": "hackernews"
-    },
-    "9d7f7fc17f84364a": {
-      "date": "2026-11-03",
-      "title": "Flockbay",
-      "source": "producthunt"
-    },
-    "7ddee2c719d0d0dc": {
-      "date": "2026-11-03",
-      "title": "asklog",
-      "source": "producthunt"
-    },
-    "49f88910cc3b2007": {
-      "date": "2026-11-03",
-      "title": "VinSage",
-      "source": "producthunt"
-    },
-    "79aa0428cbe2b115": {
-      "date": "2026-11-03",
-      "title": "One Last Post, and a Proper Goodbye",
-      "source": "devto"
-    },
-    "802ffcb44ef54f8b": {
-      "date": "2026-11-03",
-      "title": "Let's see where you code!",
-      "source": "devto"
-    },
-    "59e8908bdafadb37": {
-      "date": "2026-11-03",
-      "title": "You're Still Writing CSS Like It's 2015: The Modern Architecture Guide That Fixes Specificity Foreve",
-      "source": "devto"
-    },
-    "610b57a4978086fd": {
-      "date": "2026-11-03",
-      "title": "Your Database Has Backups. Have You Ever Tried Restoring One?",
-      "source": "devto"
-    },
     "040045da2a7e4cc1": {
       "date": "2026-11-04",
       "title": "The Internals of PostgreSQL",
@@ -9145,6 +8780,76 @@
     "7c124399dfd98022": {
       "date": "2026-12-03",
       "title": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
+      "source": "devto"
+    },
+    "89b1d9e858d99caf": {
+      "date": "2026-12-04",
+      "title": "Qwen4-35B-A3B",
+      "source": "hackernews"
+    },
+    "9b38e0b544079318": {
+      "date": "2026-12-04",
+      "title": "I quit big tech to build with AI",
+      "source": "hackernews"
+    },
+    "555de6079aa2e15a": {
+      "date": "2026-12-04",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "source": "hackernews"
+    },
+    "058feff56ee797f7": {
+      "date": "2026-12-04",
+      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+      "source": "hackernews"
+    },
+    "a92c4a9d1cf55fe7": {
+      "date": "2026-12-04",
+      "title": "Capstacker",
+      "source": "producthunt"
+    },
+    "cc2b105c47fe6f6d": {
+      "date": "2026-12-04",
+      "title": "siliXon",
+      "source": "producthunt"
+    },
+    "e8242fb438e48eae": {
+      "date": "2026-12-04",
+      "title": "Eevi",
+      "source": "producthunt"
+    },
+    "6b6d9ab7035866c7": {
+      "date": "2026-12-04",
+      "title": "Faraday for iPhone",
+      "source": "producthunt"
+    },
+    "4346973da02eb680": {
+      "date": "2026-12-04",
+      "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
+      "source": "devto"
+    },
+    "8e4686d1a6b4f956": {
+      "date": "2026-12-04",
+      "title": "A Little Appreciation for the Brains Behind Brain Buffering 🧠",
+      "source": "devto"
+    },
+    "a91f90856e5c00d2": {
+      "date": "2026-12-04",
+      "title": "SQLite for JavaScript bundles, plus a distributed version on Lambda",
+      "source": "devto"
+    },
+    "c20df4b69be7be94": {
+      "date": "2026-12-04",
+      "title": "System Colors in CSS",
+      "source": "devto"
+    },
+    "36d468563acf9266": {
+      "date": "2026-12-04",
+      "title": "What this week's quantum-safe SSH warning means for my own servers",
+      "source": "devto"
+    },
+    "51f83e44856285f3": {
+      "date": "2026-12-04",
+      "title": "Catbot Skin Update and Performance Optimization 🪞",
       "source": "devto"
     }
   }
