@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T10:42:01.831875",
+  "last_updated": "2026-12-04T19:32:43.529483",
   "sent_items": {
     "040045da2a7e4cc1": {
       "date": "2026-11-04",
@@ -8915,6 +8915,151 @@
     "25b624adae5258da": {
       "date": "2026-12-04",
       "title": "The More I Learn About Programming, the Less I Feel I Know",
+      "source": "devto"
+    },
+    "707028a6ea18cbf8": {
+      "date": "2026-12-04",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "source": "hackernews"
+    },
+    "d863de9fb3662071": {
+      "date": "2026-12-04",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "source": "hackernews"
+    },
+    "513e1e9a7be305ee": {
+      "date": "2026-12-04",
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "source": "hackernews"
+    },
+    "423f31735d790191": {
+      "date": "2026-12-04",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "source": "hackernews"
+    },
+    "b4b8031ba62b319d": {
+      "date": "2026-12-04",
+      "title": "Claude still falls for old jailbreak exploits",
+      "source": "hackernews"
+    },
+    "f45c7f959748a8a3": {
+      "date": "2026-12-04",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "source": "hackernews"
+    },
+    "4f45cf6e165b6f80": {
+      "date": "2026-12-04",
+      "title": "Icewind Dale",
+      "source": "hackernews"
+    },
+    "e95fa559012c04c6": {
+      "date": "2026-12-04",
+      "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+      "source": "hackernews"
+    },
+    "cc32695e81e57c3a": {
+      "date": "2026-12-04",
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "source": "hackernews"
+    },
+    "eabd8300f15dc453": {
+      "date": "2026-12-04",
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "source": "hackernews"
+    },
+    "04e47662a608a85e": {
+      "date": "2026-12-04",
+      "title": "Laravel Go",
+      "source": "producthunt"
+    },
+    "47ed62077a1bb337": {
+      "date": "2026-12-04",
+      "title": "Daymoon",
+      "source": "producthunt"
+    },
+    "f3122bddcd296e49": {
+      "date": "2026-12-04",
+      "title": "bitcoin / bitcoin",
+      "source": "github"
+    },
+    "b7b6ea2f1b3745d5": {
+      "date": "2026-12-04",
+      "title": "thesysdev / openui",
+      "source": "github"
+    },
+    "9bff854870966584": {
+      "date": "2026-12-04",
+      "title": "andrewyng / openworker",
+      "source": "github"
+    },
+    "f267aa447fb16778": {
+      "date": "2026-12-04",
+      "title": "Universidade-Livre / ciencia-da-computacao",
+      "source": "github"
+    },
+    "83b21638f7352bf9": {
+      "date": "2026-12-04",
+      "title": "ravindu644 / Droidspaces-OSS",
+      "source": "github"
+    },
+    "e342feb7810dbf5d": {
+      "date": "2026-12-04",
+      "title": "Infisical / infisical",
+      "source": "github"
+    },
+    "afdace39e7492d8a": {
+      "date": "2026-12-04",
+      "title": "TauricResearch / TradingAgents",
+      "source": "github"
+    },
+    "817701207d232d93": {
+      "date": "2026-12-04",
+      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+      "source": "devto"
+    },
+    "41741b89a66a50e0": {
+      "date": "2026-12-04",
+      "title": "What was your win this week?",
+      "source": "devto"
+    },
+    "f6b608b9f1ade3a7": {
+      "date": "2026-12-04",
+      "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+      "source": "devto"
+    },
+    "88b67ce46c31080f": {
+      "date": "2026-12-04",
+      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
+      "source": "devto"
+    },
+    "4ddb1589b42dd1a8": {
+      "date": "2026-12-04",
+      "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Go",
+      "source": "devto"
+    },
+    "538fb66373114add": {
+      "date": "2026-12-04",
+      "title": "☕ The Weekly Coffee #01 💟",
+      "source": "devto"
+    },
+    "5f97f28c3efe6574": {
+      "date": "2026-12-04",
+      "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
+      "source": "devto"
+    },
+    "80b6ae0123215606": {
+      "date": "2026-12-04",
+      "title": "What Becoming a Developer Taught Me",
+      "source": "devto"
+    },
+    "c5e8af558e63fd17": {
+      "date": "2026-12-04",
+      "title": "cps - C Project Scaffold",
+      "source": "devto"
+    },
+    "8e9ba7d3f1009ce3": {
+      "date": "2026-12-04",
+      "title": "Do I need a laptop with a lot of RAM in 2026?",
       "source": "devto"
     }
   }
