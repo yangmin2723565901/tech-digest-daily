@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T05:30:05.873135",
+  "last_updated": "2026-12-04T10:42:01.831875",
   "sent_items": {
     "040045da2a7e4cc1": {
       "date": "2026-11-04",
@@ -8850,6 +8850,71 @@
     "51f83e44856285f3": {
       "date": "2026-12-04",
       "title": "Catbot Skin Update and Performance Optimization 🪞",
+      "source": "devto"
+    },
+    "f84043ad99d93b73": {
+      "date": "2026-12-04",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "source": "hackernews"
+    },
+    "cd7a4a309d0d7c6a": {
+      "date": "2026-12-04",
+      "title": "Intellectual Debt After Generative AI",
+      "source": "hackernews"
+    },
+    "ce6049b8d6a843ce": {
+      "date": "2026-12-04",
+      "title": "Future of Software Is Open Source",
+      "source": "hackernews"
+    },
+    "7f333cda4e9dc5a1": {
+      "date": "2026-12-04",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "source": "hackernews"
+    },
+    "1afe0f51096b4ae4": {
+      "date": "2026-12-04",
+      "title": "Avoiding embarrassment is getting expensive",
+      "source": "hackernews"
+    },
+    "7632482e2c0f240d": {
+      "date": "2026-12-04",
+      "title": "An OS with no threads: The Actor Model",
+      "source": "hackernews"
+    },
+    "ac8d30631adc2511": {
+      "date": "2026-12-04",
+      "title": "Padistry",
+      "source": "producthunt"
+    },
+    "7ded9bcbad7889e5": {
+      "date": "2026-12-04",
+      "title": "Duospot",
+      "source": "producthunt"
+    },
+    "5d0132434e09424e": {
+      "date": "2026-12-04",
+      "title": "Deeta",
+      "source": "producthunt"
+    },
+    "7cc6b077d3a93ab9": {
+      "date": "2026-12-04",
+      "title": "Capies",
+      "source": "producthunt"
+    },
+    "fc0f6b80e64be70f": {
+      "date": "2026-12-04",
+      "title": "NotchOne",
+      "source": "producthunt"
+    },
+    "46ef07f4d2931a2d": {
+      "date": "2026-12-04",
+      "title": "I built a lightweight Coolify-style PaaS: one Go binary, ~200 MB idle, no Postgres to babysit",
+      "source": "devto"
+    },
+    "25b624adae5258da": {
+      "date": "2026-12-04",
+      "title": "The More I Learn About Programming, the Less I Feel I Know",
       "source": "devto"
     }
   }
