@@ -1,372 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T19:32:43.529483",
+  "last_updated": "2026-12-05T02:03:13.169068",
   "sent_items": {
-    "040045da2a7e4cc1": {
-      "date": "2026-11-04",
-      "title": "The Internals of PostgreSQL",
-      "source": "hackernews"
-    },
-    "e5ad0781641364e5": {
-      "date": "2026-11-04",
-      "title": "Japan's Jimi 'Mundane' Halloween Costumes of 2026",
-      "source": "hackernews"
-    },
-    "9ab4737d54a7a512": {
-      "date": "2026-11-04",
-      "title": "Show HN: Kairos – Open-source risk and fraud decisioning platform",
-      "source": "hackernews"
-    },
-    "1f4153c61e598d62": {
-      "date": "2026-11-04",
-      "title": "Calendarly",
-      "source": "producthunt"
-    },
-    "ca67163e8ea57d5c": {
-      "date": "2026-11-04",
-      "title": "SUN Web & API",
-      "source": "producthunt"
-    },
-    "932211200d6eec68": {
-      "date": "2026-11-04",
-      "title": "Infino AI",
-      "source": "producthunt"
-    },
-    "5d70083443507b9c": {
-      "date": "2026-11-04",
-      "title": "That's a Wrap on Hacktoberfest 2026! 🎃👻",
-      "source": "devto"
-    },
-    "f03c0c79a4360115": {
-      "date": "2026-11-04",
-      "title": "Stop Generating Changelogs from Git Commits: How I Fixed the 'WHY' Problem in ChangelogBot",
-      "source": "devto"
-    },
-    "94e2cc04681cd79d": {
-      "date": "2026-11-04",
-      "title": "My Harness Reported 0 Findings on 100 Files. All 100 Were Ignored.",
-      "source": "devto"
-    },
-    "611df1a3ba2ce139": {
-      "date": "2026-11-04",
-      "title": "C++26 Disapproved",
-      "source": "hackernews"
-    },
-    "1d1b20e1fe580acb": {
-      "date": "2026-11-04",
-      "title": "Jelly Sheet",
-      "source": "hackernews"
-    },
-    "f537940759792fbd": {
-      "date": "2026-11-04",
-      "title": "Giant canyon on Mars is still tectonically active",
-      "source": "hackernews"
-    },
-    "346bcc1177740879": {
-      "date": "2026-11-04",
-      "title": "Distinct cellular and genetic differences in colorectal cancer in young patients",
-      "source": "hackernews"
-    },
-    "f24afc0f273e19af": {
-      "date": "2026-11-04",
-      "title": "Show HN: Uncracked City, detective game where you question LLM suspects that lie",
-      "source": "hackernews"
-    },
-    "483e61dabb02728e": {
-      "date": "2026-11-04",
-      "title": "The lost malloc()",
-      "source": "hackernews"
-    },
-    "549146a591f64183": {
-      "date": "2026-11-04",
-      "title": "Fedora Linux 45",
-      "source": "producthunt"
-    },
-    "75004c376e31f291": {
-      "date": "2026-11-04",
-      "title": "OpusClip 4.0",
-      "source": "producthunt"
-    },
-    "acb82fcbb31a62ae": {
-      "date": "2026-11-04",
-      "title": "TrackEdge",
-      "source": "producthunt"
-    },
-    "d8d82a3b273b92a0": {
-      "date": "2026-11-04",
-      "title": "Hashference",
-      "source": "producthunt"
-    },
-    "34882b47785b0550": {
-      "date": "2026-11-04",
-      "title": "Deployed Yet?",
-      "source": "producthunt"
-    },
-    "9af4b36215090492": {
-      "date": "2026-11-04",
-      "title": "Resum",
-      "source": "producthunt"
-    },
-    "fd5e66cc579994b9": {
-      "date": "2026-11-04",
-      "title": "KREV AI",
-      "source": "producthunt"
-    },
-    "6a27ff4f04c13cb8": {
-      "date": "2026-11-04",
-      "title": "Hira",
-      "source": "producthunt"
-    },
-    "cc09da57f409739c": {
-      "date": "2026-11-04",
-      "title": "I lost half a day to an n8n workflow that was \"working.\" It never ran.",
-      "source": "devto"
-    },
-    "3f7c3394c846e23d": {
-      "date": "2026-11-04",
-      "title": "The A2A CLI and Rust: The Same Code, Three Ways to Serve It",
-      "source": "devto"
-    },
-    "650d7b059e4971a0": {
-      "date": "2026-11-04",
-      "title": "Your Agent Has a Side Door: Testing MCP Policy Beyond the Tool List",
-      "source": "devto"
-    },
-    "8dc07f40eb29d0bc": {
-      "date": "2026-11-04",
-      "title": "We're Building AI to Replace Ourselves. What's the Plan?",
-      "source": "devto"
-    },
-    "f08d8cf2c7baf95f": {
-      "date": "2026-11-04",
-      "title": "thedotmack / claude-mem",
-      "source": "github"
-    },
-    "f237853eb1a73300": {
-      "date": "2026-11-04",
-      "title": "Kitty 0.50",
-      "source": "hackernews"
-    },
-    "c3c7537eb8aa9962": {
-      "date": "2026-11-04",
-      "title": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux",
-      "source": "hackernews"
-    },
-    "2096e8ac2bec4ea7": {
-      "date": "2026-11-04",
-      "title": "Incident with Pull Requests, Git Operations and Issues",
-      "source": "hackernews"
-    },
-    "7dce5c954bb444fe": {
-      "date": "2026-11-04",
-      "title": "Verification Is Not Knowledge: Science needs more than answers",
-      "source": "hackernews"
-    },
-    "e0063faa53a43691": {
-      "date": "2026-11-04",
-      "title": "AI is forcing us to pay off 40 years of technical debt",
-      "source": "hackernews"
-    },
-    "63f27d4a292f2827": {
-      "date": "2026-11-04",
-      "title": "Prelulu",
-      "source": "producthunt"
-    },
-    "775015e2aeb03cf5": {
-      "date": "2026-11-04",
-      "title": "Country Filter for X",
-      "source": "producthunt"
-    },
-    "e90731c27cc2cb15": {
-      "date": "2026-11-04",
-      "title": "Eyecon",
-      "source": "producthunt"
-    },
-    "2256ea2b1bce8e3f": {
-      "date": "2026-11-04",
-      "title": "Rungle",
-      "source": "producthunt"
-    },
-    "e03ab0d11ebd42d4": {
-      "date": "2026-11-04",
-      "title": "kosa8",
-      "source": "producthunt"
-    },
-    "8a080a19e7684f78": {
-      "date": "2026-11-04",
-      "title": "github / spec-kit",
-      "source": "github"
-    },
-    "40370f04263de4dd": {
-      "date": "2026-11-04",
-      "title": "The-PR-Agent / pr-agent",
-      "source": "github"
-    },
-    "7c09473f1ffc3548": {
-      "date": "2026-11-04",
-      "title": "harry0703 / MoneyPrinterTurbo",
-      "source": "github"
-    },
-    "e706b9497e72d210": {
-      "date": "2026-11-04",
-      "title": "MichaelCade / 90DaysOfDevOps",
-      "source": "github"
-    },
-    "1b3010101444e047": {
-      "date": "2026-11-04",
-      "title": "scenario-labs / skills",
-      "source": "github"
-    },
-    "2677871501af1ca8": {
-      "date": "2026-11-04",
-      "title": "North Korean fake job interview led to $6.3B Binance heist",
-      "source": "hackernews"
-    },
-    "0aec9b0a7190a74f": {
-      "date": "2026-11-04",
-      "title": "AMD expects to outsell Intel in Q4 for the first time in history",
-      "source": "hackernews"
-    },
-    "a50ff7a6697a4857": {
-      "date": "2026-11-04",
-      "title": "Adding Window Functions to a Spreadsheet",
-      "source": "hackernews"
-    },
-    "ea9d3dc2f54f6443": {
-      "date": "2026-11-04",
-      "title": "Letting users trust their own MCP clients, without opening a phishing hole",
-      "source": "hackernews"
-    },
-    "c63caf17c7ce815a": {
-      "date": "2026-11-04",
-      "title": "Sonari",
-      "source": "producthunt"
-    },
-    "b2332349691fc30d": {
-      "date": "2026-11-04",
-      "title": "QualityLayer",
-      "source": "producthunt"
-    },
-    "ebe4e3c037db2e9f": {
-      "date": "2026-11-04",
-      "title": "After 5 years, Wasp 1.0 is coming: a 6-month plan for our full-stack JS framework",
-      "source": "devto"
-    },
-    "e879eb7b018a8c6a": {
-      "date": "2026-11-04",
-      "title": "More of the Java API, and an Experiment With Unity Games",
-      "source": "devto"
-    },
-    "ad9d70a0ad219dbe": {
-      "date": "2026-11-04",
-      "title": "PostgreSQL 19's sequence replication only catches up when you tell it to",
-      "source": "devto"
-    },
-    "cf5ffcc58c4126cc": {
-      "date": "2026-11-04",
-      "title": "What I Learned Managing a Full Project with Antigravity",
-      "source": "devto"
-    },
-    "96cdf5eb1a650bad": {
-      "date": "2026-11-04",
-      "title": "How I build products with AI: from a brainstorm to a production release",
-      "source": "devto"
-    },
-    "fe85244c84ec35b1": {
-      "date": "2026-11-04",
-      "title": "Your Login Works. Now Prove Who Did What",
-      "source": "devto"
-    },
-    "40d09c755ed5ba0b": {
-      "date": "2026-11-04",
-      "title": "FareedKhan-dev / kimi-k3-in-c",
-      "source": "github"
-    },
-    "2a4f190b580ce22d": {
-      "date": "2026-11-04",
-      "title": "Thysrael / Horizon",
-      "source": "github"
-    },
-    "e88742ea7574fc3a": {
-      "date": "2026-11-04",
-      "title": "Residential proxies detected on White House network",
-      "source": "hackernews"
-    },
-    "28058186e6404b58": {
-      "date": "2026-11-04",
-      "title": "A new Go API for JSON",
-      "source": "hackernews"
-    },
-    "407b2e87d0a0ae20": {
-      "date": "2026-11-04",
-      "title": "Ripple-65B Preview: U.S. Open-Weight SOTA on Agentic Coding",
-      "source": "hackernews"
-    },
-    "3b1f47cdc064a4d8": {
-      "date": "2026-11-04",
-      "title": "Progress on provable inference for large language models",
-      "source": "hackernews"
-    },
-    "796ba5e48b446a4e": {
-      "date": "2026-11-04",
-      "title": "Insects don't swarm at LED lights",
-      "source": "hackernews"
-    },
-    "e4996b3df05736c6": {
-      "date": "2026-11-04",
-      "title": "Show HN: After a decade of reversing, I got co-op working in DOS Wing Commander",
-      "source": "hackernews"
-    },
-    "ba5444cde365c478": {
-      "date": "2026-11-04",
-      "title": "Qualcomm Cloud AI 100 Ultra – 150W AI Accelerator Card with 128GB at 548GB/s",
-      "source": "hackernews"
-    },
-    "c04be0b95ed01246": {
-      "date": "2026-11-04",
-      "title": "Conductor Is Joining Meta",
-      "source": "hackernews"
-    },
-    "a61f4645237ec8c0": {
-      "date": "2026-11-04",
-      "title": "Freeport Markets",
-      "source": "producthunt"
-    },
-    "c1ac03b19c473553": {
-      "date": "2026-11-04",
-      "title": "Virelo",
-      "source": "producthunt"
-    },
-    "f0d158215380ff3c": {
-      "date": "2026-11-04",
-      "title": "TellPip",
-      "source": "producthunt"
-    },
-    "972f26ddb9b47ba5": {
-      "date": "2026-11-04",
-      "title": "Scared to Publish Your First Technical Article? Don't Be. I'll Be There to Read It",
-      "source": "devto"
-    },
-    "9202f262d9085a37": {
-      "date": "2026-11-04",
-      "title": "Meet Necoz! 😸 Small. Simple. Useful.",
-      "source": "devto"
-    },
-    "f959883233d3618a": {
-      "date": "2026-11-04",
-      "title": "\"Mandatory user verification\" on DEV is a scam. Here's how to spot it in 30 seconds.",
-      "source": "devto"
-    },
-    "7babf28183194ee8": {
-      "date": "2026-11-04",
-      "title": "Join the Presage SmartSpectra SDK Challenge: $3,000 in Prizes Across 10 Winners!",
-      "source": "devto"
-    },
-    "35dd257d908a9b80": {
-      "date": "2026-11-04",
-      "title": "Securing an Angular Firebase AI App with Email/Password Authentication (Part 3: Lightweight Home Scr",
-      "source": "devto"
-    },
     "668e659f8e833fc0": {
       "date": "2026-11-05",
       "title": "Kimi K3.1 Pro model weights are out",
@@ -9061,6 +8696,51 @@
       "date": "2026-12-04",
       "title": "Do I need a laptop with a lot of RAM in 2026?",
       "source": "devto"
+    },
+    "71f10941abb679df": {
+      "date": "2026-12-05",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "source": "hackernews"
+    },
+    "0b555ef6ffa4f30e": {
+      "date": "2026-12-05",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "source": "hackernews"
+    },
+    "13c4e0f33f85af61": {
+      "date": "2026-12-05",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "source": "hackernews"
+    },
+    "98e28417bbe9a949": {
+      "date": "2026-12-05",
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "source": "hackernews"
+    },
+    "548ccd4810ac2613": {
+      "date": "2026-12-05",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "source": "hackernews"
+    },
+    "c91dc5f7daf988fa": {
+      "date": "2026-12-05",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "source": "hackernews"
+    },
+    "faac5014439c8b14": {
+      "date": "2026-12-05",
+      "title": "AI Mobile Testing",
+      "source": "producthunt"
+    },
+    "afba4a0bc3e19ee9": {
+      "date": "2026-12-05",
+      "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
+      "source": "devto"
+    },
+    "c1274a37282698c1": {
+      "date": "2026-12-05",
+      "title": "BitterSecurity / Decepticon",
+      "source": "github"
     }
   }
 }
