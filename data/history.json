@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T02:03:13.169068",
+  "last_updated": "2026-12-05T10:48:14.948540",
   "sent_items": {
     "668e659f8e833fc0": {
       "date": "2026-11-05",
@@ -8740,6 +8740,121 @@
     "c1274a37282698c1": {
       "date": "2026-12-05",
       "title": "BitterSecurity / Decepticon",
+      "source": "github"
+    },
+    "ee1771a275f2307f": {
+      "date": "2026-12-05",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "source": "hackernews"
+    },
+    "6d8e0ed4ab2a671d": {
+      "date": "2026-12-05",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "source": "hackernews"
+    },
+    "7ce732bca1cd15b3": {
+      "date": "2026-12-05",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "source": "hackernews"
+    },
+    "58590e37576999d9": {
+      "date": "2026-12-05",
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "source": "hackernews"
+    },
+    "635892d3a62c8081": {
+      "date": "2026-12-05",
+      "title": "NSA, NIST, and post-quantum cryptography",
+      "source": "hackernews"
+    },
+    "6eec1d0c499979ad": {
+      "date": "2026-12-05",
+      "title": "FreeHand",
+      "source": "hackernews"
+    },
+    "cb3b2e11cf9ed6d7": {
+      "date": "2026-12-05",
+      "title": "California to require businesses to provide customers with human support",
+      "source": "hackernews"
+    },
+    "ea2ac66cb8c10f9b": {
+      "date": "2026-12-05",
+      "title": "Burrow for Mac",
+      "source": "producthunt"
+    },
+    "2140b02f73528e82": {
+      "date": "2026-12-05",
+      "title": "Excalideo",
+      "source": "producthunt"
+    },
+    "1fdf59dff900a0c7": {
+      "date": "2026-12-05",
+      "title": "Toat",
+      "source": "producthunt"
+    },
+    "57eeb71899df1410": {
+      "date": "2026-12-05",
+      "title": "Quantum Guard for Mac",
+      "source": "producthunt"
+    },
+    "cdba99d107fa368b": {
+      "date": "2026-12-05",
+      "title": "Naksa",
+      "source": "producthunt"
+    },
+    "d549a470394c1bde": {
+      "date": "2026-12-05",
+      "title": "Backup Atlas",
+      "source": "producthunt"
+    },
+    "591965be98369a23": {
+      "date": "2026-12-05",
+      "title": "DockDoor Pro",
+      "source": "producthunt"
+    },
+    "ca24bcb2c5aeba83": {
+      "date": "2026-12-05",
+      "title": "Molmo 3",
+      "source": "producthunt"
+    },
+    "8615b1fc8d023a5e": {
+      "date": "2026-12-05",
+      "title": "I Built a Programming Language with Inline Assembly in 5 Hours (On a $150 Phone). Here’s How H-Code ",
+      "source": "devto"
+    },
+    "879d2c94d8dd7668": {
+      "date": "2026-12-05",
+      "title": "Day 99: One Link Short and a Header I Did Not Send",
+      "source": "devto"
+    },
+    "f4f993b4bf74f441": {
+      "date": "2026-12-05",
+      "title": "jundot / omlx",
+      "source": "github"
+    },
+    "4242e51e337ac7d2": {
+      "date": "2026-12-05",
+      "title": "unslothai / unsloth",
+      "source": "github"
+    },
+    "cbba30503920c619": {
+      "date": "2026-12-05",
+      "title": "Niko1221 / Strata",
+      "source": "github"
+    },
+    "33c1188cbc5fdc75": {
+      "date": "2026-12-05",
+      "title": "figma / mcp-server-guide",
+      "source": "github"
+    },
+    "4b4cf6b011e27df5": {
+      "date": "2026-12-05",
+      "title": "VoltAgent / awesome-design-md",
+      "source": "github"
+    },
+    "b134c9e9da86fcae": {
+      "date": "2026-12-05",
+      "title": "ArnasDon / wacrm",
       "source": "github"
     }
   }
