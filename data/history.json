@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T13:39:36.906697",
+  "last_updated": "2026-12-05T19:01:34.310355",
   "sent_items": {
     "668e659f8e833fc0": {
       "date": "2026-11-05",
@@ -8910,6 +8910,91 @@
     "1fa3b643b4795800": {
       "date": "2026-12-05",
       "title": "Show DEV: I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
+      "source": "devto"
+    },
+    "093ea95fa5929bfa": {
+      "date": "2026-12-05",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "source": "hackernews"
+    },
+    "5a7dfd93e3800ab9": {
+      "date": "2026-12-05",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "source": "hackernews"
+    },
+    "ea01d4aedb6377dc": {
+      "date": "2026-12-05",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "source": "hackernews"
+    },
+    "524ca109e8626e38": {
+      "date": "2026-12-05",
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "source": "hackernews"
+    },
+    "b9c075d603742af3": {
+      "date": "2026-12-05",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "source": "hackernews"
+    },
+    "3120426151d92506": {
+      "date": "2026-12-05",
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "source": "hackernews"
+    },
+    "37ea8983164489db": {
+      "date": "2026-12-05",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "source": "hackernews"
+    },
+    "b4e143c50c8227bc": {
+      "date": "2026-12-05",
+      "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+      "source": "hackernews"
+    },
+    "ce8620f2b3648316": {
+      "date": "2026-12-05",
+      "title": "Notion Notetaker",
+      "source": "producthunt"
+    },
+    "b6fb5105cbe8f345": {
+      "date": "2026-12-05",
+      "title": "Personae",
+      "source": "producthunt"
+    },
+    "e534ca13e5c4d285": {
+      "date": "2026-12-05",
+      "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+      "source": "devto"
+    },
+    "a72706e06ec14c9e": {
+      "date": "2026-12-05",
+      "title": "Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monu",
+      "source": "devto"
+    },
+    "9ea3f35f4da739d0": {
+      "date": "2026-12-05",
+      "title": "Before AI, we made our slop by hand: a brief museum tour",
+      "source": "devto"
+    },
+    "884fb492061d8612": {
+      "date": "2026-12-05",
+      "title": "Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage",
+      "source": "devto"
+    },
+    "86f9b50274244725": {
+      "date": "2026-12-05",
+      "title": "Day 100: An Alarm With No Subscriber and App Gateway Built in Seconds",
+      "source": "devto"
+    },
+    "3a44067c9cfc657b": {
+      "date": "2026-12-05",
+      "title": "What happens to MongoDB writes when the primary dies",
+      "source": "devto"
+    },
+    "e467e4384011c5e7": {
+      "date": "2026-12-05",
+      "title": "Run a Nightscout-style follower on the new AWS Amplify: Postgres, sign-in and the app on one platfor",
       "source": "devto"
     }
   }
