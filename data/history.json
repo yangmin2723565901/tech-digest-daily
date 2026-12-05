@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T10:48:14.948540",
+  "last_updated": "2026-12-05T13:39:36.906697",
   "sent_items": {
     "668e659f8e833fc0": {
       "date": "2026-11-05",
@@ -8856,6 +8856,61 @@
       "date": "2026-12-05",
       "title": "ArnasDon / wacrm",
       "source": "github"
+    },
+    "c493d34173d8e52c": {
+      "date": "2026-12-05",
+      "title": "Attention Costs $100k",
+      "source": "hackernews"
+    },
+    "34e11a79a39d7b54": {
+      "date": "2026-12-05",
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "source": "hackernews"
+    },
+    "5edac9b3e02d9de4": {
+      "date": "2026-12-05",
+      "title": "Why not rewrite ESLint in Rust?",
+      "source": "hackernews"
+    },
+    "920fc11a5962559d": {
+      "date": "2026-12-05",
+      "title": "EmuStudio 0.50 – write and debug code on vintage computers",
+      "source": "hackernews"
+    },
+    "6b15e3639cda5596": {
+      "date": "2026-12-05",
+      "title": "SHOTCOUNT",
+      "source": "producthunt"
+    },
+    "90882474ef52168b": {
+      "date": "2026-12-05",
+      "title": "AsoX",
+      "source": "producthunt"
+    },
+    "7b64b6f31c6fb6e5": {
+      "date": "2026-12-05",
+      "title": "Deskora",
+      "source": "producthunt"
+    },
+    "8fd717d04f17cf54": {
+      "date": "2026-12-05",
+      "title": "Little Guard",
+      "source": "producthunt"
+    },
+    "36f4d775adcc3750": {
+      "date": "2026-12-05",
+      "title": "Hannes Free Music Tools",
+      "source": "producthunt"
+    },
+    "e84fa5798e4d1654": {
+      "date": "2026-12-05",
+      "title": "ccdeck",
+      "source": "producthunt"
+    },
+    "1fa3b643b4795800": {
+      "date": "2026-12-05",
+      "title": "Show DEV: I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
+      "source": "devto"
     }
   }
 }
