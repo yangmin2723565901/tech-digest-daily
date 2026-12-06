@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T13:52:06.632816",
+  "last_updated": "2026-12-06T17:27:29.222477",
   "sent_items": {
     "63d91c874eeca1b4": {
       "date": "2026-11-06",
@@ -8826,6 +8826,56 @@
       "date": "2026-12-06",
       "title": "RinDig / icm-architect",
       "source": "github"
+    },
+    "b6398f5c103fbc92": {
+      "date": "2026-12-06",
+      "title": "Local models are good enough now",
+      "source": "hackernews"
+    },
+    "2b2c8dfbc1baaf8c": {
+      "date": "2026-12-06",
+      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "source": "hackernews"
+    },
+    "815858912d8e01d2": {
+      "date": "2026-12-06",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "source": "hackernews"
+    },
+    "fe38d1140b712f52": {
+      "date": "2026-12-06",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "source": "hackernews"
+    },
+    "fd9dc5cb4ea3e93d": {
+      "date": "2026-12-06",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "source": "hackernews"
+    },
+    "7611b1d881fca6d5": {
+      "date": "2026-12-06",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "source": "hackernews"
+    },
+    "2783fd7fb9c4eb8b": {
+      "date": "2026-12-06",
+      "title": "Making It Easier to Build and Ship Games on Xbox",
+      "source": "hackernews"
+    },
+    "53df03651f0d856c": {
+      "date": "2026-12-06",
+      "title": "PandaProbe",
+      "source": "producthunt"
+    },
+    "1d972656b48ac5d7": {
+      "date": "2026-12-06",
+      "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
+      "source": "devto"
+    },
+    "3fdbeedd30fbb6ef": {
+      "date": "2026-12-06",
+      "title": "From Slides to Websites: I Gave My Speaker Notes a Promotion",
+      "source": "devto"
     }
   }
 }
