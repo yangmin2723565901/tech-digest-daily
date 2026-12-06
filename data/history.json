@@ -1,362 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-05T19:01:34.310355",
+  "last_updated": "2026-12-06T00:59:03.210934",
   "sent_items": {
-    "668e659f8e833fc0": {
-      "date": "2026-11-05",
-      "title": "Kimi K3.1 Pro model weights are out",
-      "source": "hackernews"
-    },
-    "59e97b968299dca3": {
-      "date": "2026-11-05",
-      "title": "A thousand fewer paths to root",
-      "source": "hackernews"
-    },
-    "f4d3e3dc3e196eca": {
-      "date": "2026-11-05",
-      "title": "Images 2.6",
-      "source": "hackernews"
-    },
-    "b7700106fdd98ef2": {
-      "date": "2026-11-05",
-      "title": "Starfall – Affordable, routine access to microgravity",
-      "source": "hackernews"
-    },
-    "6e371f811987b3dd": {
-      "date": "2026-11-05",
-      "title": "Hacking the Xbox 360 Hypervisor Part 3: Bad Update Improvements",
-      "source": "hackernews"
-    },
-    "181b9e4ce1412a0e": {
-      "date": "2026-11-05",
-      "title": "Svelte 5 Isn't Pure Compiler Magic: How Runes, Fine-Grained Signals, and Direct DOM Mutations Actual",
-      "source": "devto"
-    },
-    "ae34cdcd54f104c2": {
-      "date": "2026-11-05",
-      "title": "How Hackers Weaponized DEV.to's Mention System to Spread a Phishing Scam",
-      "source": "devto"
-    },
-    "48b41d13c8d50f2f": {
-      "date": "2026-11-05",
-      "title": "Crows, Moths, and Makefiles: How 300 Megabytes of Crow DNA Explains Why a 20-Kilobyte Scar File Outs",
-      "source": "devto"
-    },
-    "ed5271f8b3ff6bdc": {
-      "date": "2026-11-05",
-      "title": "Leveling the Playing Field: Building a 100% Offline Kubernetes Docs RAG Exam Assistant with Web AI, ",
-      "source": "devto"
-    },
-    "ac6aa35cc60f8f34": {
-      "date": "2026-11-05",
-      "title": "Lemmings CSS Animation",
-      "source": "hackernews"
-    },
-    "036a41a97a025ada": {
-      "date": "2026-11-05",
-      "title": "Spreading Liquid with Three.js",
-      "source": "hackernews"
-    },
-    "9fb0b0467e5a128c": {
-      "date": "2026-11-05",
-      "title": "Altera Announces Agilex 2X, a Complete FPGA and SoC Portfolio",
-      "source": "hackernews"
-    },
-    "25bea5b6556f236d": {
-      "date": "2026-11-05",
-      "title": "TextEdit vs. Pages",
-      "source": "hackernews"
-    },
-    "de8aecfb886a203e": {
-      "date": "2026-11-05",
-      "title": "Pinku",
-      "source": "producthunt"
-    },
-    "f55369884d619cbd": {
-      "date": "2026-11-05",
-      "title": "Tao Browser",
-      "source": "producthunt"
-    },
-    "f20c7d05e53cf442": {
-      "date": "2026-11-05",
-      "title": "Keel",
-      "source": "producthunt"
-    },
-    "25a5a665d7431513": {
-      "date": "2026-11-05",
-      "title": "Paws",
-      "source": "producthunt"
-    },
-    "d62cd00073e131a4": {
-      "date": "2026-11-05",
-      "title": "backlane",
-      "source": "producthunt"
-    },
-    "1d105bb00648f731": {
-      "date": "2026-11-05",
-      "title": "Seamcult",
-      "source": "producthunt"
-    },
-    "0f2a91d4a5c3dec5": {
-      "date": "2026-11-05",
-      "title": "ChatNest",
-      "source": "producthunt"
-    },
-    "570d5ae1de68ddb7": {
-      "date": "2026-11-05",
-      "title": "Clocknext",
-      "source": "producthunt"
-    },
-    "20a4fec4d13677f9": {
-      "date": "2026-11-05",
-      "title": "Gemma 4 E2B in JAX on One TPU v5e: bf16 or 4-Bit, Python or Rust, and How It Stands Against vLLM",
-      "source": "devto"
-    },
-    "8ed11f9c07a08ee3": {
-      "date": "2026-11-05",
-      "title": "garrytan / gstack",
-      "source": "github"
-    },
-    "2caa86b22c2c5c97": {
-      "date": "2026-11-05",
-      "title": "Baidu released ERNIE 5.5 Flash Base",
-      "source": "hackernews"
-    },
-    "c5b87c42396f4f26": {
-      "date": "2026-11-05",
-      "title": "Partial Operator Precedence",
-      "source": "hackernews"
-    },
-    "3a79ec4f3ae88239": {
-      "date": "2026-11-05",
-      "title": "Awesome repositories are no longer awesome",
-      "source": "hackernews"
-    },
-    "de4a86af4af11b2c": {
-      "date": "2026-11-05",
-      "title": "Sshole",
-      "source": "hackernews"
-    },
-    "96d82d046ec6d7b0": {
-      "date": "2026-11-05",
-      "title": "Glasshand",
-      "source": "producthunt"
-    },
-    "a674004daa754ffa": {
-      "date": "2026-11-05",
-      "title": "CC Auto Review",
-      "source": "producthunt"
-    },
-    "0318700fc043f0b6": {
-      "date": "2026-11-05",
-      "title": "Pushary for Teams",
-      "source": "producthunt"
-    },
-    "835ef976e2f5ec56": {
-      "date": "2026-11-05",
-      "title": "AI Employees by Easy-Peasy.AI",
-      "source": "producthunt"
-    },
-    "1f0486c69f82e34f": {
-      "date": "2026-11-05",
-      "title": "Living Brain",
-      "source": "producthunt"
-    },
-    "9a3ff6e00aa570e9": {
-      "date": "2026-11-05",
-      "title": "Wingmen",
-      "source": "producthunt"
-    },
-    "5dd64baa63eaae17": {
-      "date": "2026-11-05",
-      "title": "ChatGPT Images 2.6",
-      "source": "producthunt"
-    },
-    "4ca7892c81c62e8a": {
-      "date": "2026-11-05",
-      "title": "WebMCP Attack Lab: Can an E-Shop Hijack Your AI Agent?",
-      "source": "devto"
-    },
-    "193b081c9ab76f54": {
-      "date": "2026-11-05",
-      "title": "lz4 / lz4",
-      "source": "github"
-    },
-    "69c7eb76fe0b1fcc": {
-      "date": "2026-11-05",
-      "title": "google / skills",
-      "source": "github"
-    },
-    "c34811c59d2df7cc": {
-      "date": "2026-11-05",
-      "title": "vercel-labs / agent-browser",
-      "source": "github"
-    },
-    "30408734ead09cf2": {
-      "date": "2026-11-05",
-      "title": "ConardLi / garden-skills",
-      "source": "github"
-    },
-    "104b57e9a4316877": {
-      "date": "2026-11-05",
-      "title": "microsoft / VibeVoice",
-      "source": "github"
-    },
-    "a36b75d6368ee8f6": {
-      "date": "2026-11-05",
-      "title": "Alpine Linux Security Advisory: OpenSSH-server password authentication bypass",
-      "source": "hackernews"
-    },
-    "69a6104d0a904e24": {
-      "date": "2026-11-05",
-      "title": "Download your favourite YouTube videos",
-      "source": "hackernews"
-    },
-    "4e4712f6a7635f1d": {
-      "date": "2026-11-05",
-      "title": "Motorola Signature 27 with GrapheneOS support",
-      "source": "hackernews"
-    },
-    "114b9a3993ccb7e1": {
-      "date": "2026-11-05",
-      "title": "September in Servo: <progress>, rounded rectangles, and more",
-      "source": "hackernews"
-    },
-    "31b9146c613bf07c": {
-      "date": "2026-11-05",
-      "title": "The Lisp curse, now coming to your ecosystem",
-      "source": "hackernews"
-    },
-    "6258d65ecf22d9c0": {
-      "date": "2026-11-05",
-      "title": "My psychophysics as a bilateral cochlear implant user",
-      "source": "hackernews"
-    },
-    "72648fe1edd1b885": {
-      "date": "2026-11-05",
-      "title": "The Stacks Project, Formalized in Lean",
-      "source": "hackernews"
-    },
-    "445d1f8a4a77e2d6": {
-      "date": "2026-11-05",
-      "title": "Window Sweaters",
-      "source": "hackernews"
-    },
-    "22aa2c65c4b43a15": {
-      "date": "2026-11-05",
-      "title": "Launch HN: Rivet (YC W23) – Scale and Orchestrate Agents on S3",
-      "source": "hackernews"
-    },
-    "9d0b103802ed37ed": {
-      "date": "2026-11-05",
-      "title": "TextKit",
-      "source": "producthunt"
-    },
-    "378686a89bace820": {
-      "date": "2026-11-05",
-      "title": "Tencent Hy4",
-      "source": "producthunt"
-    },
-    "d11fe8e7051d2a4e": {
-      "date": "2026-11-05",
-      "title": "SafetyClip",
-      "source": "producthunt"
-    },
-    "6c96ce1049cb7936": {
-      "date": "2026-11-05",
-      "title": "Plan Stamping, for Software",
-      "source": "devto"
-    },
-    "c0b2b7f09f05b9e6": {
-      "date": "2026-11-05",
-      "title": "Don't Write Markdown Files for Your Coding Agent. Write Scripts.",
-      "source": "devto"
-    },
-    "4207e8422637ecc5": {
-      "date": "2026-11-05",
-      "title": "A Maintainer's Advice on Contributing to Open Source in 2026",
-      "source": "devto"
-    },
-    "73d5b96204ea7f26": {
-      "date": "2026-11-05",
-      "title": "Find the production agent failures that every health check misses",
-      "source": "devto"
-    },
-    "93e289fb642b855f": {
-      "date": "2026-11-05",
-      "title": "From Google Drive to Syncthing over Tailscale",
-      "source": "devto"
-    },
-    "1862c7d33457e302": {
-      "date": "2026-11-05",
-      "title": "Nuxt CLI v4 Is Great for AI Coding Agents",
-      "source": "devto"
-    },
-    "2d35245106a9a297": {
-      "date": "2026-11-05",
-      "title": "Kagi Search for Everyone",
-      "source": "hackernews"
-    },
-    "140b259f41f08c4d": {
-      "date": "2026-11-05",
-      "title": "Goodbye from Salon",
-      "source": "hackernews"
-    },
-    "513ae11503c4d5a5": {
-      "date": "2026-11-05",
-      "title": "MS Paint Remote Code Execution Vulnerability",
-      "source": "hackernews"
-    },
-    "502687729cd2f976": {
-      "date": "2026-11-05",
-      "title": "The Hackintosh Reborn",
-      "source": "hackernews"
-    },
-    "6efc00abc1aa13bf": {
-      "date": "2026-11-05",
-      "title": "Claude Code sends your email address to websites",
-      "source": "hackernews"
-    },
-    "277aff7b44d339c1": {
-      "date": "2026-11-05",
-      "title": "Tencent Launches Hy4, One of the Leading Open-Source AI Models",
-      "source": "hackernews"
-    },
-    "89b612fed572ce77": {
-      "date": "2026-11-05",
-      "title": "The Cost of Blogging",
-      "source": "hackernews"
-    },
-    "94d12dc43f38ac46": {
-      "date": "2026-11-05",
-      "title": "Maritime",
-      "source": "producthunt"
-    },
-    "cd7b2708d01d38ce": {
-      "date": "2026-11-05",
-      "title": "Rerun",
-      "source": "producthunt"
-    },
-    "3af311e17e3f8d55": {
-      "date": "2026-11-05",
-      "title": "Congrats to the Kaggle Benchmarking Challenge Winners!",
-      "source": "devto"
-    },
-    "cefaccb89ec69433": {
-      "date": "2026-11-05",
-      "title": "Trocar de provedor não deveria ser uma dor de cabeça",
-      "source": "devto"
-    },
-    "875c681b38496fc1": {
-      "date": "2026-11-05",
-      "title": "Android 17 on a 4.9 Kernel: LineageOS 24.0 on the Pixel 3a",
-      "source": "devto"
-    },
-    "6bbb3d4ece3d27d9": {
-      "date": "2026-11-05",
-      "title": "The Fibonacci Spiral Is Secretly a Straight Line",
-      "source": "devto"
-    },
     "63d91c874eeca1b4": {
       "date": "2026-11-06",
       "title": "Inkling 2 Small",
@@ -8995,6 +8640,56 @@
     "e467e4384011c5e7": {
       "date": "2026-12-05",
       "title": "Run a Nightscout-style follower on the new AWS Amplify: Postgres, sign-in and the app on one platfor",
+      "source": "devto"
+    },
+    "c6e80b48629602de": {
+      "date": "2026-12-06",
+      "title": "RSS Still Works",
+      "source": "hackernews"
+    },
+    "ec4f668273058791": {
+      "date": "2026-12-06",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "source": "hackernews"
+    },
+    "336d35d3a1d70e8c": {
+      "date": "2026-12-06",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "source": "hackernews"
+    },
+    "f96fb93c1032240d": {
+      "date": "2026-12-06",
+      "title": "Cryptography rumors are getting more specific",
+      "source": "hackernews"
+    },
+    "b2e284d47b93520e": {
+      "date": "2026-12-06",
+      "title": "I'm Archiving the GTK Bindings",
+      "source": "hackernews"
+    },
+    "88318955cad2a099": {
+      "date": "2026-12-06",
+      "title": "The bitter lesson for agent memory",
+      "source": "hackernews"
+    },
+    "2381cac675caa4e0": {
+      "date": "2026-12-06",
+      "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails F",
+      "source": "devto"
+    },
+    "7b0cfaa207cd9417": {
+      "date": "2026-12-06",
+      "title": "C# 15 Unpacked: Extension Indexers, or How to Teach Old Types New Tricks",
+      "source": "devto"
+    },
+    "0e51802e58539d4c": {
+      "date": "2026-12-06",
+      "title": "AI and post-quantum cryptography: don't panic, but take inventory",
+      "source": "devto"
+    },
+    "c07baa93456051d6": {
+      "date": "2026-12-06",
+      "title": "Logtide 1.8.0: Our p95 Was Wrong (Metrics Rebuilt, Plus MCP for AI Agents)",
       "source": "devto"
     }
   }
