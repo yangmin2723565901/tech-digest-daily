@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T00:59:03.210934",
+  "last_updated": "2026-12-06T08:38:25.909925",
   "sent_items": {
     "63d91c874eeca1b4": {
       "date": "2026-11-06",
@@ -8691,6 +8691,86 @@
       "date": "2026-12-06",
       "title": "Logtide 1.8.0: Our p95 Was Wrong (Metrics Rebuilt, Plus MCP for AI Agents)",
       "source": "devto"
+    },
+    "70b5eceb070f87c3": {
+      "date": "2026-12-06",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "source": "hackernews"
+    },
+    "3806cfff2d501128": {
+      "date": "2026-12-06",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "source": "hackernews"
+    },
+    "8c88f9a4f1dcd7a5": {
+      "date": "2026-12-06",
+      "title": "Open Music Theory",
+      "source": "hackernews"
+    },
+    "f3a88a140eada058": {
+      "date": "2026-12-06",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "source": "hackernews"
+    },
+    "4fdd9096efdaa2d4": {
+      "date": "2026-12-06",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "source": "hackernews"
+    },
+    "b80753b592145512": {
+      "date": "2026-12-06",
+      "title": "Two-Photon Mesoscope",
+      "source": "hackernews"
+    },
+    "6386224be353bda8": {
+      "date": "2026-12-06",
+      "title": "Minisign 2 Is Here",
+      "source": "hackernews"
+    },
+    "cb0f0fe697c33c68": {
+      "date": "2026-12-06",
+      "title": "The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving",
+      "source": "devto"
+    },
+    "2a6d7bdd5e3c1a05": {
+      "date": "2026-12-06",
+      "title": "The AI Was Right, but the UI Made It Look Wrong",
+      "source": "devto"
+    },
+    "f3d6e91e2ea9279d": {
+      "date": "2026-12-06",
+      "title": "Illusionist reveal their cards! The mysterry of the 3 words CV!",
+      "source": "devto"
+    },
+    "1edbebb89b75745e": {
+      "date": "2026-12-06",
+      "title": "2026 Year in Code",
+      "source": "producthunt"
+    },
+    "95072406958e3b78": {
+      "date": "2026-12-06",
+      "title": "Taonest",
+      "source": "producthunt"
+    },
+    "17fb4e4f18c56b30": {
+      "date": "2026-12-06",
+      "title": "Spyfolio",
+      "source": "producthunt"
+    },
+    "5091f54ac5ff4f98": {
+      "date": "2026-12-06",
+      "title": "HideTheRest",
+      "source": "producthunt"
+    },
+    "568599e756a0190c": {
+      "date": "2026-12-06",
+      "title": "the kluc",
+      "source": "producthunt"
+    },
+    "3ef1be024386ea71": {
+      "date": "2026-12-06",
+      "title": "Qwen4-35B-A3B",
+      "source": "producthunt"
     }
   }
 }
