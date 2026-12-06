@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T17:27:29.222477",
+  "last_updated": "2026-12-06T23:37:51.868705",
   "sent_items": {
     "63d91c874eeca1b4": {
       "date": "2026-11-06",
@@ -8875,6 +8875,71 @@
     "3fdbeedd30fbb6ef": {
       "date": "2026-12-06",
       "title": "From Slides to Websites: I Gave My Speaker Notes a Promotion",
+      "source": "devto"
+    },
+    "ed98c16f3a40a4fb": {
+      "date": "2026-12-06",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "source": "hackernews"
+    },
+    "5d6fe895dca0ccff": {
+      "date": "2026-12-06",
+      "title": "I randomly started caring about coconut water",
+      "source": "hackernews"
+    },
+    "32507e81656d6d42": {
+      "date": "2026-12-06",
+      "title": "How fast can you break an elliptic curve?",
+      "source": "hackernews"
+    },
+    "946b9b40ca965761": {
+      "date": "2026-12-06",
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "source": "hackernews"
+    },
+    "5a2580f60dc2063a": {
+      "date": "2026-12-06",
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "source": "hackernews"
+    },
+    "1d407593154005fd": {
+      "date": "2026-12-06",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "source": "hackernews"
+    },
+    "33d76b17dd6d7645": {
+      "date": "2026-12-06",
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "source": "hackernews"
+    },
+    "60ba9c3915b57cd2": {
+      "date": "2026-12-06",
+      "title": "jesdga95 / basalt",
+      "source": "github"
+    },
+    "2db06969756e3813": {
+      "date": "2026-12-06",
+      "title": "🐾 DEV Pet Corner #9: Show Us Your Pets!",
+      "source": "devto"
+    },
+    "526294e1ef37dcea": {
+      "date": "2026-12-06",
+      "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
+      "source": "devto"
+    },
+    "87aae6b906fb7196": {
+      "date": "2026-12-06",
+      "title": "browser() — A React API for Browser-Only UI 🎉",
+      "source": "devto"
+    },
+    "9227b90dc7f299e9": {
+      "date": "2026-12-06",
+      "title": "Hashing an open file in Rust without /dev/fd",
+      "source": "devto"
+    },
+    "5015eb6586cc0142": {
+      "date": "2026-12-06",
+      "title": "Steer Your Coding Agents, Don't Babysit Them",
       "source": "devto"
     }
   }
