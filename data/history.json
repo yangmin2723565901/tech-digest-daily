@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T08:38:25.909925",
+  "last_updated": "2026-12-06T13:52:06.632816",
   "sent_items": {
     "63d91c874eeca1b4": {
       "date": "2026-11-06",
@@ -8771,6 +8771,61 @@
       "date": "2026-12-06",
       "title": "Qwen4-35B-A3B",
       "source": "producthunt"
+    },
+    "fcdf71baed3d9e47": {
+      "date": "2026-12-06",
+      "title": "The need for at least a third mobile OS option",
+      "source": "hackernews"
+    },
+    "722f76b75392bc21": {
+      "date": "2026-12-06",
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "source": "hackernews"
+    },
+    "ebda03a0367479ec": {
+      "date": "2026-12-06",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "source": "hackernews"
+    },
+    "288aa329dbcf0931": {
+      "date": "2026-12-06",
+      "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+      "source": "hackernews"
+    },
+    "398c9cd316a15ed9": {
+      "date": "2026-12-06",
+      "title": "How Hot Are Mitochondria?",
+      "source": "hackernews"
+    },
+    "a9598d91c7c6259b": {
+      "date": "2026-12-06",
+      "title": "Necoz Has 53 Cats and Still No House!! 🐈💥",
+      "source": "devto"
+    },
+    "835fc270462ffbd6": {
+      "date": "2026-12-06",
+      "title": "One Research Loop on Three Native Agent Stacks: Google ADK, Strands and Microsoft Agent Framework Co",
+      "source": "devto"
+    },
+    "9d0e6004c12fb60a": {
+      "date": "2026-12-06",
+      "title": "I swapped nginx for Caddy and lost my access log without noticing",
+      "source": "devto"
+    },
+    "e452335c677edab4": {
+      "date": "2026-12-06",
+      "title": "Staying useful as a software engineer when agents write the code",
+      "source": "devto"
+    },
+    "9660013ea25c5cd2": {
+      "date": "2026-12-06",
+      "title": "debpalash / VoiceStudio",
+      "source": "github"
+    },
+    "bb8d66ca1238326e": {
+      "date": "2026-12-06",
+      "title": "RinDig / icm-architect",
+      "source": "github"
     }
   }
 }
