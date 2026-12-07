@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-07T16:02:14.085591",
+  "last_updated": "2026-12-07T16:09:40.339134",
   "sent_items": {
     "fbc1c235706b5216": {
       "date": "2026-11-07",
@@ -8741,6 +8741,31 @@
       "date": "2026-12-07",
       "title": "tt-a1i / archify",
       "source": "github"
+    },
+    "5ab87fbfce9cd725": {
+      "date": "2026-12-07",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "source": "hackernews"
+    },
+    "03543d53ff9919b0": {
+      "date": "2026-12-07",
+      "title": "Postproxy Ads",
+      "source": "producthunt"
+    },
+    "87cd41fea0abac00": {
+      "date": "2026-12-07",
+      "title": "Virtual Audio Cable",
+      "source": "producthunt"
+    },
+    "11194467b0ced43c": {
+      "date": "2026-12-07",
+      "title": "Index for Mac",
+      "source": "producthunt"
+    },
+    "e9e940dee0d50fd4": {
+      "date": "2026-12-07",
+      "title": "Xtensio for Claude and ChatGPT",
+      "source": "producthunt"
     }
   }
 }
