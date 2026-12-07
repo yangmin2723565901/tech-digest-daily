@@ -1,392 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T23:37:51.868705",
+  "last_updated": "2026-12-07T04:35:20.530324",
   "sent_items": {
-    "63d91c874eeca1b4": {
-      "date": "2026-11-06",
-      "title": "Inkling 2 Small",
-      "source": "hackernews"
-    },
-    "d7f94fb6efa34d65": {
-      "date": "2026-11-06",
-      "title": "Show HN: Firenook – Firebase emulators in Rust: 40× faster writes, 10× less RAM",
-      "source": "hackernews"
-    },
-    "e4869183dec6c463": {
-      "date": "2026-11-06",
-      "title": "Cosyra",
-      "source": "producthunt"
-    },
-    "6aaaef2ce5fc15d2": {
-      "date": "2026-11-06",
-      "title": "Stitch.ai",
-      "source": "producthunt"
-    },
-    "0301efb1b53fd32a": {
-      "date": "2026-11-06",
-      "title": "An AI Testing Presentation Became the Final Push for Organizational Change at My Company",
-      "source": "devto"
-    },
-    "ee493abbadc06cbd": {
-      "date": "2026-11-06",
-      "title": "One Markdown File Can Hijack Your AI Coding Agent: The Hidden Cost of Blindly Trusting AGENTS.md",
-      "source": "devto"
-    },
-    "7f41cc5d9b2d0d78": {
-      "date": "2026-11-06",
-      "title": "Blender's UI and Runtime: Much Faster Than GPUI",
-      "source": "hackernews"
-    },
-    "6ea76c05c1740585": {
-      "date": "2026-11-06",
-      "title": "Pwn.college",
-      "source": "hackernews"
-    },
-    "bdf3d7d37b43de9b": {
-      "date": "2026-11-06",
-      "title": "Kugelblitz – Mac-Native Google Earth Alternative",
-      "source": "hackernews"
-    },
-    "67fdb7602cf0b10b": {
-      "date": "2026-11-06",
-      "title": "Dutch 'idealist' bank ASN blocks non-Google Android, including GrapheneOS",
-      "source": "hackernews"
-    },
-    "9b06195685cb983d": {
-      "date": "2026-11-06",
-      "title": "Multiplayer tanks that demolish real buildings from OpenStreetMap",
-      "source": "hackernews"
-    },
-    "cacce48fb973842d": {
-      "date": "2026-11-06",
-      "title": "App Store 2026 in numbers: AI, pricing, abandoned apps",
-      "source": "hackernews"
-    },
-    "33eb3fce9ac125ca": {
-      "date": "2026-11-06",
-      "title": "Living beyond the limits of survival: wood ants trapped in a gigantic pitfall (2016)",
-      "source": "hackernews"
-    },
-    "5618856fa5231cc8": {
-      "date": "2026-11-06",
-      "title": "Koltrix",
-      "source": "producthunt"
-    },
-    "0326bf1e3ac226bc": {
-      "date": "2026-11-06",
-      "title": "Wisp",
-      "source": "producthunt"
-    },
-    "051de43777328a57": {
-      "date": "2026-11-06",
-      "title": "TraceX",
-      "source": "producthunt"
-    },
-    "742e03eac8e8c47d": {
-      "date": "2026-11-06",
-      "title": "Translucent AI",
-      "source": "producthunt"
-    },
-    "63e53a86124b9d4d": {
-      "date": "2026-11-06",
-      "title": "Shipnoted",
-      "source": "producthunt"
-    },
-    "c98af472ca405229": {
-      "date": "2026-11-06",
-      "title": "SafeGrd",
-      "source": "producthunt"
-    },
-    "ea0fe996fdc20211": {
-      "date": "2026-11-06",
-      "title": "pwned.coffee",
-      "source": "producthunt"
-    },
-    "e1b64ed775041aa6": {
-      "date": "2026-11-06",
-      "title": "Cursor Craft",
-      "source": "producthunt"
-    },
-    "b039e548ba425c8d": {
-      "date": "2026-11-06",
-      "title": "Every keyboard is a mechanical keyboard with Klicky",
-      "source": "devto"
-    },
-    "cf8dc50f8749b617": {
-      "date": "2026-11-06",
-      "title": "🤷‍♀️ Soul Searching Amid Tech Frustrations",
-      "source": "devto"
-    },
-    "18817e0638eb0ead": {
-      "date": "2026-11-06",
-      "title": "Will AI Make Abstractions Obsolete?",
-      "source": "devto"
-    },
-    "b492ec56ce07d876": {
-      "date": "2026-11-06",
-      "title": "zed-industries / zed",
-      "source": "github"
-    },
-    "c1697eee13b5b771": {
-      "date": "2026-11-06",
-      "title": "rails / rails",
-      "source": "github"
-    },
-    "ffd8d54208ace1f9": {
-      "date": "2026-11-06",
-      "title": "mpv-player / mpv",
-      "source": "github"
-    },
-    "7d96f7c53b45a7ca": {
-      "date": "2026-11-06",
-      "title": "react / react",
-      "source": "github"
-    },
-    "eea0e619ec07671d": {
-      "date": "2026-11-06",
-      "title": "angular / angular",
-      "source": "github"
-    },
-    "c720012084830783": {
-      "date": "2026-11-06",
-      "title": "symfony / symfony",
-      "source": "github"
-    },
-    "95404ed3901c6532": {
-      "date": "2026-11-06",
-      "title": "prometheus / prometheus",
-      "source": "github"
-    },
-    "429ceefb7bccd659": {
-      "date": "2026-11-06",
-      "title": "microsoft / vscode",
-      "source": "github"
-    },
-    "42200afb38663f77": {
-      "date": "2026-11-06",
-      "title": "nushell / nushell",
-      "source": "github"
-    },
-    "903ceae4648ba855": {
-      "date": "2026-11-06",
-      "title": "etcd-io / etcd",
-      "source": "github"
-    },
-    "9f9847c5cf87fbb5": {
-      "date": "2026-11-06",
-      "title": "openssl / openssl",
-      "source": "github"
-    },
-    "a8bccdd3fe281d09": {
-      "date": "2026-11-06",
-      "title": "From Linux to Wikipedia: How Volunteers Build the Internet",
-      "source": "hackernews"
-    },
-    "8e7c92be52404020": {
-      "date": "2026-11-06",
-      "title": "We've built an open-source feature flag server for 11 years",
-      "source": "hackernews"
-    },
-    "ed359bfc19a73a92": {
-      "date": "2026-11-06",
-      "title": "Rankfender v3.0",
-      "source": "producthunt"
-    },
-    "3dd6afb17abb680a": {
-      "date": "2026-11-06",
-      "title": "Enhanced for Todoist",
-      "source": "producthunt"
-    },
-    "864234c9634bc275": {
-      "date": "2026-11-06",
-      "title": "MacDupl",
-      "source": "producthunt"
-    },
-    "1dba4d8a880bb874": {
-      "date": "2026-11-06",
-      "title": "Letterpress-1",
-      "source": "producthunt"
-    },
-    "df729843f375a581": {
-      "date": "2026-11-06",
-      "title": "Native Tasks for Obsidian",
-      "source": "producthunt"
-    },
-    "2027327f5adbd5d5": {
-      "date": "2026-11-06",
-      "title": "AudioCentral",
-      "source": "producthunt"
-    },
-    "3a68e1aaa35c5fc3": {
-      "date": "2026-11-06",
-      "title": "BuildFerry",
-      "source": "producthunt"
-    },
-    "ff0269830e55a111": {
-      "date": "2026-11-06",
-      "title": "PostMyPace",
-      "source": "producthunt"
-    },
-    "948ead2ab61b1a9a": {
-      "date": "2026-11-06",
-      "title": "If Diwali Had a Git Commit History, Mine Would Be Full of Last-Minute Changes",
-      "source": "devto"
-    },
-    "e896324e5e8b7801": {
-      "date": "2026-11-06",
-      "title": "Tesla to wind down Cybertruck production",
-      "source": "hackernews"
-    },
-    "93df83b8b9016f3f": {
-      "date": "2026-11-06",
-      "title": "Deus Ex",
-      "source": "hackernews"
-    },
-    "4eabb5f27738ceda": {
-      "date": "2026-11-06",
-      "title": "Gemini Omni 1.2 Flash",
-      "source": "hackernews"
-    },
-    "64649f0cfd14dbf5": {
-      "date": "2026-11-06",
-      "title": "US FAA says it will phase out floppy disks from air traffic control by 2028",
-      "source": "hackernews"
-    },
-    "f1ef0ecbbb3895e4": {
-      "date": "2026-11-06",
-      "title": "First steps in bare-metal programming using UEFI",
-      "source": "hackernews"
-    },
-    "8bf6029768b8d6d7": {
-      "date": "2026-11-06",
-      "title": "Anthropic IPO valuation talks drop to $1.3T",
-      "source": "hackernews"
-    },
-    "9331981e2bbc1b20": {
-      "date": "2026-11-06",
-      "title": "Rune: A native GPU-rendered Rust UI framework for macOS, Windows, Linux and web",
-      "source": "hackernews"
-    },
-    "778cf63b85754d5f": {
-      "date": "2026-11-06",
-      "title": "Lippitt-Knoster in Practice (Field Notes for Managing Complex Projects)",
-      "source": "hackernews"
-    },
-    "b420d7588e3987bc": {
-      "date": "2026-11-06",
-      "title": "Magic Wonders",
-      "source": "producthunt"
-    },
-    "a2c2fc66f5d7ea7f": {
-      "date": "2026-11-06",
-      "title": "refern.",
-      "source": "producthunt"
-    },
-    "3262633d75d92dab": {
-      "date": "2026-11-06",
-      "title": "Openroster",
-      "source": "producthunt"
-    },
-    "939d924bd585d3ef": {
-      "date": "2026-11-06",
-      "title": "What was your win this week?",
-      "source": "devto"
-    },
-    "08807ae610467972": {
-      "date": "2026-11-06",
-      "title": "One Word, Two GPUs: Why Gemma 4 Answers the Same Question Differently on a Laptop and a Tesla T4",
-      "source": "devto"
-    },
-    "ebab2d4f86643b77": {
-      "date": "2026-11-06",
-      "title": "One word in a chat took my shop offline. I built it that way.",
-      "source": "devto"
-    },
-    "972a4785d9e846e1": {
-      "date": "2026-11-06",
-      "title": "Prisma ORM 7's Rust-free query engine speeds up queries and slows down cold starts",
-      "source": "devto"
-    },
-    "a27f72bae76ee486": {
-      "date": "2026-11-06",
-      "title": "Retro :: Spider-Paint",
-      "source": "devto"
-    },
-    "17ce120695ca3883": {
-      "date": "2026-11-06",
-      "title": "The central challenge of working with AI",
-      "source": "devto"
-    },
-    "73de156b3c59e8ca": {
-      "date": "2026-11-06",
-      "title": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
-      "source": "hackernews"
-    },
-    "7574b93a4909fb0d": {
-      "date": "2026-11-06",
-      "title": "AI is dramatically accelerating AI research",
-      "source": "hackernews"
-    },
-    "8dac27b5d3632217": {
-      "date": "2026-11-06",
-      "title": "Firecracker VM Escape: PwnEscape Part 2",
-      "source": "hackernews"
-    },
-    "5e526872025e9a49": {
-      "date": "2026-11-06",
-      "title": "The Ubuntu 26.04 Rust sudo is not compatible with standard sudo",
-      "source": "hackernews"
-    },
-    "280218cb71b524f4": {
-      "date": "2026-11-06",
-      "title": "Restaurant Delivery Payment-Skimming Campaign",
-      "source": "hackernews"
-    },
-    "9f9c8072457e090a": {
-      "date": "2026-11-06",
-      "title": "ChatGPT silently passes data between connectors and the bounty wants an ID card",
-      "source": "hackernews"
-    },
-    "171058d9a08ea5db": {
-      "date": "2026-11-06",
-      "title": "CATL Sodium Battery Hits LFP Cost Parity in 2026: 15,000 Cycles, 30-Year Life",
-      "source": "hackernews"
-    },
-    "9922ee3e9ad2f689": {
-      "date": "2026-11-06",
-      "title": "Textwhisk",
-      "source": "producthunt"
-    },
-    "a8bfac0de95c1a4d": {
-      "date": "2026-11-06",
-      "title": "axel.md",
-      "source": "producthunt"
-    },
-    "fbbb5b2cbd5bd639": {
-      "date": "2026-11-06",
-      "title": "Releasebeam",
-      "source": "producthunt"
-    },
-    "606e6cc01e90c80f": {
-      "date": "2026-11-06",
-      "title": "Alysis Code",
-      "source": "producthunt"
-    },
-    "9d82f56bda21d186": {
-      "date": "2026-11-06",
-      "title": "An Update on the Hacktoberfest Open-Source AI Challenge: Ghost in the Machine Winners",
-      "source": "devto"
-    },
-    "cc852b0b448f8b44": {
-      "date": "2026-11-06",
-      "title": "Ad Pulse Lab",
-      "source": "devto"
-    },
-    "4489f34b3f98b81c": {
-      "date": "2026-11-06",
-      "title": "Retro Techno Generator: Your Pulse Plays 90s Acid Techno, Your Dancing Plays the Filters",
-      "source": "devto"
-    },
     "fbc1c235706b5216": {
       "date": "2026-11-07",
       "title": "Libghostty 1.0",
@@ -8941,6 +8556,36 @@
       "date": "2026-12-06",
       "title": "Steer Your Coding Agents, Don't Babysit Them",
       "source": "devto"
+    },
+    "d7db7ebe836ea606": {
+      "date": "2026-12-07",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "source": "hackernews"
+    },
+    "22c404767f3aca5b": {
+      "date": "2026-12-07",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "source": "hackernews"
+    },
+    "c36074baadd1020b": {
+      "date": "2026-12-07",
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "source": "hackernews"
+    },
+    "17a40a229c21423d": {
+      "date": "2026-12-07",
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "source": "hackernews"
+    },
+    "8861b5a361e5c03e": {
+      "date": "2026-12-07",
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "source": "hackernews"
+    },
+    "8819364a33b0b7af": {
+      "date": "2026-12-07",
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "source": "hackernews"
     }
   }
 }
