@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-07T04:35:20.530324",
+  "last_updated": "2026-12-07T16:02:14.085591",
   "sent_items": {
     "fbc1c235706b5216": {
       "date": "2026-11-07",
@@ -8586,6 +8586,161 @@
       "date": "2026-12-07",
       "title": "FreeCAD 26.3 released, moving to three releases a year",
       "source": "hackernews"
+    },
+    "83aa4a9ba465bc1b": {
+      "date": "2026-12-07",
+      "title": "Hardware design rules you should never break",
+      "source": "hackernews"
+    },
+    "0003e8865ed2b608": {
+      "date": "2026-12-07",
+      "title": "RCE Exploit in TeamViewer",
+      "source": "hackernews"
+    },
+    "bbb4d0dcd608f867": {
+      "date": "2026-12-07",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "source": "hackernews"
+    },
+    "38aa0f83a9e89f28": {
+      "date": "2026-12-07",
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "source": "hackernews"
+    },
+    "54196c5a4ce5a138": {
+      "date": "2026-12-07",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "source": "hackernews"
+    },
+    "e93ba1e38b4e6dad": {
+      "date": "2026-12-07",
+      "title": "The smooth 4D Poincaré conjecture is false",
+      "source": "hackernews"
+    },
+    "2a87ff3e72164146": {
+      "date": "2026-12-07",
+      "title": "Tesla and SpaceX end talks over blockbuster merger",
+      "source": "hackernews"
+    },
+    "00c61fd60fea81b6": {
+      "date": "2026-12-07",
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "source": "hackernews"
+    },
+    "a95fcdaef7d3bd85": {
+      "date": "2026-12-07",
+      "title": "Bento: Take Software Apart",
+      "source": "hackernews"
+    },
+    "bfd25f954f3be312": {
+      "date": "2026-12-07",
+      "title": "Volumetric 3D based on two-frequency upconversion of Er3-doped Tellurite (2024)",
+      "source": "hackernews"
+    },
+    "69e8af1ff2eac6cf": {
+      "date": "2026-12-07",
+      "title": "OpenBase by Afterfault",
+      "source": "producthunt"
+    },
+    "3e7d9505b1c7f35a": {
+      "date": "2026-12-07",
+      "title": "Hook Demo",
+      "source": "producthunt"
+    },
+    "144ba5db60ab5aee": {
+      "date": "2026-12-07",
+      "title": "Prestream",
+      "source": "producthunt"
+    },
+    "aea9934e5e7fdccf": {
+      "date": "2026-12-07",
+      "title": "Ante",
+      "source": "producthunt"
+    },
+    "d7e527f482521124": {
+      "date": "2026-12-07",
+      "title": "Centaur Video",
+      "source": "producthunt"
+    },
+    "e3dc3884e8390a94": {
+      "date": "2026-12-07",
+      "title": "Verduni",
+      "source": "producthunt"
+    },
+    "9bf429f86979bdcc": {
+      "date": "2026-12-07",
+      "title": "HippO",
+      "source": "producthunt"
+    },
+    "db361150d2966adb": {
+      "date": "2026-12-07",
+      "title": "Motn 2.0",
+      "source": "producthunt"
+    },
+    "6275b628b793b464": {
+      "date": "2026-12-07",
+      "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV",
+      "source": "devto"
+    },
+    "9a49fdc19a04e34b": {
+      "date": "2026-12-07",
+      "title": "The Startup Café, Part 3: 17 More Chairs at the Table ☕",
+      "source": "devto"
+    },
+    "3e15d28e9115cf52": {
+      "date": "2026-12-07",
+      "title": "I built a Necoz-inspired website to see who doesn't follow you back on GitHub 🙈🙉",
+      "source": "devto"
+    },
+    "df030b5a1a2ec25a": {
+      "date": "2026-12-07",
+      "title": "Meme Monday",
+      "source": "devto"
+    },
+    "99f13a81dd56fb79": {
+      "date": "2026-12-07",
+      "title": "The latent heat of developer tools",
+      "source": "devto"
+    },
+    "9d6d27d7c4680224": {
+      "date": "2026-12-07",
+      "title": "Testing bug reports that never touched a SQLite database",
+      "source": "devto"
+    },
+    "70a21a8bafc25599": {
+      "date": "2026-12-07",
+      "title": "From Self-Sustaining Agents to \"Binge Building\": Are We Entering Software’s Avatar Era?",
+      "source": "devto"
+    },
+    "2f51b72af43a25a9": {
+      "date": "2026-12-07",
+      "title": "magnitudedev / magnitude",
+      "source": "github"
+    },
+    "7bb91b22d2f13d50": {
+      "date": "2026-12-07",
+      "title": "lukasz-madon / awesome-remote-job",
+      "source": "github"
+    },
+    "0de3a5ec56eaa8c4": {
+      "date": "2026-12-07",
+      "title": "flectar / mail",
+      "source": "github"
+    },
+    "35aca3f1442fb94f": {
+      "date": "2026-12-07",
+      "title": "jackwener / OpenCLI",
+      "source": "github"
+    },
+    "81263f9ad8eca089": {
+      "date": "2026-12-07",
+      "title": "avelino / awesome-go",
+      "source": "github"
+    },
+    "717af6605a957a5c": {
+      "date": "2026-12-07",
+      "title": "tt-a1i / archify",
+      "source": "github"
     }
   }
 }
