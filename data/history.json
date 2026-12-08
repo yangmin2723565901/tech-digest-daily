@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T05:05:35.976114",
+  "last_updated": "2026-12-08T15:49:32.991499",
   "sent_items": {
     "9e21cade4343fdd6": {
       "date": "2026-11-08",
@@ -8516,6 +8516,181 @@
       "date": "2026-12-08",
       "title": "Bench & Whiskers #01 - Watching What Happens on the Wire Before `if` Makes Sense 🐾",
       "source": "devto"
+    },
+    "ed887525d2ce96c0": {
+      "date": "2026-12-08",
+      "title": "HashiCorp Has Been Breached",
+      "source": "hackernews"
+    },
+    "bf551124e482a211": {
+      "date": "2026-12-08",
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "source": "hackernews"
+    },
+    "fd4fa1603a4f60c6": {
+      "date": "2026-12-08",
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "source": "hackernews"
+    },
+    "f724d9ea3451d203": {
+      "date": "2026-12-08",
+      "title": "Donald Knuth, Near the End",
+      "source": "hackernews"
+    },
+    "43221224f792d381": {
+      "date": "2026-12-08",
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "source": "hackernews"
+    },
+    "7071de7f6e0fdae1": {
+      "date": "2026-12-08",
+      "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+      "source": "hackernews"
+    },
+    "b69b316a1bc39ee0": {
+      "date": "2026-12-08",
+      "title": "Updates to R2 Pricing in 2027",
+      "source": "hackernews"
+    },
+    "b77ccf799424bbf1": {
+      "date": "2026-12-08",
+      "title": "Australia Post Hacked",
+      "source": "hackernews"
+    },
+    "060aa26497ba15aa": {
+      "date": "2026-12-08",
+      "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
+      "source": "hackernews"
+    },
+    "0d72e46b8401399f": {
+      "date": "2026-12-08",
+      "title": "Trigger.dev: Agent observability",
+      "source": "producthunt"
+    },
+    "3245429f96cf2d19": {
+      "date": "2026-12-08",
+      "title": "Built to Orchestrate",
+      "source": "producthunt"
+    },
+    "2a773beca9125738": {
+      "date": "2026-12-08",
+      "title": "Weave Code Max",
+      "source": "producthunt"
+    },
+    "f562d29a4152bb52": {
+      "date": "2026-12-08",
+      "title": "Wenya",
+      "source": "producthunt"
+    },
+    "3476a23f6bcba574": {
+      "date": "2026-12-08",
+      "title": "Fish Audio Transcribe Stream 2",
+      "source": "producthunt"
+    },
+    "5ae98c0abc3d155b": {
+      "date": "2026-12-08",
+      "title": "Webinar AI Skill by AXL",
+      "source": "producthunt"
+    },
+    "26dd96e639713b9a": {
+      "date": "2026-12-08",
+      "title": "KidWarden",
+      "source": "producthunt"
+    },
+    "62d81715f55ea253": {
+      "date": "2026-12-08",
+      "title": "Sparkle",
+      "source": "producthunt"
+    },
+    "8c5a5eb23503ce4c": {
+      "date": "2026-12-08",
+      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+      "source": "devto"
+    },
+    "c0f555a632c9f274": {
+      "date": "2026-12-08",
+      "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
+      "source": "devto"
+    },
+    "9f0f506d77bd1dcc": {
+      "date": "2026-12-08",
+      "title": "Ugly Sweater CSS: Grogu",
+      "source": "devto"
+    },
+    "54fad86e5aa369f6": {
+      "date": "2026-12-08",
+      "title": "Let Local Models Do the Heavy Lifting, Keep Claude for the Thinking: 70 Measured Sessions",
+      "source": "devto"
+    },
+    "a45cf9095c18c583": {
+      "date": "2026-12-08",
+      "title": "Amazon Ergo Review: Fast, Open and Cheap for Coding Agents",
+      "source": "devto"
+    },
+    "5a30bad0b37c2c16": {
+      "date": "2026-12-08",
+      "title": "I Built a Pixel-Art Village for Founders: Meet The Startup Cafe ☕",
+      "source": "devto"
+    },
+    "80d0acbb383b0af8": {
+      "date": "2026-12-08",
+      "title": "What's the One Thing You Never Let AI Touch in Your Codebase?",
+      "source": "devto"
+    },
+    "8b0b5d1e5ca32e92": {
+      "date": "2026-12-08",
+      "title": "Since TCA 1.9.3, Effect.cancel(id:) cancels when the effect is built",
+      "source": "devto"
+    },
+    "1fef1e040f229114": {
+      "date": "2026-12-08",
+      "title": "I read a million HTTPS certificates in 25 minutes. 257 were made to look like someone else's brand",
+      "source": "devto"
+    },
+    "690133b234f5d628": {
+      "date": "2026-12-08",
+      "title": "helm / helm",
+      "source": "github"
+    },
+    "9a16f8b0667e86a0": {
+      "date": "2026-12-08",
+      "title": "ruvnet / ruflo",
+      "source": "github"
+    },
+    "8c8e366b29222f7a": {
+      "date": "2026-12-08",
+      "title": "prettier / prettier",
+      "source": "github"
+    },
+    "6d4e9fa2d9f5a1a8": {
+      "date": "2026-12-08",
+      "title": "fluxcd / flux2",
+      "source": "github"
+    },
+    "4d8e922de101f720": {
+      "date": "2026-12-08",
+      "title": "rohitg00 / ai-engineering-from-scratch",
+      "source": "github"
+    },
+    "8042bfc68ffa4e4a": {
+      "date": "2026-12-08",
+      "title": "elastic / elasticsearch",
+      "source": "github"
+    },
+    "a2c9c4617f9b3de5": {
+      "date": "2026-12-08",
+      "title": "nodejs / node",
+      "source": "github"
+    },
+    "4904be9e5493ce72": {
+      "date": "2026-12-08",
+      "title": "rancher / rancher",
+      "source": "github"
+    },
+    "2844fb5f4495aa40": {
+      "date": "2026-12-08",
+      "title": "goharbor / harbor",
+      "source": "github"
     }
   }
 }
