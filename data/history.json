@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T15:49:32.991499",
+  "last_updated": "2026-12-08T16:47:44.625226",
   "sent_items": {
     "9e21cade4343fdd6": {
       "date": "2026-11-08",
@@ -8691,6 +8691,56 @@
       "date": "2026-12-08",
       "title": "goharbor / harbor",
       "source": "github"
+    },
+    "e39b62cb88deb94c": {
+      "date": "2026-12-08",
+      "title": "LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech",
+      "source": "hackernews"
+    },
+    "b8fdc4cfa308b5ee": {
+      "date": "2026-12-08",
+      "title": "The Singularity",
+      "source": "hackernews"
+    },
+    "3f7fd78861d45f9e": {
+      "date": "2026-12-08",
+      "title": "Wakerig",
+      "source": "producthunt"
+    },
+    "2eaf095225b95123": {
+      "date": "2026-12-08",
+      "title": "Supermux Applets",
+      "source": "producthunt"
+    },
+    "8eda8f166d70f085": {
+      "date": "2026-12-08",
+      "title": "Jolt",
+      "source": "producthunt"
+    },
+    "c713075850e86131": {
+      "date": "2026-12-08",
+      "title": "Aux Browser",
+      "source": "producthunt"
+    },
+    "2360b3c0f55dc042": {
+      "date": "2026-12-08",
+      "title": "Agent+ by Tarrasmart",
+      "source": "producthunt"
+    },
+    "bbfb19000d7825ff": {
+      "date": "2026-12-08",
+      "title": "Remix 2.0",
+      "source": "producthunt"
+    },
+    "172a8c1b2962087c": {
+      "date": "2026-12-08",
+      "title": "Deckbell",
+      "source": "producthunt"
+    },
+    "005d189a5e2799d1": {
+      "date": "2026-12-08",
+      "title": "What a DigitalOcean Droplet's shutdown action actually does",
+      "source": "devto"
     }
   }
 }
