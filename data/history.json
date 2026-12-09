@@ -1,297 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T16:47:44.625226",
+  "last_updated": "2026-12-09T02:15:28.095063",
   "sent_items": {
-    "9e21cade4343fdd6": {
-      "date": "2026-11-08",
-      "title": "Making any integer with four 2s (2025)",
-      "source": "hackernews"
-    },
-    "f125758bf1676853": {
-      "date": "2026-11-08",
-      "title": "Amsterdam School",
-      "source": "hackernews"
-    },
-    "14f502feec421fdb": {
-      "date": "2026-11-08",
-      "title": "How to Master AWS for AI?",
-      "source": "devto"
-    },
-    "fd76eb13ab293994": {
-      "date": "2026-11-08",
-      "title": "Goodbye Claude, Hello Pi",
-      "source": "hackernews"
-    },
-    "17fcd025b0654fdf": {
-      "date": "2026-11-08",
-      "title": "GitHub Down Again?",
-      "source": "hackernews"
-    },
-    "de9ac2546f54c3d6": {
-      "date": "2026-11-08",
-      "title": "Clj.rs – a Clojure dialect implemented in Rust",
-      "source": "hackernews"
-    },
-    "18728764bc8b999c": {
-      "date": "2026-11-08",
-      "title": "Kirlian Photography: Building Your Own Equipment",
-      "source": "hackernews"
-    },
-    "d2ac7c707cf16248": {
-      "date": "2026-11-08",
-      "title": "Agent memory needs its OpenTelemetry moment",
-      "source": "hackernews"
-    },
-    "2e9471ce76debd81": {
-      "date": "2026-11-08",
-      "title": "WaveDudeNext 2D Wave Simulator",
-      "source": "hackernews"
-    },
-    "c3a3d7066b3ff113": {
-      "date": "2026-11-08",
-      "title": "I'm Rewriting IBM SPSS Statistics in 100% Safe Rust, Alone",
-      "source": "hackernews"
-    },
-    "163bc6737b1b9b79": {
-      "date": "2026-11-08",
-      "title": "New typeface using intricate designs from Shakespeare's First Folio (2023)",
-      "source": "hackernews"
-    },
-    "ba3eac388614990e": {
-      "date": "2026-11-08",
-      "title": "Frameboy by World Labs",
-      "source": "producthunt"
-    },
-    "4d38d614739886c4": {
-      "date": "2026-11-08",
-      "title": "Keypause",
-      "source": "producthunt"
-    },
-    "771dcc949faf1d54": {
-      "date": "2026-11-08",
-      "title": "Zigzag Browser",
-      "source": "producthunt"
-    },
-    "b94ceb6bc3333533": {
-      "date": "2026-11-08",
-      "title": "NotchIsland",
-      "source": "producthunt"
-    },
-    "d557334bb1895d70": {
-      "date": "2026-11-08",
-      "title": "Tilde ",
-      "source": "producthunt"
-    },
-    "1b6e4ea6cd7b4d25": {
-      "date": "2026-11-08",
-      "title": "DocsAlot for customer support",
-      "source": "producthunt"
-    },
-    "295519286459c624": {
-      "date": "2026-11-08",
-      "title": "Inkling 2 Small",
-      "source": "producthunt"
-    },
-    "ab33b3ca0150128b": {
-      "date": "2026-11-08",
-      "title": "Agent Clan",
-      "source": "producthunt"
-    },
-    "36311c1c6e53e4a1": {
-      "date": "2026-11-08",
-      "title": "Your “Private” Search Engine Might Run on Bing. This One Builds Its Own Index",
-      "source": "devto"
-    },
-    "3a2e1a4a36f3c51a": {
-      "date": "2026-11-08",
-      "title": "The Correct Timestamp Was in My Agent's Prompt. It Still Said We Were Talking.",
-      "source": "devto"
-    },
-    "15917eceab4207b9": {
-      "date": "2026-11-08",
-      "title": "An agent told me it deployed. I asked the server, and the containers were a day old",
-      "source": "devto"
-    },
-    "04bdbe6173d260d4": {
-      "date": "2026-11-08",
-      "title": "Finding Xanadu: Inside a JRPG classic translation 15 years in the making",
-      "source": "hackernews"
-    },
-    "5a9dfe3a25ab72d4": {
-      "date": "2026-11-08",
-      "title": "Petered (what happens after the Peter Principle)",
-      "source": "hackernews"
-    },
-    "02213e80548b5253": {
-      "date": "2026-11-08",
-      "title": "Deduplication",
-      "source": "producthunt"
-    },
-    "b8ecec6568829ffe": {
-      "date": "2026-11-08",
-      "title": "Textly",
-      "source": "producthunt"
-    },
-    "e7da33b73cfc5e6f": {
-      "date": "2026-11-08",
-      "title": "NotchX",
-      "source": "producthunt"
-    },
-    "b3eb8aa33167cef7": {
-      "date": "2026-11-08",
-      "title": "Sage2 by Levanto Labs",
-      "source": "producthunt"
-    },
-    "3c1ea37104303a75": {
-      "date": "2026-11-08",
-      "title": "Redis 8.12-rc1's roaring bitmap type shrinks a sparse bitmap from 24MB to 239KB",
-      "source": "devto"
-    },
-    "f8e337bcddf75d9c": {
-      "date": "2026-11-08",
-      "title": "A Builder in CDMX: Flu Edition",
-      "source": "devto"
-    },
-    "d86624c8bda24fcc": {
-      "date": "2026-11-08",
-      "title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
-      "source": "hackernews"
-    },
-    "54f6cf4df594dfeb": {
-      "date": "2026-11-08",
-      "title": "Tesla Hasn't Had a Successful New Product Launch Since JB Straubel Stepped Down",
-      "source": "hackernews"
-    },
-    "68dda9590590f48d": {
-      "date": "2026-11-08",
-      "title": "OpenAI raises $11B at a $1.25T valuation",
-      "source": "hackernews"
-    },
-    "26e008892f43fa47": {
-      "date": "2026-11-08",
-      "title": "Writing as a thinking tool",
-      "source": "hackernews"
-    },
-    "ff3c0ab6f054824e": {
-      "date": "2026-11-08",
-      "title": "Porting Android 16 to my blind mother's keypad phone",
-      "source": "hackernews"
-    },
-    "23a96ced728f9349": {
-      "date": "2026-11-08",
-      "title": "JIT bitmap text rendering for microcontrollers",
-      "source": "hackernews"
-    },
-    "57d5e447fcc143f1": {
-      "date": "2026-11-08",
-      "title": "The Reconstruction of Torn Documents",
-      "source": "hackernews"
-    },
-    "e3ee55049fc1f797": {
-      "date": "2026-11-08",
-      "title": "I'm not a fan of Deno's security model (2024)",
-      "source": "hackernews"
-    },
-    "1f5d5db013e707db": {
-      "date": "2026-11-08",
-      "title": "Zigzag Browser",
-      "source": "producthunt"
-    },
-    "13df77a00c234c33": {
-      "date": "2026-11-08",
-      "title": "anthropics / claude-quickstarts",
-      "source": "github"
-    },
-    "685c56ef2ba74370": {
-      "date": "2026-11-08",
-      "title": "google-deepmind / mujoco",
-      "source": "github"
-    },
-    "bbcb19269f944482": {
-      "date": "2026-11-08",
-      "title": "Necoz Has a New Home on DEV! 🐈🎉",
-      "source": "devto"
-    },
-    "12b592fa90d43ae4": {
-      "date": "2026-11-08",
-      "title": "Don't Write More Prompts. Install These 10 Trending 'Skills' Instead",
-      "source": "devto"
-    },
-    "0d953eabeeaa59e7": {
-      "date": "2026-11-08",
-      "title": "Freeing AI from the Terminal: How We Built SwitchWarRoom to Turn Coding Agents into SRE Teammates in",
-      "source": "devto"
-    },
-    "cdd403835efbb017": {
-      "date": "2026-11-08",
-      "title": "I'm 13 and Built a Private, On-Device Photo Editor: APIC vs Canva, Adobe Express, Photopea & remove.",
-      "source": "devto"
-    },
-    "b929df64f903baac": {
-      "date": "2026-11-08",
-      "title": "Agent memory: how Claude repairs wrong notes with dreaming",
-      "source": "devto"
-    },
-    "26c26634af8a20ab": {
-      "date": "2026-11-08",
-      "title": "Breathe as One: a two-phone co-op game you win by breathing together",
-      "source": "devto"
-    },
-    "a5f23dd24d671fe3": {
-      "date": "2026-11-08",
-      "title": "Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders",
-      "source": "hackernews"
-    },
-    "685e075f61d87ba6": {
-      "date": "2026-11-08",
-      "title": "Declarative Dragging",
-      "source": "hackernews"
-    },
-    "3658a6c2127a878f": {
-      "date": "2026-11-08",
-      "title": "RAM Altman: Linux Script Emails Sam Altman Daily How Much Unused RAM in Your PC",
-      "source": "hackernews"
-    },
-    "a1fdbd28bea1a276": {
-      "date": "2026-11-08",
-      "title": "Nvidia Board of Directors Is Investigating Jensen Huang",
-      "source": "hackernews"
-    },
-    "5f7f7d5b4dd0c406": {
-      "date": "2026-11-08",
-      "title": "Outlook.com Is Quietly Rejecting Email from Domains Without DMARC",
-      "source": "hackernews"
-    },
-    "a550c998d7507431": {
-      "date": "2026-11-08",
-      "title": "Dux: Free, open-source Wayland desktop shell with file manager and theming",
-      "source": "hackernews"
-    },
-    "4f905989086d018b": {
-      "date": "2026-11-08",
-      "title": "How I Fight AI Brain Fry",
-      "source": "hackernews"
-    },
-    "0c0ca2968e76c9e2": {
-      "date": "2026-11-08",
-      "title": "Edward Hopper's Iconic Painting, \"Nighthawks",
-      "source": "hackernews"
-    },
-    "0087a93d9f73b19d": {
-      "date": "2026-11-08",
-      "title": "Engine Off: My 2026 Hackathon Run Is Over",
-      "source": "devto"
-    },
-    "ec2c5ab0e1e44b7f": {
-      "date": "2026-11-08",
-      "title": "🐾 DEV Pet Corner #5: Show Us Your Pets!",
-      "source": "devto"
-    },
-    "77b3b29c02f63aa3": {
-      "date": "2026-11-08",
-      "title": "Your Swing and JavaFX Code on iPhone, Android and the Web",
-      "source": "devto"
-    },
     "5e9708ee298bcdd9": {
       "date": "2026-11-09",
       "title": "Nvidia CEO Jensen Huang's letter to staff about affair",
@@ -8740,6 +8450,101 @@
     "005d189a5e2799d1": {
       "date": "2026-12-08",
       "title": "What a DigitalOcean Droplet's shutdown action actually does",
+      "source": "devto"
+    },
+    "ff3d671b2afcac86": {
+      "date": "2026-12-09",
+      "title": "Nano Banana 3",
+      "source": "hackernews"
+    },
+    "cd91faae6209e4a6": {
+      "date": "2026-12-09",
+      "title": "State of AI, 2026",
+      "source": "hackernews"
+    },
+    "87db295391f7fb68": {
+      "date": "2026-12-09",
+      "title": "Vega",
+      "source": "hackernews"
+    },
+    "f3503e4332e6b584": {
+      "date": "2026-12-09",
+      "title": "After the Lead Detonation in Iowa",
+      "source": "hackernews"
+    },
+    "c905ffd78c2b0a91": {
+      "date": "2026-12-09",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "source": "hackernews"
+    },
+    "c44479b7c852334e": {
+      "date": "2026-12-09",
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "source": "hackernews"
+    },
+    "a23a3389536f28dd": {
+      "date": "2026-12-09",
+      "title": "The New Autodidacts",
+      "source": "hackernews"
+    },
+    "cc84d79b755ee271": {
+      "date": "2026-12-09",
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "source": "hackernews"
+    },
+    "b66e58c3cd5257aa": {
+      "date": "2026-12-09",
+      "title": "AI made me quit my developer career",
+      "source": "hackernews"
+    },
+    "4acbb5106d127b61": {
+      "date": "2026-12-09",
+      "title": "ProhostAI",
+      "source": "producthunt"
+    },
+    "791461dbe5a8bf7c": {
+      "date": "2026-12-09",
+      "title": "Hestia",
+      "source": "producthunt"
+    },
+    "227847a5ef93db30": {
+      "date": "2026-12-09",
+      "title": "Mo for Pull Requests",
+      "source": "producthunt"
+    },
+    "e43687f61eda1679": {
+      "date": "2026-12-09",
+      "title": "Shotmaxxing",
+      "source": "producthunt"
+    },
+    "7073079b44b5dd0c": {
+      "date": "2026-12-09",
+      "title": "Zo Cloud",
+      "source": "producthunt"
+    },
+    "f0a13b95f1bffabf": {
+      "date": "2026-12-09",
+      "title": "Suncly for Agent Tool Assurance",
+      "source": "producthunt"
+    },
+    "b7e287702c2fd8e7": {
+      "date": "2026-12-09",
+      "title": "Show DEV: Building Forxé Cozy Cabin — A Zero-Asset Interactive Christmas-special Holiday Web App (PA",
+      "source": "devto"
+    },
+    "0e2074f5e199e1df": {
+      "date": "2026-12-09",
+      "title": "Why Your Date Formatter Will Silently Print 2026 in January 2027",
+      "source": "devto"
+    },
+    "acd7c9fb0cdd5f0a": {
+      "date": "2026-12-09",
+      "title": "Revisiting MicroPython: A Temperature Probe, a Clock, and What a Reading Means",
+      "source": "devto"
+    },
+    "38ab9376c840d717": {
+      "date": "2026-12-09",
+      "title": "Show DEV: Forxé Cozy Cabin (PART 2) — Realistic River-Stone Fireplace & Layered Christmas Tree 🎄🔥",
       "source": "devto"
     }
   }
