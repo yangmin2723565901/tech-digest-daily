@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T02:15:28.095063",
+  "last_updated": "2026-12-09T14:57:05.958357",
   "sent_items": {
     "5e9708ee298bcdd9": {
       "date": "2026-11-09",
@@ -8546,6 +8546,151 @@
       "date": "2026-12-09",
       "title": "Show DEV: Forxé Cozy Cabin (PART 2) — Realistic River-Stone Fireplace & Layered Christmas Tree 🎄🔥",
       "source": "devto"
+    },
+    "b44c1a775965ef2f": {
+      "date": "2026-12-09",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "source": "hackernews"
+    },
+    "af46503cf803da9e": {
+      "date": "2026-12-09",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "source": "hackernews"
+    },
+    "55cbaaa3aa2e522d": {
+      "date": "2026-12-09",
+      "title": "The 10 Levels of Shader Math",
+      "source": "hackernews"
+    },
+    "630f537b2be16459": {
+      "date": "2026-12-09",
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "source": "hackernews"
+    },
+    "56f90fb07a805841": {
+      "date": "2026-12-09",
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "source": "hackernews"
+    },
+    "00a61e766d952884": {
+      "date": "2026-12-09",
+      "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
+      "source": "hackernews"
+    },
+    "28eeb9c66ee14ef5": {
+      "date": "2026-12-09",
+      "title": "The Unruh effect, without the acceleration",
+      "source": "hackernews"
+    },
+    "9768fefd42788fda": {
+      "date": "2026-12-09",
+      "title": "Rowel",
+      "source": "producthunt"
+    },
+    "a0ca72dce5fdc77e": {
+      "date": "2026-12-09",
+      "title": "hivemon",
+      "source": "producthunt"
+    },
+    "cdb8292714a34f94": {
+      "date": "2026-12-09",
+      "title": "Unison",
+      "source": "producthunt"
+    },
+    "36728797c7c12e72": {
+      "date": "2026-12-09",
+      "title": "Gramec",
+      "source": "producthunt"
+    },
+    "1bd29fb5e981a50d": {
+      "date": "2026-12-09",
+      "title": "Solid",
+      "source": "producthunt"
+    },
+    "7af6ba91f1fb9c99": {
+      "date": "2026-12-09",
+      "title": "Career Visibility Report by Trove",
+      "source": "producthunt"
+    },
+    "3fb83c2e4c957b28": {
+      "date": "2026-12-09",
+      "title": "Doan",
+      "source": "producthunt"
+    },
+    "08231e65081f002d": {
+      "date": "2026-12-09",
+      "title": "The Third Cup: Our Stories, So Far",
+      "source": "devto"
+    },
+    "4eb23728dcc386db": {
+      "date": "2026-12-09",
+      "title": "Every Experiment Led Me Here",
+      "source": "devto"
+    },
+    "4078595a1dc80e9a": {
+      "date": "2026-12-09",
+      "title": "Why my developer agent never runs tests, and the rules that keep it on task",
+      "source": "devto"
+    },
+    "5c2c11747ee00a1f": {
+      "date": "2026-12-09",
+      "title": "One WebMCP Test Made Two Tool Calls. What Should the Report Count?",
+      "source": "devto"
+    },
+    "3d191e63e371a9a1": {
+      "date": "2026-12-09",
+      "title": "BeeEngine & BeeLadybug now speak English, got a new look, and are looking for contributors 🐝🐞",
+      "source": "devto"
+    },
+    "de028ec5aab3458b": {
+      "date": "2026-12-09",
+      "title": "Coinbase's candle said the high was $47,624.91. Someone had just paid $47,630.33.",
+      "source": "devto"
+    },
+    "d300e77fae45342e": {
+      "date": "2026-12-09",
+      "title": "🫣️ Losing to the Terminal: Situational Executions 🤣️",
+      "source": "devto"
+    },
+    "bec2f80fe2706c24": {
+      "date": "2026-12-09",
+      "title": "Replacing Whisper with Cohere Transcribe in a local meeting-notes app",
+      "source": "devto"
+    },
+    "44cf0bd3d4dc0080": {
+      "date": "2026-12-09",
+      "title": "Agent Infrastructure Is Relearning Workflow Engines. The Hard Way.",
+      "source": "devto"
+    },
+    "dbc76199fd746053": {
+      "date": "2026-12-09",
+      "title": "hindsightai / hindsight",
+      "source": "github"
+    },
+    "1bcf0237559db521": {
+      "date": "2026-12-09",
+      "title": "mksglu / context-mode",
+      "source": "github"
+    },
+    "7d21b207d7617196": {
+      "date": "2026-12-09",
+      "title": "PurpleDoubleD / locally-uncensored",
+      "source": "github"
+    },
+    "3b662f9e64a3e51b": {
+      "date": "2026-12-09",
+      "title": "langbot-app / LangBot",
+      "source": "github"
+    },
+    "1122a5d8f5e521fc": {
+      "date": "2026-12-09",
+      "title": "ethanplusai / sellbird",
+      "source": "github"
+    },
+    "253be66364f5fa27": {
+      "date": "2026-12-09",
+      "title": "XiaomingX / ai-money-maker-handbook",
+      "source": "github"
     }
   }
 }
