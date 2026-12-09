@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T14:57:05.958357",
+  "last_updated": "2026-12-09T18:18:33.467857",
   "sent_items": {
     "5e9708ee298bcdd9": {
       "date": "2026-11-09",
@@ -8691,6 +8691,86 @@
       "date": "2026-12-09",
       "title": "XiaomingX / ai-money-maker-handbook",
       "source": "github"
+    },
+    "99d77236b46f29ff": {
+      "date": "2026-12-09",
+      "title": "Theta. The first foundation model of neural networks",
+      "source": "hackernews"
+    },
+    "27368046d40753ac": {
+      "date": "2026-12-09",
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "source": "hackernews"
+    },
+    "db106b89a90bacfd": {
+      "date": "2026-12-09",
+      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "source": "hackernews"
+    },
+    "5552a2ca6677e01e": {
+      "date": "2026-12-09",
+      "title": "Understanding the VP ≠ VNP Proof",
+      "source": "hackernews"
+    },
+    "b58b834a7c1c32f5": {
+      "date": "2026-12-09",
+      "title": "Fourteen US sailors took their lives during Iran war, Navy confirms",
+      "source": "hackernews"
+    },
+    "b49738ed1c780af2": {
+      "date": "2026-12-09",
+      "title": "SwiftCrossUI",
+      "source": "hackernews"
+    },
+    "f560989e3838b78f": {
+      "date": "2026-12-09",
+      "title": "Amnify",
+      "source": "producthunt"
+    },
+    "73aa98190cca6c4b": {
+      "date": "2026-12-09",
+      "title": "Termi",
+      "source": "producthunt"
+    },
+    "1fc4e309ff597ce3": {
+      "date": "2026-12-09",
+      "title": "Little Snitch 7",
+      "source": "producthunt"
+    },
+    "5a184fb419ab0fc6": {
+      "date": "2026-12-09",
+      "title": "StatsRaven",
+      "source": "producthunt"
+    },
+    "ef55489bc70d30e5": {
+      "date": "2026-12-09",
+      "title": "Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀",
+      "source": "devto"
+    },
+    "2fe3af584e94a44b": {
+      "date": "2026-12-09",
+      "title": "Story behind the name csm",
+      "source": "devto"
+    },
+    "1d171ffbdb7ac648": {
+      "date": "2026-12-09",
+      "title": "Stop hand-tuning your agent's prompts. Let Gear evolve the harness.",
+      "source": "devto"
+    },
+    "afd31df4ccd8ac3f": {
+      "date": "2026-12-09",
+      "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
+      "source": "devto"
+    },
+    "5d72045a11f33496": {
+      "date": "2026-12-09",
+      "title": "What Actually Determines AI Agent Runtime",
+      "source": "devto"
+    },
+    "1ae7dc4d5b4f7d10": {
+      "date": "2026-12-09",
+      "title": "Legado em 2026: A corrida da modernização, IA e a regra de negócio",
+      "source": "devto"
     }
   }
 }
