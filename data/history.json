@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-10T20:02:56.979304",
+  "last_updated": "2026-12-10T21:17:21.705657",
   "sent_items": {
     "ec350567b57f4e0c": {
       "date": "2026-11-10",
@@ -8756,6 +8756,66 @@
       "date": "2026-12-10",
       "title": "MiniMax-AI / minimax-code",
       "source": "github"
+    },
+    "d97a41b0fdfb29b6": {
+      "date": "2026-12-10",
+      "title": "Worst. Car Rental. Ever.",
+      "source": "hackernews"
+    },
+    "d17e251bf56ef6a8": {
+      "date": "2026-12-10",
+      "title": "GitLab Pushes a Prompt Injection to Every Instance",
+      "source": "hackernews"
+    },
+    "0a031979c5a302b1": {
+      "date": "2026-12-10",
+      "title": "Attention (Really) Is All You Need",
+      "source": "hackernews"
+    },
+    "583b8a7a23ba9308": {
+      "date": "2026-12-10",
+      "title": "Grafana introduces open-weight models for Observability",
+      "source": "hackernews"
+    },
+    "897985c63a669580": {
+      "date": "2026-12-10",
+      "title": "Bring Back Netbooks Please",
+      "source": "hackernews"
+    },
+    "2dd63c26a8b6c0ee": {
+      "date": "2026-12-10",
+      "title": "MyTcl Is a Tcl/Tk IDE",
+      "source": "hackernews"
+    },
+    "94b6736f61ba957b": {
+      "date": "2026-12-10",
+      "title": "TakTakBeam",
+      "source": "producthunt"
+    },
+    "b92cbf0f9e81b298": {
+      "date": "2026-12-10",
+      "title": "AI Race 2026",
+      "source": "producthunt"
+    },
+    "e4c29fb72ee67654": {
+      "date": "2026-12-10",
+      "title": "Nothing Ear (note)",
+      "source": "producthunt"
+    },
+    "71917fa0247c0d70": {
+      "date": "2026-12-10",
+      "title": "Ideogram 4.6 Dev",
+      "source": "producthunt"
+    },
+    "b08b5631c02039c2": {
+      "date": "2026-12-10",
+      "title": "camelRun by camelAI",
+      "source": "producthunt"
+    },
+    "6ba7d52cd0044d40": {
+      "date": "2026-12-10",
+      "title": "Dotmail by OpenAI",
+      "source": "producthunt"
     }
   }
 }
