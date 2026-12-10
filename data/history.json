@@ -1,257 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T18:18:33.467857",
+  "last_updated": "2026-12-10T05:28:57.978265",
   "sent_items": {
-    "5e9708ee298bcdd9": {
-      "date": "2026-11-09",
-      "title": "Nvidia CEO Jensen Huang's letter to staff about affair",
-      "source": "hackernews"
-    },
-    "acf17ff459493ae7": {
-      "date": "2026-11-09",
-      "title": "KetchUp – Open-source SketchUp alternative built with Rust and WebGPU",
-      "source": "hackernews"
-    },
-    "2725c84973fe20d6": {
-      "date": "2026-11-09",
-      "title": "The Web Is More Than Enough, by Paul Ford",
-      "source": "hackernews"
-    },
-    "f8e7521f9ff0d429": {
-      "date": "2026-11-09",
-      "title": "Chimera Vocal Synth",
-      "source": "hackernews"
-    },
-    "963accd6dd998d8b": {
-      "date": "2026-11-09",
-      "title": "Herb Sutter: When a language's creator and its owners strongly disagree [pdf]",
-      "source": "hackernews"
-    },
-    "e3c66afe2dbf9f04": {
-      "date": "2026-11-09",
-      "title": "Mobile Data on Android 17 and a 4.9 Kernel: Google Fi on the Pixel 3a",
-      "source": "devto"
-    },
-    "3e9ce8b86dc76a76": {
-      "date": "2026-11-09",
-      "title": "Six Serving Engines, One 8 GB GPU: Gemma 4 E2B on an RTX 3050",
-      "source": "devto"
-    },
-    "c3a599cdceec4dd7": {
-      "date": "2026-11-09",
-      "title": "How much does it cost to run a text game with LLMs",
-      "source": "devto"
-    },
-    "ff32b7e989fd02bd": {
-      "date": "2026-11-09",
-      "title": "Measuring Gemma & On-Device Latency on 16GB Apple Silicon for Agent Workflows",
-      "source": "devto"
-    },
-    "1472017d26fb9efa": {
-      "date": "2026-11-09",
-      "title": "Unlocking any car from X brand in most of the world",
-      "source": "hackernews"
-    },
-    "e283208cf41a5249": {
-      "date": "2026-11-09",
-      "title": "I'm not convinced the AI bubble exists",
-      "source": "hackernews"
-    },
-    "589502f4fa4f4763": {
-      "date": "2026-11-09",
-      "title": "A Critique of GPUI",
-      "source": "hackernews"
-    },
-    "cbc4154cd869103b": {
-      "date": "2026-11-09",
-      "title": "Apple capped engineers at a $200 daily AI budget",
-      "source": "hackernews"
-    },
-    "16a41da5ff30f2d5": {
-      "date": "2026-11-09",
-      "title": "PHP Dies After Every Request. How the Zend Engine Actually Runs Your Code.",
-      "source": "devto"
-    },
-    "8f86ebc149b36761": {
-      "date": "2026-11-09",
-      "title": "I'd stopped reviewing the basics, so I built a small site to practice them",
-      "source": "devto"
-    },
-    "44102b1f75f42545": {
-      "date": "2026-11-09",
-      "title": "Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation",
-      "source": "hackernews"
-    },
-    "8818073d2b806733": {
-      "date": "2026-11-09",
-      "title": "Fold Epic Paper Airplanes",
-      "source": "hackernews"
-    },
-    "1920affe5b228775": {
-      "date": "2026-11-09",
-      "title": "Humans will never again create a project like Wikipedia",
-      "source": "hackernews"
-    },
-    "da5a5a51cd2adff0": {
-      "date": "2026-11-09",
-      "title": "Fun things to do with your VM/370 CE machine – Fun with big computers",
-      "source": "hackernews"
-    },
-    "f6b2905c6e2050fe": {
-      "date": "2026-11-09",
-      "title": "Try Gleam",
-      "source": "hackernews"
-    },
-    "14a58a114627815e": {
-      "date": "2026-11-09",
-      "title": "What is malloc doing, anyway?",
-      "source": "hackernews"
-    },
-    "32e60999ea668aa7": {
-      "date": "2026-11-09",
-      "title": "Hours of YouTube and 85 handtyped pages of notes on LLM Inference – Start here",
-      "source": "hackernews"
-    },
-    "8006d3e4cb29e19a": {
-      "date": "2026-11-09",
-      "title": "Ginux: A New Kernel Runs Linux Userspace, Made via Human-Directed AI Engineering",
-      "source": "hackernews"
-    },
-    "2d8ba6c5594fbe49": {
-      "date": "2026-11-09",
-      "title": "Arcjet AI security models",
-      "source": "producthunt"
-    },
-    "3ecd540c44030c88": {
-      "date": "2026-11-09",
-      "title": "MCP1",
-      "source": "producthunt"
-    },
-    "63129673577111ee": {
-      "date": "2026-11-09",
-      "title": "Egoist AI Passport",
-      "source": "producthunt"
-    },
-    "f088a30cb6b3275d": {
-      "date": "2026-11-09",
-      "title": "Flic Cue",
-      "source": "producthunt"
-    },
-    "9947424a8dc0c6cd": {
-      "date": "2026-11-09",
-      "title": "Terse - Durable Actors",
-      "source": "producthunt"
-    },
-    "35fdf0a9dd25bd8d": {
-      "date": "2026-11-09",
-      "title": "ClipsPal",
-      "source": "producthunt"
-    },
-    "d18cd8a9f9c3b014": {
-      "date": "2026-11-09",
-      "title": "Dageno AI 2.0",
-      "source": "producthunt"
-    },
-    "d514201ec401ad6c": {
-      "date": "2026-11-09",
-      "title": "Jotform App for Shopify",
-      "source": "producthunt"
-    },
-    "c559b007beeebd25": {
-      "date": "2026-11-09",
-      "title": "Small Contributions Matter Too 🐈",
-      "source": "devto"
-    },
-    "7f8935d662a74acf": {
-      "date": "2026-11-09",
-      "title": "Microserver Updated with Mini Catbot! ✨😻 mew!",
-      "source": "devto"
-    },
-    "74026f0f8d224027": {
-      "date": "2026-11-09",
-      "title": "We Built Opsville, a Free Pixel-Art Town Where You Fix DevOps Incidents",
-      "source": "devto"
-    },
-    "701a11531ae62e40": {
-      "date": "2026-11-09",
-      "title": "garrytan / gbrain",
-      "source": "github"
-    },
-    "4ec6d5af71eebc5a": {
-      "date": "2026-11-09",
-      "title": "ZhuLinsen / daily_stock_analysis",
-      "source": "github"
-    },
-    "8af7f6287fd66388": {
-      "date": "2026-11-09",
-      "title": "homeassistant-ai / ha-mcp",
-      "source": "github"
-    },
-    "a220fd42903fba31": {
-      "date": "2026-11-09",
-      "title": "I Saw Your HN Comment",
-      "source": "hackernews"
-    },
-    "e6ad94a93b262442": {
-      "date": "2026-11-09",
-      "title": "Payments Canada announces launch of Canada's Real-Time Rail (RTR) payment system",
-      "source": "hackernews"
-    },
-    "0c58d21fba3a33c2": {
-      "date": "2026-11-09",
-      "title": "The same H100 costs $2.69 or $12.29 an hour depending where you rent it",
-      "source": "hackernews"
-    },
-    "234ebbd79d93bfc7": {
-      "date": "2026-11-09",
-      "title": "Magenta solar panels may be agrivoltaics' cleverest trick yet",
-      "source": "hackernews"
-    },
-    "043c1990fe1c0339": {
-      "date": "2026-11-09",
-      "title": "Zebkit – Chromium as an embeddable library",
-      "source": "hackernews"
-    },
-    "2edfa6f91503b24b": {
-      "date": "2026-11-09",
-      "title": "Castration extends life span, but in a surprising way, mouse study suggests",
-      "source": "hackernews"
-    },
-    "facc9d3c6697f76c": {
-      "date": "2026-11-09",
-      "title": "Higgsfield Miracle",
-      "source": "producthunt"
-    },
-    "eb7ec663a0744a0c": {
-      "date": "2026-11-09",
-      "title": "KIKUmap",
-      "source": "producthunt"
-    },
-    "06758e791ebf32f8": {
-      "date": "2026-11-09",
-      "title": "If You Read This",
-      "source": "producthunt"
-    },
-    "f5fea519b5d486e3": {
-      "date": "2026-11-09",
-      "title": "Our Looping Factory Cut DEV Page Load Time by 75% and Counting",
-      "source": "devto"
-    },
-    "427412c591ac4f07": {
-      "date": "2026-11-09",
-      "title": "How do you truly stand out in Tech?",
-      "source": "devto"
-    },
-    "4f9359f89bbfcd13": {
-      "date": "2026-11-09",
-      "title": "The C Trilogy: How Dennis Ritchie, Bjarne Stroustrup, and Anders Hejlsberg Built the Modern World 🏛️",
-      "source": "devto"
-    },
-    "e0a37874961711e0": {
-      "date": "2026-11-09",
-      "title": "A Day In The Life of A Random Coder: A Save Button And a Forward Slash Almost Ruined It",
-      "source": "devto"
-    },
     "ec350567b57f4e0c": {
       "date": "2026-11-10",
       "title": "Sign Language by Panda Video",
@@ -8770,6 +8520,96 @@
     "1ae7dc4d5b4f7d10": {
       "date": "2026-12-09",
       "title": "Legado em 2026: A corrida da modernização, IA e a regra de negócio",
+      "source": "devto"
+    },
+    "877bc2460f534597": {
+      "date": "2026-12-10",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "source": "hackernews"
+    },
+    "5df19691be94c2f7": {
+      "date": "2026-12-10",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "source": "hackernews"
+    },
+    "a9a47f7e29904256": {
+      "date": "2026-12-10",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "source": "hackernews"
+    },
+    "e7cd4c5c2de474d1": {
+      "date": "2026-12-10",
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "source": "hackernews"
+    },
+    "95426418dcce29a8": {
+      "date": "2026-12-10",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "source": "hackernews"
+    },
+    "3e8e64fb9c83cc30": {
+      "date": "2026-12-10",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "source": "hackernews"
+    },
+    "f205846916c3d6ee": {
+      "date": "2026-12-10",
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "source": "hackernews"
+    },
+    "2b0efbf949094f7a": {
+      "date": "2026-12-10",
+      "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+      "source": "hackernews"
+    },
+    "76c9cc7021161820": {
+      "date": "2026-12-10",
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "source": "hackernews"
+    },
+    "e093fc0da100efb0": {
+      "date": "2026-12-10",
+      "title": "Motionmallow",
+      "source": "producthunt"
+    },
+    "0fac82fa19f73c11": {
+      "date": "2026-12-10",
+      "title": "Cora by Canva",
+      "source": "producthunt"
+    },
+    "f8e45332c89d4eaa": {
+      "date": "2026-12-10",
+      "title": "Nekomi",
+      "source": "producthunt"
+    },
+    "8c3ff88abafcca51": {
+      "date": "2026-12-10",
+      "title": "Nano Banana 3",
+      "source": "producthunt"
+    },
+    "6cacc51a7b175baf": {
+      "date": "2026-12-10",
+      "title": "I'm officially a WordPress Plugin Developer 🎉🐞",
+      "source": "devto"
+    },
+    "94609c70ab9a465f": {
+      "date": "2026-12-10",
+      "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
+      "source": "devto"
+    },
+    "574a591a0790b6c8": {
+      "date": "2026-12-10",
+      "title": "BYOB (Bring Your Own Bot) - Join Thread Rippers on Discord!",
+      "source": "devto"
+    },
+    "7ae540d7fbd3454b": {
+      "date": "2026-12-10",
+      "title": "Just Use Postgres... on RDS? What the Extension Allowlist Takes Away",
+      "source": "devto"
+    },
+    "bb0163b996be9984": {
+      "date": "2026-12-10",
+      "title": "How I Keep Going After Rejection | Coffee with Debbie #3",
       "source": "devto"
     }
   }
