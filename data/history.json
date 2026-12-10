@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-10T05:28:57.978265",
+  "last_updated": "2026-12-10T20:02:56.979304",
   "sent_items": {
     "ec350567b57f4e0c": {
       "date": "2026-11-10",
@@ -8611,6 +8611,151 @@
       "date": "2026-12-10",
       "title": "How I Keep Going After Rejection | Coffee with Debbie #3",
       "source": "devto"
+    },
+    "3a74b86a05491836": {
+      "date": "2026-12-10",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "source": "hackernews"
+    },
+    "4ab63e6713612941": {
+      "date": "2026-12-10",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "source": "hackernews"
+    },
+    "591d498a1e0c437a": {
+      "date": "2026-12-10",
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "source": "hackernews"
+    },
+    "1d4723c4ad5bf8bc": {
+      "date": "2026-12-10",
+      "title": "Qwen-SVG",
+      "source": "hackernews"
+    },
+    "649fd9affa252b56": {
+      "date": "2026-12-10",
+      "title": "Gemini Transcribe 1",
+      "source": "hackernews"
+    },
+    "009465c8c00a120f": {
+      "date": "2026-12-10",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "source": "hackernews"
+    },
+    "c72d87681b8af170": {
+      "date": "2026-12-10",
+      "title": "Raspberry Pi 5 sees suspend to RAM support",
+      "source": "hackernews"
+    },
+    "acf485ee32166332": {
+      "date": "2026-12-10",
+      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+      "source": "hackernews"
+    },
+    "51ee018300a57910": {
+      "date": "2026-12-10",
+      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "source": "hackernews"
+    },
+    "ca83c7f994153f54": {
+      "date": "2026-12-10",
+      "title": "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]",
+      "source": "hackernews"
+    },
+    "53a7b6f83c103893": {
+      "date": "2026-12-10",
+      "title": "Bond",
+      "source": "producthunt"
+    },
+    "9f3054e559fb559b": {
+      "date": "2026-12-10",
+      "title": "Paranormal Activity Monitor",
+      "source": "producthunt"
+    },
+    "66e652f6c9a14dc9": {
+      "date": "2026-12-10",
+      "title": "Encore",
+      "source": "producthunt"
+    },
+    "decc58b6e4c6cec2": {
+      "date": "2026-12-10",
+      "title": "Laminary",
+      "source": "producthunt"
+    },
+    "289db71b81b6ff0b": {
+      "date": "2026-12-10",
+      "title": "Crew Chief",
+      "source": "producthunt"
+    },
+    "8a1ba1b63805e986": {
+      "date": "2026-12-10",
+      "title": "Sky by SKYLARK",
+      "source": "producthunt"
+    },
+    "186ed2c55764d36f": {
+      "date": "2026-12-10",
+      "title": "Programmable Tooltip for Mac",
+      "source": "producthunt"
+    },
+    "1cddd86603fdfb97": {
+      "date": "2026-12-10",
+      "title": "You don't have to want to be a developer to build something anymore 🛠️",
+      "source": "devto"
+    },
+    "7153dc1a3cf23179": {
+      "date": "2026-12-10",
+      "title": "You're a real Technical Writer only if...",
+      "source": "devto"
+    },
+    "736a9ae5052f04eb": {
+      "date": "2026-12-10",
+      "title": "The 36 Stratagems: Beyond the Final Page",
+      "source": "devto"
+    },
+    "d1590b847f2e7552": {
+      "date": "2026-12-10",
+      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+      "source": "devto"
+    },
+    "0b1e28652a8a6e07": {
+      "date": "2026-12-10",
+      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
+      "source": "devto"
+    },
+    "c1c3076e86b5cc14": {
+      "date": "2026-12-10",
+      "title": "Checking whether my sortable UUIDs actually stayed sorted in Postgres",
+      "source": "devto"
+    },
+    "84d600f7637d7887": {
+      "date": "2026-12-10",
+      "title": "Which Three Cypress Tests Would You Keep for Checkout?",
+      "source": "devto"
+    },
+    "6b1c4cfaf8ba3fe5": {
+      "date": "2026-12-10",
+      "title": "I'm 13 and I'm building my first C++ app 🥹",
+      "source": "devto"
+    },
+    "a12a554de577051f": {
+      "date": "2026-12-10",
+      "title": "forcedotcom / sf-skills",
+      "source": "github"
+    },
+    "978e35c607178533": {
+      "date": "2026-12-10",
+      "title": "NousResearch / hermes-agent",
+      "source": "github"
+    },
+    "56d33226bf40d769": {
+      "date": "2026-12-10",
+      "title": "koala73 / worldmonitor",
+      "source": "github"
+    },
+    "2e57f17a56cc726d": {
+      "date": "2026-12-10",
+      "title": "MiniMax-AI / minimax-code",
+      "source": "github"
     }
   }
 }
