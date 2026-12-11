@@ -1,362 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-10T21:17:21.705657",
+  "last_updated": "2026-12-11T10:56:36.755539",
   "sent_items": {
-    "ec350567b57f4e0c": {
-      "date": "2026-11-10",
-      "title": "Sign Language by Panda Video",
-      "source": "producthunt"
-    },
-    "8d885c54e609e724": {
-      "date": "2026-11-10",
-      "title": "CozyZip",
-      "source": "producthunt"
-    },
-    "456a529aa2a3e101": {
-      "date": "2026-11-10",
-      "title": "Claude Fable 5.2 and Mythos 5.2",
-      "source": "hackernews"
-    },
-    "3040e6c0ed9af7e4": {
-      "date": "2026-11-10",
-      "title": "USPS now offers official ZIP Code boundary polygons",
-      "source": "hackernews"
-    },
-    "b0aea359596377e6": {
-      "date": "2026-11-10",
-      "title": "Google Gemini routes personal Drive files and emails to human annotators",
-      "source": "hackernews"
-    },
-    "80adbabc9286d89c": {
-      "date": "2026-11-10",
-      "title": "Claude Fable 5.2 Scores 65 on Artificial Analysis, Highest So Far",
-      "source": "hackernews"
-    },
-    "ce24cc417b07d39b": {
-      "date": "2026-11-10",
-      "title": "E-means: Outperforming k-means in one-tenth the epochs",
-      "source": "hackernews"
-    },
-    "b75744e65ee789f1": {
-      "date": "2026-11-10",
-      "title": "Our Smallest, Most Efficient Model: Muse Ember",
-      "source": "hackernews"
-    },
-    "c7e5c1883d3a1928": {
-      "date": "2026-11-10",
-      "title": "Infineon marks innovation milestone with 300mm power silicon carbide wafer",
-      "source": "hackernews"
-    },
-    "b234147822945fe9": {
-      "date": "2026-11-10",
-      "title": "Fable 5.2 one-shotted my nephew's dream game",
-      "source": "hackernews"
-    },
-    "9566c94108d476b2": {
-      "date": "2026-11-10",
-      "title": "How did you end up in tech, and are you staying?",
-      "source": "devto"
-    },
-    "b62e8b2456ccbaca": {
-      "date": "2026-11-10",
-      "title": "Take Claude Code Above Average: Let Antigravity Review It",
-      "source": "devto"
-    },
-    "4cd3cf858094eecb": {
-      "date": "2026-11-10",
-      "title": "Day 82: A Password Removed and a Copy That Stayed Put",
-      "source": "devto"
-    },
-    "d8e1cf07554d5a22": {
-      "date": "2026-11-10",
-      "title": "I Gave My Startup 6 AI Employees. They Talked More Than They Worked.",
-      "source": "devto"
-    },
-    "b20e22a5ecb9888d": {
-      "date": "2026-11-10",
-      "title": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
-      "source": "hackernews"
-    },
-    "fde676034889d36b": {
-      "date": "2026-11-10",
-      "title": "Horible public key tricks",
-      "source": "hackernews"
-    },
-    "35e753e57ab25524": {
-      "date": "2026-11-10",
-      "title": "Locating the source of a mysterious beep",
-      "source": "hackernews"
-    },
-    "f790ec1a76bc8db0": {
-      "date": "2026-11-10",
-      "title": "Your TV can see through walls",
-      "source": "hackernews"
-    },
-    "37e3e0ecd4b4662e": {
-      "date": "2026-11-10",
-      "title": "Ultorg: The User Interface for Relational Databases",
-      "source": "hackernews"
-    },
-    "033ed9e24cb92547": {
-      "date": "2026-11-10",
-      "title": "Everyone Is Building AI to Replace Developers. Nobody Is Building the Plan for What Comes After.",
-      "source": "devto"
-    },
-    "34c2c5eb22f41327": {
-      "date": "2026-11-10",
-      "title": "Darkroom Heist: turning a darkroom timer into a daily safe-cracking game",
-      "source": "devto"
-    },
-    "dd875e3abb805b46": {
-      "date": "2026-11-10",
-      "title": "AlphaProof Code",
-      "source": "hackernews"
-    },
-    "dbd95550e9b7832a": {
-      "date": "2026-11-10",
-      "title": "Fireworks AI security breach impacts Notion and their customers",
-      "source": "hackernews"
-    },
-    "58e572436f74d815": {
-      "date": "2026-11-10",
-      "title": "Queens Public library under ransomware attack e-borrowing suspended",
-      "source": "hackernews"
-    },
-    "7ec811dcbf644f5a": {
-      "date": "2026-11-10",
-      "title": "Fossil CO2 emissions decrease by 0.4% in 2026",
-      "source": "hackernews"
-    },
-    "a713d2b30838563e": {
-      "date": "2026-11-10",
-      "title": "Billion Watts in the Speaker [video]",
-      "source": "hackernews"
-    },
-    "ddf2117a77117c5b": {
-      "date": "2026-11-10",
-      "title": "Show HN: Ghanaian street games you can play in the browser",
-      "source": "hackernews"
-    },
-    "b6f4ae3cc71a16a3": {
-      "date": "2026-11-10",
-      "title": "gitmanual",
-      "source": "producthunt"
-    },
-    "43bdb09b1bcfb8a9": {
-      "date": "2026-11-10",
-      "title": "ChromePing",
-      "source": "producthunt"
-    },
-    "c588d6e6be2e3fa1": {
-      "date": "2026-11-10",
-      "title": "Coffee",
-      "source": "producthunt"
-    },
-    "4b1881608dab193a": {
-      "date": "2026-11-10",
-      "title": "TK by Medium",
-      "source": "producthunt"
-    },
-    "6fc252072e103870": {
-      "date": "2026-11-10",
-      "title": "ZUS",
-      "source": "producthunt"
-    },
-    "1c1ca502722523df": {
-      "date": "2026-11-10",
-      "title": "Obsiva",
-      "source": "producthunt"
-    },
-    "dcb419c0c328216d": {
-      "date": "2026-11-10",
-      "title": "Daytwo",
-      "source": "producthunt"
-    },
-    "7c5d0c13f5b1af0d": {
-      "date": "2026-11-10",
-      "title": "Wipecraft",
-      "source": "producthunt"
-    },
-    "239ee4883b3a2009": {
-      "date": "2026-11-10",
-      "title": "When to Skip Your Gem Cooldown",
-      "source": "devto"
-    },
-    "ae61fda675d866c1": {
-      "date": "2026-11-10",
-      "title": "I Used gp-grid to Build a React Food Festival App with Advanced Data Grid Features",
-      "source": "devto"
-    },
-    "0d1bd25a3199bf22": {
-      "date": "2026-11-10",
-      "title": "addyosmani / agent-skills",
-      "source": "github"
-    },
-    "8ca276b505c32f2e": {
-      "date": "2026-11-10",
-      "title": "we-promise / sure",
-      "source": "github"
-    },
-    "76bd5c2a949748d0": {
-      "date": "2026-11-10",
-      "title": "tokio-rs / topcoat",
-      "source": "github"
-    },
-    "fdb953c9b8111670": {
-      "date": "2026-11-10",
-      "title": "NetBSD 11 desktop on a Raspberry Pi 4",
-      "source": "hackernews"
-    },
-    "342170ea6c71b671": {
-      "date": "2026-11-10",
-      "title": "The Hardest Tarball?",
-      "source": "hackernews"
-    },
-    "5b0b88a4984a212c": {
-      "date": "2026-11-10",
-      "title": "Taking another shot at the cheap IP camera, part 2",
-      "source": "hackernews"
-    },
-    "5c8f9f26e2c24602": {
-      "date": "2026-11-10",
-      "title": "Here comes the sun[light]:An ambient Daylight Clock with time and space controls",
-      "source": "hackernews"
-    },
-    "7834a76ae718b260": {
-      "date": "2026-11-10",
-      "title": "The Death Knell of Digital Search",
-      "source": "hackernews"
-    },
-    "b493fb6f1f984bac": {
-      "date": "2026-11-10",
-      "title": "Seldon",
-      "source": "producthunt"
-    },
-    "e650a6f50f6aa8a4": {
-      "date": "2026-11-10",
-      "title": "Opal Reader",
-      "source": "producthunt"
-    },
-    "0acf08f18517c333": {
-      "date": "2026-11-10",
-      "title": "Tokens by UI Colors",
-      "source": "producthunt"
-    },
-    "efe260db106bbd52": {
-      "date": "2026-11-10",
-      "title": "Lottie AI",
-      "source": "producthunt"
-    },
-    "e69e56e2120f04f3": {
-      "date": "2026-11-10",
-      "title": "Top 7 Featured DEV Posts of the Week",
-      "source": "devto"
-    },
-    "b553c173660bc260": {
-      "date": "2026-11-10",
-      "title": "I Built a Tiny Cat That Breathes With You, Using Just a Webcam 🐈",
-      "source": "devto"
-    },
-    "671abe49670a2448": {
-      "date": "2026-11-10",
-      "title": "Developers Swear AI Makes Them Faster. A Stopwatch Says They're 19% Slower",
-      "source": "devto"
-    },
-    "36d452c40d386547": {
-      "date": "2026-11-10",
-      "title": "Dev Log # 28 A Quiet Week on the OSS Front",
-      "source": "devto"
-    },
-    "edc7b2c806a1214b": {
-      "date": "2026-11-10",
-      "title": ".name Grandfathered",
-      "source": "hackernews"
-    },
-    "02c06849379ad938": {
-      "date": "2026-11-10",
-      "title": "Smart home devices should work without the internet",
-      "source": "hackernews"
-    },
-    "b632914608ed5e92": {
-      "date": "2026-11-10",
-      "title": "Val Town is winding down",
-      "source": "hackernews"
-    },
-    "d22fb940c34b1bcc": {
-      "date": "2026-11-10",
-      "title": "Synaptics patent claims stop work on DisplayLink drivers",
-      "source": "hackernews"
-    },
-    "0738ab9234a0f83c": {
-      "date": "2026-11-10",
-      "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
-      "source": "hackernews"
-    },
-    "78206a9a7a64268f": {
-      "date": "2026-11-10",
-      "title": "Toyota brand Scion is back and it's going to sell a kei truck in America",
-      "source": "hackernews"
-    },
-    "99a80a31c7f3c97d": {
-      "date": "2026-11-10",
-      "title": "What objective is reasoning solving?",
-      "source": "hackernews"
-    },
-    "8975816963d86db8": {
-      "date": "2026-11-10",
-      "title": "Six Math Essentials by Terence Tao",
-      "source": "hackernews"
-    },
-    "79ee504a4d97a179": {
-      "date": "2026-11-10",
-      "title": "Sherman Anti-Trust Act (1890",
-      "source": "hackernews"
-    },
-    "c575d9bb2601e3ca": {
-      "date": "2026-11-10",
-      "title": "Levo",
-      "source": "producthunt"
-    },
-    "5e25b618c03f1573": {
-      "date": "2026-11-10",
-      "title": "Ember",
-      "source": "producthunt"
-    },
-    "d70401a7d1b543ee": {
-      "date": "2026-11-10",
-      "title": "Kata Send",
-      "source": "producthunt"
-    },
-    "277b349ca5f48c79": {
-      "date": "2026-11-10",
-      "title": "I built a macOS app that makes your screen feel like paper!",
-      "source": "devto"
-    },
-    "f7b6f07e254dd8f8": {
-      "date": "2026-11-10",
-      "title": "Django 6.1's FETCH_PEERS against my own select_related",
-      "source": "devto"
-    },
-    "60d8aaf7a92e156a": {
-      "date": "2026-11-10",
-      "title": "Once Upon Agentic AI (Part 1): Create your own agent and forge its tools with Strands Agents",
-      "source": "devto"
-    },
-    "93e07a617c4e2a9d": {
-      "date": "2026-11-10",
-      "title": "Google AI Classroom Part 4: Defeating Proxy Attendance & Lab Keyloggers with WebAuthn Passkeys, Rota",
-      "source": "devto"
-    },
-    "0fed50e3ba9d8fc7": {
-      "date": "2026-11-10",
-      "title": "Node.js 26's Map.getOrInsertComputed is slower than the get-and-set it replaces",
-      "source": "devto"
-    },
-    "8408cd3c4b4c95d2": {
-      "date": "2026-11-10",
-      "title": "Dev log # 29 The Review Marathon: Hardening libp2p across C# and Python",
-      "source": "devto"
-    },
     "7df201cb77a1f9a9": {
       "date": "2026-11-11",
       "title": "Starlink Mini 2",
@@ -8816,6 +8461,151 @@
       "date": "2026-12-10",
       "title": "Dotmail by OpenAI",
       "source": "producthunt"
+    },
+    "c26e0d8a459e65f0": {
+      "date": "2026-12-11",
+      "title": "Evangelion UI",
+      "source": "hackernews"
+    },
+    "707857194a6dc6df": {
+      "date": "2026-12-11",
+      "title": "Is your son an open source AI hacker?",
+      "source": "hackernews"
+    },
+    "8daceb6ee909ebb3": {
+      "date": "2026-12-11",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "source": "hackernews"
+    },
+    "1769dd39003706fc": {
+      "date": "2026-12-11",
+      "title": "Pretraining data can play a large role in misalignment",
+      "source": "hackernews"
+    },
+    "3b86fa0c9aa25ab0": {
+      "date": "2026-12-11",
+      "title": "How to Make Real Pixel Art Games with AI",
+      "source": "hackernews"
+    },
+    "b02bf4244ee5f450": {
+      "date": "2026-12-11",
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "source": "hackernews"
+    },
+    "0b9b58edbc0d03e4": {
+      "date": "2026-12-11",
+      "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+      "source": "hackernews"
+    },
+    "c792b0d3e4a19390": {
+      "date": "2026-12-11",
+      "title": "A tale of two production designs: Ramayana and Whalefall",
+      "source": "hackernews"
+    },
+    "eb79a52689168472": {
+      "date": "2026-12-11",
+      "title": "Lumo Code",
+      "source": "producthunt"
+    },
+    "73c67c75eb29b621": {
+      "date": "2026-12-11",
+      "title": "Koyal TTS by Plivo",
+      "source": "producthunt"
+    },
+    "434ef1c8cd1209ce": {
+      "date": "2026-12-11",
+      "title": "Clarify Signals",
+      "source": "producthunt"
+    },
+    "d6f4f78593f9e926": {
+      "date": "2026-12-11",
+      "title": "Nico",
+      "source": "producthunt"
+    },
+    "3ade6f0fe812399f": {
+      "date": "2026-12-11",
+      "title": "Pane",
+      "source": "producthunt"
+    },
+    "a6dccd32871dd540": {
+      "date": "2026-12-11",
+      "title": "Claude Duet",
+      "source": "producthunt"
+    },
+    "a31cdd1dd004d2a6": {
+      "date": "2026-12-11",
+      "title": "Superintendent",
+      "source": "producthunt"
+    },
+    "432c145e4a85ba91": {
+      "date": "2026-12-11",
+      "title": "Brandfetch for ChatGPT",
+      "source": "producthunt"
+    },
+    "fa632e91fa8b605c": {
+      "date": "2026-12-11",
+      "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
+      "source": "devto"
+    },
+    "dff8e6b1806010a1": {
+      "date": "2026-12-11",
+      "title": "Losing a Hackathon Is Cheap: Study the Winners",
+      "source": "devto"
+    },
+    "b94fe89a55b84dc5": {
+      "date": "2026-12-11",
+      "title": "Conway's Law",
+      "source": "devto"
+    },
+    "389f2e9851afd64f": {
+      "date": "2026-12-11",
+      "title": "MCP Won! Now What? Designing MCP Servers in 2026 (Part 2)",
+      "source": "devto"
+    },
+    "c4e2119c58889db5": {
+      "date": "2026-12-11",
+      "title": "If You Had to Build a Website Today, What Would You Build — and Why?",
+      "source": "devto"
+    },
+    "3edea89152f609fe": {
+      "date": "2026-12-11",
+      "title": "The Table Found 1 Bad Row. The Graph Found 4.",
+      "source": "devto"
+    },
+    "1a92f63bf14a6dae": {
+      "date": "2026-12-11",
+      "title": "cloudflare / security-audit-skill",
+      "source": "github"
+    },
+    "b64d7857a339f5a6": {
+      "date": "2026-12-11",
+      "title": "KKKKhazix / khazix-skills",
+      "source": "github"
+    },
+    "6af72d02d1f18cce": {
+      "date": "2026-12-11",
+      "title": "MervinPraison / PraisonAI",
+      "source": "github"
+    },
+    "2526d3aeeaafdd09": {
+      "date": "2026-12-11",
+      "title": "DietrichGebert / ponytail",
+      "source": "github"
+    },
+    "5e65b2558606680b": {
+      "date": "2026-12-11",
+      "title": "weave-os / router",
+      "source": "github"
+    },
+    "0a58c33db67626da": {
+      "date": "2026-12-11",
+      "title": "PathOfBuildingCommunity / PathOfBuilding-PoE2",
+      "source": "github"
+    },
+    "07395ccee5b58710": {
+      "date": "2026-12-11",
+      "title": "xtool-org / xtool",
+      "source": "github"
     }
   }
 }
