@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-12T03:56:40.076658",
+  "last_updated": "2026-12-12T19:15:34.327891",
   "sent_items": {
     "ffd320c81ef72ada": {
       "date": "2026-11-12",
@@ -8410,6 +8410,151 @@
     "b28cf41bfb998d73": {
       "date": "2026-12-12",
       "title": "The Café's Happy Hour Happened Twice. Then It Didn't Happen at All",
+      "source": "devto"
+    },
+    "319ed7a1d3938541": {
+      "date": "2026-12-12",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "source": "hackernews"
+    },
+    "82b4d45bf4c16026": {
+      "date": "2026-12-12",
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "source": "hackernews"
+    },
+    "f84f69731a6822b9": {
+      "date": "2026-12-12",
+      "title": "OpenAI proves the abc conjecture [pdf]",
+      "source": "hackernews"
+    },
+    "702b781cfe14f4d2": {
+      "date": "2026-12-12",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "source": "hackernews"
+    },
+    "7a89548d2db82e35": {
+      "date": "2026-12-12",
+      "title": "Southern Ocean nears ominous shell-dissolving threshold",
+      "source": "hackernews"
+    },
+    "cacd2c21d75ffabb": {
+      "date": "2026-12-12",
+      "title": "Where We Live, and Where We Don't",
+      "source": "hackernews"
+    },
+    "eb7975bf8e1644ee": {
+      "date": "2026-12-12",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "source": "hackernews"
+    },
+    "b84db4f755f4b2a3": {
+      "date": "2026-12-12",
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "source": "hackernews"
+    },
+    "3971863660f1e820": {
+      "date": "2026-12-12",
+      "title": "QEMU is wasting your time",
+      "source": "hackernews"
+    },
+    "282477bd969d3f51": {
+      "date": "2026-12-12",
+      "title": "Echoes",
+      "source": "producthunt"
+    },
+    "8ee88e6fdbf98331": {
+      "date": "2026-12-12",
+      "title": "PdfMaker",
+      "source": "producthunt"
+    },
+    "4726b664491c67d6": {
+      "date": "2026-12-12",
+      "title": "Zetdva",
+      "source": "producthunt"
+    },
+    "8d8d4da324846a8b": {
+      "date": "2026-12-12",
+      "title": "Hipshot",
+      "source": "producthunt"
+    },
+    "cf03d9e658e78cf9": {
+      "date": "2026-12-12",
+      "title": "ScreenRide for Tesla",
+      "source": "producthunt"
+    },
+    "1d7e5b0e878c733a": {
+      "date": "2026-12-12",
+      "title": "Floodlight",
+      "source": "producthunt"
+    },
+    "cecc3eca3d06cf1e": {
+      "date": "2026-12-12",
+      "title": "POKO",
+      "source": "producthunt"
+    },
+    "b38a1040027fa6af": {
+      "date": "2026-12-12",
+      "title": "BaaRai / ARTEX",
+      "source": "github"
+    },
+    "16f7fc85f764ecd5": {
+      "date": "2026-12-12",
+      "title": "CopilotKit / OpenBot",
+      "source": "github"
+    },
+    "7c37d77bb09096aa": {
+      "date": "2026-12-12",
+      "title": "twobirdsfly / Hentai-Park",
+      "source": "github"
+    },
+    "6c9387a6bbfa82d1": {
+      "date": "2026-12-12",
+      "title": "My two DEV badges won’t stop fighting 🥺 Which one is YOUR favourite?",
+      "source": "devto"
+    },
+    "6ec2714060f28c86": {
+      "date": "2026-12-12",
+      "title": "Apple's free on-device model as a Strands agent backend: CLI, Python and Rust",
+      "source": "devto"
+    },
+    "a4456143404d6b9b": {
+      "date": "2026-12-12",
+      "title": "Littlewick: the pixel town that lives behind my windows",
+      "source": "devto"
+    },
+    "a0358ea602db739d": {
+      "date": "2026-12-12",
+      "title": "When Life Happens and the Creativity Stops",
+      "source": "devto"
+    },
+    "876b09511c624dd1": {
+      "date": "2026-12-12",
+      "title": "Workspace MCP at General Availability: Deploying and Configuring It With Claude Code",
+      "source": "devto"
+    },
+    "25db8d07df244e0e": {
+      "date": "2026-12-12",
+      "title": "I made Claude play chess against Claude and one of them trapped its own king",
+      "source": "devto"
+    },
+    "ea85922567dbbc93": {
+      "date": "2026-12-12",
+      "title": "Tracing a Four-Agent ADK Course Creator Across Cloud Run With Sentry",
+      "source": "devto"
+    },
+    "650f4900de98f0b2": {
+      "date": "2026-12-12",
+      "title": "Your AI Gateway Has a Fallback. Does It Have Permission?",
+      "source": "devto"
+    },
+    "a33a322b69323287": {
+      "date": "2026-12-12",
+      "title": "What stays running after I delete a DigitalOcean autoscale pool",
+      "source": "devto"
+    },
+    "b4fc7ac1f22f03aa": {
+      "date": "2026-12-12",
+      "title": "Making a Core Data check-then-delete safe against another context's save",
       "source": "devto"
     }
   }
