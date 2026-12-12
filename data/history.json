@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-12T19:15:34.327891",
+  "last_updated": "2026-12-12T19:59:46.097433",
   "sent_items": {
     "ffd320c81ef72ada": {
       "date": "2026-11-12",
@@ -8555,6 +8555,41 @@
     "b4fc7ac1f22f03aa": {
       "date": "2026-12-12",
       "title": "Making a Core Data check-then-delete safe against another context's save",
+      "source": "devto"
+    },
+    "b53747e8c119e2af": {
+      "date": "2026-12-12",
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "source": "hackernews"
+    },
+    "3ff6e1f8f556b969": {
+      "date": "2026-12-12",
+      "title": "Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks",
+      "source": "hackernews"
+    },
+    "4bc75a44bbc77fc1": {
+      "date": "2026-12-12",
+      "title": "I looked at 767 YC startups",
+      "source": "hackernews"
+    },
+    "b182cbfebf76c586": {
+      "date": "2026-12-12",
+      "title": "Show HN: OiaPeda, a tiny junkbox on your home WiFi",
+      "source": "hackernews"
+    },
+    "aa4cf0bf954344a2": {
+      "date": "2026-12-12",
+      "title": "Roma",
+      "source": "producthunt"
+    },
+    "c9f485dc9a9ec622": {
+      "date": "2026-12-12",
+      "title": "SoloRiff",
+      "source": "producthunt"
+    },
+    "2bb944c05134221b": {
+      "date": "2026-12-12",
+      "title": "I Built a Neuroplastic AI from Scratch in Pure Python (No PyTorch). Here’s How It Learns on the Fly.",
       "source": "devto"
     }
   }
