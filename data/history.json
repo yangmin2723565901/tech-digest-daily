@@ -1,372 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-11T21:17:43.188030",
+  "last_updated": "2026-12-12T03:56:40.076658",
   "sent_items": {
-    "7df201cb77a1f9a9": {
-      "date": "2026-11-11",
-      "title": "Starlink Mini 2",
-      "source": "hackernews"
-    },
-    "5332af4a4cfe811e": {
-      "date": "2026-11-11",
-      "title": "After 7 months, Glasswing overwelms maintainers with underwhelming findings",
-      "source": "hackernews"
-    },
-    "251317833f39a2e2": {
-      "date": "2026-11-11",
-      "title": "Hacking the meta ray-ban smartglasses",
-      "source": "hackernews"
-    },
-    "f2f172032927f348": {
-      "date": "2026-11-11",
-      "title": "Pinot Noir: inside the criminal gangs making fake wine",
-      "source": "hackernews"
-    },
-    "f4a6d80d0e0b25d6": {
-      "date": "2026-11-11",
-      "title": "Nadhif",
-      "source": "producthunt"
-    },
-    "9e1bffd8d1f80a7b": {
-      "date": "2026-11-11",
-      "title": "OpenVibe",
-      "source": "producthunt"
-    },
-    "bb6c023edaa5ff10": {
-      "date": "2026-11-11",
-      "title": "Detecting Flaky Tests and Finding Their Root Causes with Strands Agents and Gemini",
-      "source": "devto"
-    },
-    "96d13651f0bb9161": {
-      "date": "2026-11-11",
-      "title": "Stop Trusting npm Scans: Run Untrusted Packages in an Isolated AWS Sandbox",
-      "source": "devto"
-    },
-    "cefb5c8630c4bea8": {
-      "date": "2026-11-11",
-      "title": "From Attention to 3-Bit Caches: How LLMs Learned to Remember Less (MHA, GQA, MLA, MoE, Quantisation ",
-      "source": "devto"
-    },
-    "60af5f9dcc22f680": {
-      "date": "2026-11-11",
-      "title": "Does Human Involvement Actually Make Agent Code Worse?",
-      "source": "devto"
-    },
-    "58398610e4df31b1": {
-      "date": "2026-11-11",
-      "title": "Blazor Native: HTML and CSS Without a Browser",
-      "source": "devto"
-    },
-    "31fb634e80bac100": {
-      "date": "2026-11-11",
-      "title": "Behind the scenes, two months later: How we ship Google Agent Skills like products",
-      "source": "devto"
-    },
-    "c5e0d348768bb47e": {
-      "date": "2026-11-11",
-      "title": "AI Agents Need a Runtime, Not Another Framework",
-      "source": "devto"
-    },
-    "0b3f875d0d4294f9": {
-      "date": "2026-11-11",
-      "title": "Apple has new Mac app coming to make running local AI models easy",
-      "source": "hackernews"
-    },
-    "1c5d57c2b830d43a": {
-      "date": "2026-11-11",
-      "title": "Protecting SSH Keys with macOS Secure Enclave",
-      "source": "hackernews"
-    },
-    "caac9727bc98d963": {
-      "date": "2026-11-11",
-      "title": "A great old-timey game-programming hack (2013)",
-      "source": "hackernews"
-    },
-    "91eccb5241dd17e0": {
-      "date": "2026-11-11",
-      "title": "To deter bioterrorism, U.S. imposes new rules on ordering synthetic DNA",
-      "source": "hackernews"
-    },
-    "02f55d372a96e74f": {
-      "date": "2026-11-11",
-      "title": "Greg Kurtzer's Ginux is now a userspace kernel",
-      "source": "hackernews"
-    },
-    "efd09263ca036ac6": {
-      "date": "2026-11-11",
-      "title": "A Compendium of Abandoned Greenhouses",
-      "source": "hackernews"
-    },
-    "ac8ba058a1c59745": {
-      "date": "2026-11-11",
-      "title": "Stiro",
-      "source": "producthunt"
-    },
-    "68c7fda9864eb3c7": {
-      "date": "2026-11-11",
-      "title": "RigSpark",
-      "source": "producthunt"
-    },
-    "1792d327dc2a6472": {
-      "date": "2026-11-11",
-      "title": "Scribe v3 by ElevenLabs",
-      "source": "producthunt"
-    },
-    "6114dd28a1649d06": {
-      "date": "2026-11-11",
-      "title": "Mister Blocks",
-      "source": "producthunt"
-    },
-    "9a7b6de0735359be": {
-      "date": "2026-11-11",
-      "title": "Reddit Reviews",
-      "source": "producthunt"
-    },
-    "cacad0167667ff3e": {
-      "date": "2026-11-11",
-      "title": "Nod by n8n",
-      "source": "producthunt"
-    },
-    "41eb2f6fda1d49b1": {
-      "date": "2026-11-11",
-      "title": "StableBar",
-      "source": "producthunt"
-    },
-    "c9f4e6c1b6deb220": {
-      "date": "2026-11-11",
-      "title": "Ask More of Your UI",
-      "source": "devto"
-    },
-    "058e5a370ad44b57": {
-      "date": "2026-11-11",
-      "title": "A Small Laptop Is a Full Build Kit: Bootstrapping with a Chromebook, Claude, and GitHub",
-      "source": "devto"
-    },
-    "226ce815165874e7": {
-      "date": "2026-11-11",
-      "title": "Part 5: The Control That Protected an Empty Bucket",
-      "source": "devto"
-    },
-    "11048932939b9cab": {
-      "date": "2026-11-11",
-      "title": "Plane lifted into back garden as bunker takes shape",
-      "source": "hackernews"
-    },
-    "493c507b93791bf2": {
-      "date": "2026-11-11",
-      "title": "The Zig project is going nowhere",
-      "source": "hackernews"
-    },
-    "837eddf5a9c8b6f3": {
-      "date": "2026-11-11",
-      "title": "MiniMax H3-Image",
-      "source": "producthunt"
-    },
-    "e6107065d9a150b5": {
-      "date": "2026-11-11",
-      "title": "Skillbox",
-      "source": "producthunt"
-    },
-    "1d2b6a02bef7d9ed": {
-      "date": "2026-11-11",
-      "title": "nizima ACTION!!",
-      "source": "producthunt"
-    },
-    "3578cfdc0ad38a93": {
-      "date": "2026-11-11",
-      "title": "Padrail",
-      "source": "producthunt"
-    },
-    "86ef9e374174dbee": {
-      "date": "2026-11-11",
-      "title": "We Keep Hearing About AI Productivity. The QA Group Chat Told a Different Story.",
-      "source": "devto"
-    },
-    "b0d8ed016d225aa5": {
-      "date": "2026-11-11",
-      "title": "What Are Human Code Reviews For?",
-      "source": "devto"
-    },
-    "b4a564d3cc335327": {
-      "date": "2026-11-11",
-      "title": "Kent C. Dodds Hasn't Looked at His Code All Year",
-      "source": "devto"
-    },
-    "6985e00d3276b360": {
-      "date": "2026-11-11",
-      "title": "GoogleChrome / modern-web-guidance-src",
-      "source": "github"
-    },
-    "dd14c325a18e7150": {
-      "date": "2026-11-11",
-      "title": "shadcn / improve",
-      "source": "github"
-    },
-    "2a9bb2bf7afb0f86": {
-      "date": "2026-11-11",
-      "title": "openai / codex-security",
-      "source": "github"
-    },
-    "3b3554ed972a0563": {
-      "date": "2026-11-11",
-      "title": "TheAlgorithms / Java",
-      "source": "github"
-    },
-    "a7625bc6a39c4105": {
-      "date": "2026-11-11",
-      "title": "Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h",
-      "source": "hackernews"
-    },
-    "3e6324f6e137e2e7": {
-      "date": "2026-11-11",
-      "title": "I asked every TV manufacturer 17 questions about how they spy on you",
-      "source": "hackernews"
-    },
-    "814621c8d1544a3a": {
-      "date": "2026-11-11",
-      "title": "Using voltage glitching to unleash the A100 in my mining card",
-      "source": "hackernews"
-    },
-    "779f11a4a54e31dc": {
-      "date": "2026-11-11",
-      "title": "Can a Linear Program Do Weight-Space Programming?",
-      "source": "hackernews"
-    },
-    "1402e0e9e7e3dbe0": {
-      "date": "2026-11-11",
-      "title": "Apple is killing its Support Community forum next week",
-      "source": "hackernews"
-    },
-    "7c1c9e826d50ca96": {
-      "date": "2026-11-11",
-      "title": "Hyper-Realistic Sand with WebGL2",
-      "source": "hackernews"
-    },
-    "7d66b72f6b186298": {
-      "date": "2026-11-11",
-      "title": "Pharo in the Browser with WebAssembly",
-      "source": "hackernews"
-    },
-    "c25ab59a91e8663e": {
-      "date": "2026-11-11",
-      "title": "Atuin Threads: All your agent sessions on every machine",
-      "source": "hackernews"
-    },
-    "9ef36c14e218a8c6": {
-      "date": "2026-11-11",
-      "title": "Show HN: Godbolt-in-a-floating-window for Neovim (C, C++, Rust)",
-      "source": "hackernews"
-    },
-    "9fc1c2ba32c4960e": {
-      "date": "2026-11-11",
-      "title": "Valin",
-      "source": "producthunt"
-    },
-    "27bc2b71a591a3cd": {
-      "date": "2026-11-11",
-      "title": "Seedream 5.5 by ByteDance",
-      "source": "producthunt"
-    },
-    "c798fb366aa20928": {
-      "date": "2026-11-11",
-      "title": "Shot.video",
-      "source": "producthunt"
-    },
-    "b62fb656243cef1c": {
-      "date": "2026-11-11",
-      "title": "One Year on DEV.to, 109 Articles Later",
-      "source": "devto"
-    },
-    "351bb6b4d59f07c2": {
-      "date": "2026-11-11",
-      "title": "AI can write code, but the magic of a first project is unmatched! 🗽",
-      "source": "devto"
-    },
-    "d3db686f6f3ca48f": {
-      "date": "2026-11-11",
-      "title": "You're Still Optimizing Re-Renders Wrong: The Vue 3 Architecture That Outsmarted the Virtual DOM",
-      "source": "devto"
-    },
-    "0c147f89ebdb18d7": {
-      "date": "2026-11-11",
-      "title": "You're Spawning Goroutines Wrong: The Visual Architecture Guide That Fixes Go Concurrency Forever",
-      "source": "devto"
-    },
-    "a3b6d3576c64c532": {
-      "date": "2026-11-11",
-      "title": "Earlybird",
-      "source": "producthunt"
-    },
-    "4f859d952168b72e": {
-      "date": "2026-11-11",
-      "title": "Kippy AI",
-      "source": "producthunt"
-    },
-    "2b0cdf3cc8657ab5": {
-      "date": "2026-11-11",
-      "title": "Xolace",
-      "source": "producthunt"
-    },
-    "d2326d2e7198d941": {
-      "date": "2026-11-11",
-      "title": "Tim Peters has died",
-      "source": "hackernews"
-    },
-    "73a4a1dba762aa0d": {
-      "date": "2026-11-11",
-      "title": "AWS emulator",
-      "source": "hackernews"
-    },
-    "8eb77d04e7d3c0b9": {
-      "date": "2026-11-11",
-      "title": "A false smoke alarm almost drowned Jane Street's only NYC datacenter",
-      "source": "hackernews"
-    },
-    "026c2471f320e298": {
-      "date": "2026-11-11",
-      "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
-      "source": "hackernews"
-    },
-    "3586fd5cc361f204": {
-      "date": "2026-11-11",
-      "title": "Gemini Decisions API",
-      "source": "hackernews"
-    },
-    "13fb720370ed5431": {
-      "date": "2026-11-11",
-      "title": "Show HN: I recreated Papers Please but you're deciding which YC startups to fund",
-      "source": "hackernews"
-    },
-    "8f3a64125abad0ac": {
-      "date": "2026-11-11",
-      "title": "Nvidia Is Preparing to Oust Nvidia CEO Jensen Huang",
-      "source": "hackernews"
-    },
-    "6c5da4fab6578b69": {
-      "date": "2026-11-11",
-      "title": "Emacs in the Age of Magic",
-      "source": "hackernews"
-    },
-    "01e7ae3781a6b77a": {
-      "date": "2026-11-11",
-      "title": "Lock Your GitHub Actions",
-      "source": "hackernews"
-    },
-    "adca83eb64ecdccd": {
-      "date": "2026-11-11",
-      "title": "93% of Paint Splatters Are Valid Perl Programs (2019)",
-      "source": "hackernews"
-    },
-    "83c272dace29d6ee": {
-      "date": "2026-11-11",
-      "title": "Meet type-tune! 🦀 Give Your TypeScript Types a Better Home! 😸",
-      "source": "devto"
-    },
-    "c383ac5a53dd4642": {
-      "date": "2026-11-11",
-      "title": "Google AI Classroom Part 9: Gamified \"Bingo\" Active Presence Verification & Zero-Trust Proctored Exa",
-      "source": "devto"
-    },
     "ffd320c81ef72ada": {
       "date": "2026-11-12",
       "title": "Critical RCE Vulnerability in Apache HTTP Server",
@@ -8715,6 +8350,66 @@
     "d8d573bbff9301b9": {
       "date": "2026-12-11",
       "title": "Which Parts of a WebMCP Tool Schema Reach Gemini?",
+      "source": "devto"
+    },
+    "74e28b346d30369f": {
+      "date": "2026-12-12",
+      "title": "Portable Markdown – A PDF Alternative",
+      "source": "hackernews"
+    },
+    "73988a4cfa064e79": {
+      "date": "2026-12-12",
+      "title": "Detecting unreported random number generation in scientific papers",
+      "source": "hackernews"
+    },
+    "9c7a5a0cabf276aa": {
+      "date": "2026-12-12",
+      "title": "Cosmopolitan v5.0",
+      "source": "hackernews"
+    },
+    "ffe9587fa52c8f9c": {
+      "date": "2026-12-12",
+      "title": "Show HN: I built a retro game console for my kids",
+      "source": "hackernews"
+    },
+    "4ae00d690e54582c": {
+      "date": "2026-12-12",
+      "title": "A kind thing more people should do",
+      "source": "hackernews"
+    },
+    "ed25701b4ffe6597": {
+      "date": "2026-12-12",
+      "title": "How Diplomats See the World",
+      "source": "hackernews"
+    },
+    "6f80ae65c50516c2": {
+      "date": "2026-12-12",
+      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "source": "hackernews"
+    },
+    "8699ce786c6c5690": {
+      "date": "2026-12-12",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "source": "hackernews"
+    },
+    "f4c7b7f87adc26d3": {
+      "date": "2026-12-12",
+      "title": "frugl",
+      "source": "producthunt"
+    },
+    "c0974ae375f16a13": {
+      "date": "2026-12-12",
+      "title": "OpenNetMeter",
+      "source": "producthunt"
+    },
+    "bf9782387d760e98": {
+      "date": "2026-12-12",
+      "title": "Muse as Brain: Thin-Brain + Home-Hands Architecture and Token Economics",
+      "source": "devto"
+    },
+    "b28cf41bfb998d73": {
+      "date": "2026-12-12",
+      "title": "The Café's Happy Hour Happened Twice. Then It Didn't Happen at All",
       "source": "devto"
     }
   }
