@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-13T19:26:18.300711",
+  "last_updated": "2026-12-13T23:36:32.942715",
   "sent_items": {
     "e7252408c0eec17b": {
       "date": "2026-11-13",
@@ -8556,6 +8556,51 @@
       "date": "2026-12-13",
       "title": "abhinavxd / libredesk",
       "source": "github"
+    },
+    "449e0d3d4b8cb300": {
+      "date": "2026-12-13",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "source": "hackernews"
+    },
+    "da0aa0793751dba8": {
+      "date": "2026-12-13",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "source": "hackernews"
+    },
+    "b396f00d49a1a094": {
+      "date": "2026-12-13",
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "source": "hackernews"
+    },
+    "3da980e2eb19f8d5": {
+      "date": "2026-12-13",
+      "title": "A guide through civil court for people who show up alone",
+      "source": "hackernews"
+    },
+    "7ecf0c08584a321e": {
+      "date": "2026-12-13",
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "source": "hackernews"
+    },
+    "cd46e4c56c8fc929": {
+      "date": "2026-12-13",
+      "title": "Aucert",
+      "source": "producthunt"
+    },
+    "979550b02c4cbd1c": {
+      "date": "2026-12-13",
+      "title": "Kite",
+      "source": "producthunt"
+    },
+    "89d6bd6234ad3f03": {
+      "date": "2026-12-13",
+      "title": "Accessibility engine benchmark: 7 engines against 209 W3C cases published",
+      "source": "devto"
+    },
+    "93ba4381d9eab23a": {
+      "date": "2026-12-13",
+      "title": "Bridging IPFS and Solana with x402 and USDC payments",
+      "source": "devto"
     }
   }
 }
