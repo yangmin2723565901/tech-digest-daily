@@ -1,267 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-12T19:59:46.097433",
+  "last_updated": "2026-12-13T07:59:19.157671",
   "sent_items": {
-    "ffd320c81ef72ada": {
-      "date": "2026-11-12",
-      "title": "Critical RCE Vulnerability in Apache HTTP Server",
-      "source": "hackernews"
-    },
-    "4851bac55798b6fc": {
-      "date": "2026-11-12",
-      "title": "Did Life Begin in an RNA World?",
-      "source": "hackernews"
-    },
-    "c84043592d731176": {
-      "date": "2026-11-12",
-      "title": "Your Agent Needs a Schema, Not a Better Prompt",
-      "source": "devto"
-    },
-    "4257fabca14cc8de": {
-      "date": "2026-11-12",
-      "title": "8 a.m. Thoughts: Word Press, Security, and Legacy 💭🤔",
-      "source": "devto"
-    },
-    "d16fde6b277b46ea": {
-      "date": "2026-11-12",
-      "title": "AI Agent Sessions Are a Data Store Nobody Designed",
-      "source": "devto"
-    },
-    "76512829fb7b0008": {
-      "date": "2026-11-12",
-      "title": "AI Code Is Unmaintainable? So Is Ours.",
-      "source": "devto"
-    },
-    "db9b42956ad42b22": {
-      "date": "2026-11-12",
-      "title": "Jane Street: Socratic Tutor",
-      "source": "hackernews"
-    },
-    "5edd9c25b2ce7a6f": {
-      "date": "2026-11-12",
-      "title": "A live tree of systemd jobs on the boot console",
-      "source": "hackernews"
-    },
-    "9ab5bdd7216d50ed": {
-      "date": "2026-11-12",
-      "title": "Why Writing Correct Software Is Hard",
-      "source": "hackernews"
-    },
-    "346cd55de1e2ae0b": {
-      "date": "2026-11-12",
-      "title": "Making a €40 USB-C hub work as a Nintendo Switch 2 dock",
-      "source": "hackernews"
-    },
-    "778c614d75bdf669": {
-      "date": "2026-11-12",
-      "title": "Anthropic IPO",
-      "source": "hackernews"
-    },
-    "5d70414025109544": {
-      "date": "2026-11-12",
-      "title": "Klang",
-      "source": "producthunt"
-    },
-    "6a6924303f83d375": {
-      "date": "2026-11-12",
-      "title": "YouArt Desktop App",
-      "source": "producthunt"
-    },
-    "eca0f10005136bd5": {
-      "date": "2026-11-12",
-      "title": "Crossfade",
-      "source": "producthunt"
-    },
-    "9b77b2aec1a14312": {
-      "date": "2026-11-12",
-      "title": "Foxpit",
-      "source": "producthunt"
-    },
-    "14b37f55730a0f33": {
-      "date": "2026-11-12",
-      "title": "Gnista",
-      "source": "producthunt"
-    },
-    "5eed9a475b5a5fdc": {
-      "date": "2026-11-12",
-      "title": "⌘+L",
-      "source": "producthunt"
-    },
-    "642bcfe448989dfc": {
-      "date": "2026-11-12",
-      "title": "Hoy for Mac",
-      "source": "producthunt"
-    },
-    "91b3b838036614d6": {
-      "date": "2026-11-12",
-      "title": "Jot 2.0",
-      "source": "producthunt"
-    },
-    "559ebf7cb15f1438": {
-      "date": "2026-11-12",
-      "title": "MCP Is Dead Simple. And That's Exactly the Problem",
-      "source": "devto"
-    },
-    "19c77df36884764a": {
-      "date": "2026-11-12",
-      "title": "Temporal & AI: Agent Memory & Execution State",
-      "source": "devto"
-    },
-    "58bb3da2e829b413": {
-      "date": "2026-11-12",
-      "title": "How emulators might catch what you might miss",
-      "source": "devto"
-    },
-    "91c5d67439ce2d83": {
-      "date": "2026-11-12",
-      "title": "Monuments of India, Part 2: Domes, Arches, Realistic Stone and Finer Details in three.js",
-      "source": "devto"
-    },
-    "292c08b62b8b2aac": {
-      "date": "2026-11-12",
-      "title": "pookjw / HermesEnabler",
-      "source": "github"
-    },
-    "5a31de5224f44403": {
-      "date": "2026-11-12",
-      "title": "QwenLM / qwen-code",
-      "source": "github"
-    },
-    "1974e4a3544a332f": {
-      "date": "2026-11-12",
-      "title": "ashhart / TensorFold",
-      "source": "github"
-    },
-    "087dae28b6e341d1": {
-      "date": "2026-11-12",
-      "title": "ggml-org / llama.cpp",
-      "source": "github"
-    },
-    "cfb195afaba20a43": {
-      "date": "2026-11-12",
-      "title": "Researchers discover rare star system that emits radio signals every 8 minutes",
-      "source": "hackernews"
-    },
-    "f2423242f80a9480": {
-      "date": "2026-11-12",
-      "title": "Spacefast by Automattic",
-      "source": "producthunt"
-    },
-    "c13138237e311466": {
-      "date": "2026-11-12",
-      "title": "Marqly 7.0",
-      "source": "producthunt"
-    },
-    "5dff14d3df147904": {
-      "date": "2026-11-12",
-      "title": "LeaseWire",
-      "source": "producthunt"
-    },
-    "5020d229ca512ec8": {
-      "date": "2026-11-12",
-      "title": "Grok Bot 1.0",
-      "source": "producthunt"
-    },
-    "c1908c364f1dfd96": {
-      "date": "2026-11-12",
-      "title": "ClickHouse 26.10's string filter during scan cuts a selective LIKE query's memory 25-fold",
-      "source": "devto"
-    },
-    "725943933fd29c9a": {
-      "date": "2026-11-12",
-      "title": "Ultimate AI Roast! 😂😹",
-      "source": "devto"
-    },
-    "47db48a6701966fc": {
-      "date": "2026-11-12",
-      "title": "Didit MCP",
-      "source": "producthunt"
-    },
-    "b147d169ee80eedb": {
-      "date": "2026-11-12",
-      "title": "Adobe AI Assistant",
-      "source": "producthunt"
-    },
-    "2f8bc01d76209a20": {
-      "date": "2026-11-12",
-      "title": "three.dev",
-      "source": "producthunt"
-    },
-    "935fdc5cbcc4fa6d": {
-      "date": "2026-11-12",
-      "title": "Jensen Huang resigns",
-      "source": "hackernews"
-    },
-    "e0898924d465c0f2": {
-      "date": "2026-11-12",
-      "title": "Gemini 4 Hydrogen",
-      "source": "hackernews"
-    },
-    "489303ece1e5cfe0": {
-      "date": "2026-11-12",
-      "title": "Rust 1.100.0",
-      "source": "hackernews"
-    },
-    "a9bce8e547c5109d": {
-      "date": "2026-11-12",
-      "title": "Abandoned Quake 4 expansion finished by modders and now playable",
-      "source": "hackernews"
-    },
-    "9d1945604d13bfe9": {
-      "date": "2026-11-12",
-      "title": "Outlook is down, and so is Microsoft's status page",
-      "source": "hackernews"
-    },
-    "9b21f3a705c158a6": {
-      "date": "2026-11-12",
-      "title": "I'm making LLMs work on small and old devices",
-      "source": "hackernews"
-    },
-    "52716148917ed7a1": {
-      "date": "2026-11-12",
-      "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
-      "source": "hackernews"
-    },
-    "250664fb650f3738": {
-      "date": "2026-11-12",
-      "title": "Gemini 4 Hydrogen and Orchestrator",
-      "source": "hackernews"
-    },
-    "e4f4d929d413bc3d": {
-      "date": "2026-11-12",
-      "title": "Dwarf planet candidate appears which takes roughly 280 years to orbit our sun",
-      "source": "hackernews"
-    },
-    "bacd584038ac0dc2": {
-      "date": "2026-11-12",
-      "title": "22-Year-Old PostgreSQL Bug Turned into Remote Code Execution",
-      "source": "hackernews"
-    },
-    "1851ef2912e3f420": {
-      "date": "2026-11-12",
-      "title": "Long Live Rails",
-      "source": "devto"
-    },
-    "7f6e89a05a67fd71": {
-      "date": "2026-11-12",
-      "title": "Can you merge at agent speed?",
-      "source": "devto"
-    },
-    "ea62311c2d509cb3": {
-      "date": "2026-11-12",
-      "title": "A 10 years old developer who has become a DEV.to Trusted Member! 😱",
-      "source": "devto"
-    },
-    "45409b73b0370a5b": {
-      "date": "2026-11-12",
-      "title": "How To Review Pull Requests with Kiro CLI and GitHub Actions",
-      "source": "devto"
-    },
-    "b969f13e950ddf0e": {
-      "date": "2026-11-12",
-      "title": "A2UI 1.0 on AWS: a Strands Currency Agent with Amazon Nova, AgentCore Runtime and ECS Express Mode",
-      "source": "devto"
-    },
     "e7252408c0eec17b": {
       "date": "2026-11-13",
       "title": "Service degradation on Microsoft 365",
@@ -8590,6 +8330,81 @@
     "2bb944c05134221b": {
       "date": "2026-12-12",
       "title": "I Built a Neuroplastic AI from Scratch in Pure Python (No PyTorch). Here’s How It Learns on the Fly.",
+      "source": "devto"
+    },
+    "691df3b58d1aeda1": {
+      "date": "2026-12-13",
+      "title": "I found re-used images in Alzheimer's papers",
+      "source": "hackernews"
+    },
+    "e46678a6be8cf691": {
+      "date": "2026-12-13",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "source": "hackernews"
+    },
+    "5d7b77cd062a5ad6": {
+      "date": "2026-12-13",
+      "title": "Cat Petting Simulator",
+      "source": "hackernews"
+    },
+    "096d11cae6650974": {
+      "date": "2026-12-13",
+      "title": "Installing PWA just became way easier",
+      "source": "hackernews"
+    },
+    "b6623ba3b19b5f60": {
+      "date": "2026-12-13",
+      "title": "Memory safe C and C++, checked at compile time",
+      "source": "hackernews"
+    },
+    "ce79c3bc8542b4ea": {
+      "date": "2026-12-13",
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "source": "hackernews"
+    },
+    "113f1256c1ae80ab": {
+      "date": "2026-12-13",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "source": "hackernews"
+    },
+    "b1168e2c042bb21b": {
+      "date": "2026-12-13",
+      "title": "An Agreement with André, and What's Next",
+      "source": "hackernews"
+    },
+    "263e7c2fc76021b8": {
+      "date": "2026-12-13",
+      "title": "Weaver",
+      "source": "producthunt"
+    },
+    "265c48e9b2e5c86e": {
+      "date": "2026-12-13",
+      "title": "Pocket Clear",
+      "source": "producthunt"
+    },
+    "77601269429d3c09": {
+      "date": "2026-12-13",
+      "title": "NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)",
+      "source": "devto"
+    },
+    "ce25935a0ba9d9f5": {
+      "date": "2026-12-13",
+      "title": "The ADK Hello World on Gemma 4, From a 4 GB Laptop GPU",
+      "source": "devto"
+    },
+    "d6d3d247e6ca922d": {
+      "date": "2026-12-13",
+      "title": "I built a tool that reads Arabic freelance contracts, and the hard part was not the model",
+      "source": "devto"
+    },
+    "1152298d200b22e5": {
+      "date": "2026-12-13",
+      "title": "Python without the GIL on a 10-core laptop",
+      "source": "devto"
+    },
+    "34c47f803c80624f": {
+      "date": "2026-12-13",
+      "title": "Temporal Nexus: Durable Calls Across Namespaces Without a Shared Database",
       "source": "devto"
     }
   }
