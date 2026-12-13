@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-13T07:59:19.157671",
+  "last_updated": "2026-12-13T19:26:18.300711",
   "sent_items": {
     "e7252408c0eec17b": {
       "date": "2026-11-13",
@@ -8406,6 +8406,156 @@
       "date": "2026-12-13",
       "title": "Temporal Nexus: Durable Calls Across Namespaces Without a Shared Database",
       "source": "devto"
+    },
+    "abf255c7657a2bf4": {
+      "date": "2026-12-13",
+      "title": "Apple's password reset is offline with error 503",
+      "source": "hackernews"
+    },
+    "a0a9e2bebb858fd1": {
+      "date": "2026-12-13",
+      "title": "Disappearing White Christmas",
+      "source": "hackernews"
+    },
+    "63016651a512302f": {
+      "date": "2026-12-13",
+      "title": "First Steps on a New Server",
+      "source": "hackernews"
+    },
+    "56d15e21a108e532": {
+      "date": "2026-12-13",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "source": "hackernews"
+    },
+    "027508d74e93d2d7": {
+      "date": "2026-12-13",
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "source": "hackernews"
+    },
+    "02f392c1332b78e8": {
+      "date": "2026-12-13",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "source": "hackernews"
+    },
+    "f06e1ff20bb6a8b1": {
+      "date": "2026-12-13",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "source": "hackernews"
+    },
+    "4876bf189d872cd3": {
+      "date": "2026-12-13",
+      "title": "Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth",
+      "source": "hackernews"
+    },
+    "60d7f63cee717a39": {
+      "date": "2026-12-13",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "source": "hackernews"
+    },
+    "2139e66697ef8c8f": {
+      "date": "2026-12-13",
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "source": "hackernews"
+    },
+    "e46bcbca41a14a07": {
+      "date": "2026-12-13",
+      "title": "Matter Mail",
+      "source": "producthunt"
+    },
+    "317bd3de3985d086": {
+      "date": "2026-12-13",
+      "title": "yPrompt",
+      "source": "producthunt"
+    },
+    "efa84abe9f761368": {
+      "date": "2026-12-13",
+      "title": "ScrubiMail",
+      "source": "producthunt"
+    },
+    "6eded43cea007634": {
+      "date": "2026-12-13",
+      "title": "WorkTada",
+      "source": "producthunt"
+    },
+    "f3afbdbdb47cdc89": {
+      "date": "2026-12-13",
+      "title": "CabinCRM",
+      "source": "producthunt"
+    },
+    "1b6e4ea6cd7b4d25": {
+      "date": "2026-12-13",
+      "title": "DocsAlot Support Widget",
+      "source": "producthunt"
+    },
+    "27b291ffc74be689": {
+      "date": "2026-12-13",
+      "title": "LocalBrief",
+      "source": "producthunt"
+    },
+    "19980aba66dae646": {
+      "date": "2026-12-13",
+      "title": "🐾 DEV Pet Corner #10: Show Us Your Pets!",
+      "source": "devto"
+    },
+    "94994dbbb3110575": {
+      "date": "2026-12-13",
+      "title": "OSS Potluck Party Winner Is... 🏆🐈",
+      "source": "devto"
+    },
+    "1affd1e076ea94ca": {
+      "date": "2026-12-13",
+      "title": "The Keynote Had Me at Hello",
+      "source": "devto"
+    },
+    "c4ad781fe071ba8c": {
+      "date": "2026-12-13",
+      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+      "source": "devto"
+    },
+    "6cc6b08d5ed4e4ec": {
+      "date": "2026-12-13",
+      "title": "Are We There Yet? A Pizza Tracker for My Builds.",
+      "source": "devto"
+    },
+    "1a2c6b32a8f45861": {
+      "date": "2026-12-13",
+      "title": "ASNIPP v2 Development Update #1: The Snipping Tool Alternative With a Memory 🧠📸",
+      "source": "devto"
+    },
+    "c7ebbb52260fd9d6": {
+      "date": "2026-12-13",
+      "title": "Keeping health check noise out of a Caddy access log",
+      "source": "devto"
+    },
+    "8fd7948f03a8bee8": {
+      "date": "2026-12-13",
+      "title": "The Cognitive Reallocation Hypothesis: When Machines Learn to Think With Us",
+      "source": "devto"
+    },
+    "8578f89662f6e7d9": {
+      "date": "2026-12-13",
+      "title": "KeygraphHQ / shannon",
+      "source": "github"
+    },
+    "018703fab583e3d5": {
+      "date": "2026-12-13",
+      "title": "AlexsJones / llmfit",
+      "source": "github"
+    },
+    "c175a33fc9954c9b": {
+      "date": "2026-12-13",
+      "title": "shiyu-coder / Kronos",
+      "source": "github"
+    },
+    "4206d18c1bdb87db": {
+      "date": "2026-12-13",
+      "title": "antoniaci / blackbird",
+      "source": "github"
+    },
+    "d69e6ff1a4eed129": {
+      "date": "2026-12-13",
+      "title": "abhinavxd / libredesk",
+      "source": "github"
     }
   }
 }
