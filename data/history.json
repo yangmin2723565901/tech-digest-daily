@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-14T10:58:53.374054",
+  "last_updated": "2026-12-14T21:27:37.760639",
   "sent_items": {
     "21d53362d1a0b92f": {
       "date": "2026-11-14",
@@ -8375,6 +8375,126 @@
     "70c47826bd1499e6": {
       "date": "2026-12-14",
       "title": "Genymobile / scrcpy",
+      "source": "github"
+    },
+    "a6cbb74a3fca85be": {
+      "date": "2026-12-14",
+      "title": "Lumier",
+      "source": "producthunt"
+    },
+    "7312bd9fe4cc18e7": {
+      "date": "2026-12-14",
+      "title": "Brandy",
+      "source": "producthunt"
+    },
+    "8c47c3957bd00719": {
+      "date": "2026-12-14",
+      "title": "Website Conversion Audit",
+      "source": "producthunt"
+    },
+    "8fdc86223e21b2e5": {
+      "date": "2026-12-14",
+      "title": "Filament",
+      "source": "producthunt"
+    },
+    "eb85bb0c70b6cee6": {
+      "date": "2026-12-14",
+      "title": "PixVerse V7",
+      "source": "producthunt"
+    },
+    "94120cbcc177ee84": {
+      "date": "2026-12-14",
+      "title": "Alrighty",
+      "source": "producthunt"
+    },
+    "8095b13f43ecc57e": {
+      "date": "2026-12-14",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "source": "hackernews"
+    },
+    "de96ba16ac648643": {
+      "date": "2026-12-14",
+      "title": "Skydive",
+      "source": "hackernews"
+    },
+    "7bd61af8f82f9770": {
+      "date": "2026-12-14",
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "source": "hackernews"
+    },
+    "f7656b844e05d25c": {
+      "date": "2026-12-14",
+      "title": "Gemini Agent",
+      "source": "hackernews"
+    },
+    "10b863a07f52a0ed": {
+      "date": "2026-12-14",
+      "title": "Service Degradation on Microsoft 365",
+      "source": "hackernews"
+    },
+    "47acb22b4d4b3cc2": {
+      "date": "2026-12-14",
+      "title": "No home",
+      "source": "hackernews"
+    },
+    "99c8ca95195f1096": {
+      "date": "2026-12-14",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "source": "hackernews"
+    },
+    "9e4c23238dab4222": {
+      "date": "2026-12-14",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "source": "hackernews"
+    },
+    "9440969fe7b8d339": {
+      "date": "2026-12-14",
+      "title": "Simulating iOS and Android",
+      "source": "hackernews"
+    },
+    "7d47863c36b03018": {
+      "date": "2026-12-14",
+      "title": "MacBook can feel what you type: read keystrokes from the built-in motion sensor",
+      "source": "hackernews"
+    },
+    "b15faa57cd09f027": {
+      "date": "2026-12-14",
+      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+      "source": "devto"
+    },
+    "bf61f22c11185e51": {
+      "date": "2026-12-14",
+      "title": "The DEV Gift Exchange",
+      "source": "devto"
+    },
+    "dde539ecfd5f8f80": {
+      "date": "2026-12-14",
+      "title": "music monday",
+      "source": "devto"
+    },
+    "76f2614f5cbc9a76": {
+      "date": "2026-12-14",
+      "title": "Primary Speaker Isolation (Voice Focus) Models for Developers, Tested Hands-On",
+      "source": "devto"
+    },
+    "6d2b4ed027cae857": {
+      "date": "2026-12-14",
+      "title": "With Thinking On, Gemma 4 E2B Reads Diagrams Like E4B on an 8 GB GPU",
+      "source": "devto"
+    },
+    "1c6011ca2392bad2": {
+      "date": "2026-12-14",
+      "title": "How big a map has to get before Go's sync.Map rewrite pays off",
+      "source": "devto"
+    },
+    "c329783cfcc46775": {
+      "date": "2026-12-14",
+      "title": "Trace One Agent Decision Back to Two Independent Events",
+      "source": "devto"
+    },
+    "8e0001db8f8344fb": {
+      "date": "2026-12-14",
+      "title": "Alishahryar1 / free-claude-code",
       "source": "github"
     }
   }
