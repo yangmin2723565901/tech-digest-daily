@@ -1,377 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-14T21:27:37.760639",
+  "last_updated": "2026-12-15T08:21:54.940882",
   "sent_items": {
-    "21d53362d1a0b92f": {
-      "date": "2026-11-14",
-      "title": "FAA issues national ground stop",
-      "source": "hackernews"
-    },
-    "0fbb90957a5ec551": {
-      "date": "2026-11-14",
-      "title": "Live airband on all frequencies from KORS. Victoria, CA also ground stopped",
-      "source": "hackernews"
-    },
-    "67687f2be27bb5a8": {
-      "date": "2026-11-14",
-      "title": "Terminal borders that don't cost a cell",
-      "source": "hackernews"
-    },
-    "e3a3b5514ad2b04d": {
-      "date": "2026-11-14",
-      "title": "FAA lifted National Ground Stop at 0119Z",
-      "source": "hackernews"
-    },
-    "e1e9010157248757": {
-      "date": "2026-11-14",
-      "title": "What Happened to 3Com?",
-      "source": "hackernews"
-    },
-    "3aaef76e60d5726b": {
-      "date": "2026-11-14",
-      "title": "Anthropic Upgrades Claude Code Projects to Run Parallel AI Workers Hands-Free",
-      "source": "hackernews"
-    },
-    "44c88d7d40da0d79": {
-      "date": "2026-11-14",
-      "title": "Expo Simulators",
-      "source": "producthunt"
-    },
-    "9fa2fa955efde2e7": {
-      "date": "2026-11-14",
-      "title": "Scope WebMCP Tools to the Open React Workflow",
-      "source": "devto"
-    },
-    "907b9e97e75c2d1f": {
-      "date": "2026-11-14",
-      "title": "Benchmarking the Gemini Decisions API",
-      "source": "devto"
-    },
-    "7b028ccaef45ac5a": {
-      "date": "2026-11-14",
-      "title": "How Open-Source LLMs Differ: Comparing 130+ Model Architectures",
-      "source": "devto"
-    },
-    "367373c4dbf85137": {
-      "date": "2026-11-14",
-      "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
-      "source": "hackernews"
-    },
-    "41d0464371e9ffcd": {
-      "date": "2026-11-14",
-      "title": "Ggml v1.0.0",
-      "source": "hackernews"
-    },
-    "efaddb66212cc958": {
-      "date": "2026-11-14",
-      "title": "Show HN: Live map of U.S. flights during tonight's FAA nationwide ground stop",
-      "source": "hackernews"
-    },
-    "c0513a3e99e04f3b": {
-      "date": "2026-11-14",
-      "title": "Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
-      "source": "hackernews"
-    },
-    "15d001c523abd8ba": {
-      "date": "2026-11-14",
-      "title": "Monkey Island: all 13 versions side by side",
-      "source": "hackernews"
-    },
-    "accbd392d1a7b732": {
-      "date": "2026-11-14",
-      "title": "Gemini Robotics 2.5",
-      "source": "producthunt"
-    },
-    "9ffe877a610d4f3e": {
-      "date": "2026-11-14",
-      "title": "Restoration Scope",
-      "source": "producthunt"
-    },
-    "ef01fcd3b2e0993f": {
-      "date": "2026-11-14",
-      "title": "Antelog",
-      "source": "producthunt"
-    },
-    "33c408c31730a5ff": {
-      "date": "2026-11-14",
-      "title": "Dynamic Edge",
-      "source": "producthunt"
-    },
-    "88f0dfef41ef2197": {
-      "date": "2026-11-14",
-      "title": "Drops",
-      "source": "producthunt"
-    },
-    "666883e2dd6cf8b4": {
-      "date": "2026-11-14",
-      "title": "inread.app",
-      "source": "producthunt"
-    },
-    "7a9ab5ffc491a344": {
-      "date": "2026-11-14",
-      "title": "Uber Parking",
-      "source": "producthunt"
-    },
-    "1abe764f6860bf28": {
-      "date": "2026-11-14",
-      "title": "Jonathan Blow – If AI solved coding, why is my software still the same? [video]",
-      "source": "hackernews"
-    },
-    "5d822cad88e1096e": {
-      "date": "2026-11-14",
-      "title": "Why get an expensive Pi when I have an old phone?",
-      "source": "hackernews"
-    },
-    "db3f5d4f02e1746e": {
-      "date": "2026-11-14",
-      "title": "FreeFlow Dictation",
-      "source": "producthunt"
-    },
-    "169b67c865879c96": {
-      "date": "2026-11-14",
-      "title": "ScreenGo",
-      "source": "producthunt"
-    },
-    "4d1a3ea89a2cd730": {
-      "date": "2026-11-14",
-      "title": "Horef Rings",
-      "source": "producthunt"
-    },
-    "a639aaacd4f2d3f3": {
-      "date": "2026-11-14",
-      "title": "CodeMesh",
-      "source": "producthunt"
-    },
-    "e6b9cee054ea4394": {
-      "date": "2026-11-14",
-      "title": "Tabletop by Google Labs",
-      "source": "producthunt"
-    },
-    "61f14e1a707ab222": {
-      "date": "2026-11-14",
-      "title": "One Month After the Hackathon: Why My 4-Service App Stopped Working (and What @mansio Caught in the ",
-      "source": "devto"
-    },
-    "6d62cf752498f004": {
-      "date": "2026-11-14",
-      "title": "iPhone + Linux = pain. So I built Rollcopy 🦀📸",
-      "source": "devto"
-    },
-    "18fb5f1bae0be030": {
-      "date": "2026-11-14",
-      "title": "Build an Offline AI Study App with Local Models (Liquid AI LFM3-1.7B)",
-      "source": "devto"
-    },
-    "92b01cf94674a787": {
-      "date": "2026-11-14",
-      "title": "Tech Companies Are Trying to Shift the Concept of Privacy (Again)",
-      "source": "hackernews"
-    },
-    "7188d60973dfef89": {
-      "date": "2026-11-14",
-      "title": "Generative AI uses more energy on non-English text",
-      "source": "hackernews"
-    },
-    "7c1df96274441d22": {
-      "date": "2026-11-14",
-      "title": "Advancing science and engineering with Antigravity's /teamwork",
-      "source": "hackernews"
-    },
-    "a7bf15b028ea72d9": {
-      "date": "2026-11-14",
-      "title": "Show HN: A terminal-native idle factory game, written in Rust with ratatui",
-      "source": "hackernews"
-    },
-    "4148763e90983a2a": {
-      "date": "2026-11-14",
-      "title": "Show HN: Agweb – a browser for agents that stays out of your way",
-      "source": "hackernews"
-    },
-    "dc416feccf0b13ce": {
-      "date": "2026-11-14",
-      "title": "Testing a Trash Can Faraday Cage",
-      "source": "hackernews"
-    },
-    "f06f8a80681ae027": {
-      "date": "2026-11-14",
-      "title": "KDE: The Documentary on Free Software [video]",
-      "source": "hackernews"
-    },
-    "f4a9a9a0e1dcc175": {
-      "date": "2026-11-14",
-      "title": "Show HN: Fursoy – Out-of-order RV64IMAFDV core in SystemVerilog (Linux 6.6)",
-      "source": "hackernews"
-    },
-    "2f0753415820619d": {
-      "date": "2026-11-14",
-      "title": "Thunder",
-      "source": "producthunt"
-    },
-    "770866798b441193": {
-      "date": "2026-11-14",
-      "title": "Dex Semantics",
-      "source": "producthunt"
-    },
-    "3d88e38cd71867be": {
-      "date": "2026-11-14",
-      "title": "Default Tamer",
-      "source": "producthunt"
-    },
-    "88a6b5e18d65999b": {
-      "date": "2026-11-14",
-      "title": "AnyoneHiring.today",
-      "source": "producthunt"
-    },
-    "d21925be82668979": {
-      "date": "2026-11-14",
-      "title": "Tacie",
-      "source": "producthunt"
-    },
-    "cd93feb4aab0e5f6": {
-      "date": "2026-11-14",
-      "title": "Devcon 8 Mumbai: Four Days at Ethereum's Biggest Builder Gathering",
-      "source": "devto"
-    },
-    "732e821dca896596": {
-      "date": "2026-11-14",
-      "title": "Biology's Best Algorithms Aren't Just for Scientists Anymore",
-      "source": "devto"
-    },
-    "11db59d3db9f008e": {
-      "date": "2026-11-14",
-      "title": "Anyone need a Linux sandbox with its own public IPv6?",
-      "source": "devto"
-    },
-    "5968966a8359345d": {
-      "date": "2026-11-14",
-      "title": "Snapshotting a DigitalOcean Droplet while it's running",
-      "source": "devto"
-    },
-    "dd3f7c0b511db930": {
-      "date": "2026-11-14",
-      "title": "dream-num / univer",
-      "source": "github"
-    },
-    "dc6cbbda1a8ce8ca": {
-      "date": "2026-11-14",
-      "title": "ag-ui-protocol / ag-ui",
-      "source": "github"
-    },
-    "021dcfb5e16a50cf": {
-      "date": "2026-11-14",
-      "title": "JuliusBrussee / caveman",
-      "source": "github"
-    },
-    "26dd9a85c7cf6168": {
-      "date": "2026-11-14",
-      "title": "Tencent / LoopForge",
-      "source": "github"
-    },
-    "71190164274a067e": {
-      "date": "2026-11-14",
-      "title": "martin-olivier / airgorah",
-      "source": "github"
-    },
-    "a29c77309e43cf78": {
-      "date": "2026-11-14",
-      "title": "Blender 5.3",
-      "source": "producthunt"
-    },
-    "2db116e6dbdc7f56": {
-      "date": "2026-11-14",
-      "title": "Lovable apps expose passport details and more than 200K private messages",
-      "source": "hackernews"
-    },
-    "db971d89fb188eac": {
-      "date": "2026-11-14",
-      "title": "PyPI's redesigned project pages with clearer security signals are now live",
-      "source": "hackernews"
-    },
-    "8a041f21c4bbb88f": {
-      "date": "2026-11-14",
-      "title": "A Family Tree of Software Job Titles",
-      "source": "hackernews"
-    },
-    "26aa40395d7df0f3": {
-      "date": "2026-11-14",
-      "title": "US IRS free online tax filing open source repo",
-      "source": "hackernews"
-    },
-    "3665189f4dd13ede": {
-      "date": "2026-11-14",
-      "title": "Reverse engineering a vintage diode-transistor logic chip",
-      "source": "hackernews"
-    },
-    "852fe56060a9326b": {
-      "date": "2026-11-14",
-      "title": "LinkedIn, Monster take down over 1000 fake job postings after CBC investigation",
-      "source": "hackernews"
-    },
-    "bda5dbd0e90087c9": {
-      "date": "2026-11-14",
-      "title": "Seagate's new hybrid drive raises some old questions",
-      "source": "hackernews"
-    },
-    "b4d4d6bf484d06bf": {
-      "date": "2026-11-14",
-      "title": "Avengers: Doomsday is 5 weeks away, so I built hexagon README badges. What are you building?",
-      "source": "devto"
-    },
-    "7392c665ffa35fa8": {
-      "date": "2026-11-14",
-      "title": "nginx 1.31's json_set directive rejects a bad webhook payload about 13 times faster than forwarding ",
-      "source": "devto"
-    },
-    "1c08946e8c0ca565": {
-      "date": "2026-11-14",
-      "title": "Granny Is Watching: A Reactive Horror Experience Using SmartPectra",
-      "source": "devto"
-    },
-    "dfe73f09a874f000": {
-      "date": "2026-11-14",
-      "title": "I Replaced $3,000 Eye-Trackers with a Laptop Webcam: Building a Hands-Free Spatial Communicator with",
-      "source": "devto"
-    },
-    "ccbd0c2348ebd9ed": {
-      "date": "2026-11-14",
-      "title": "SpaceX Catches the Starship to end Flight 15",
-      "source": "hackernews"
-    },
-    "d304d701e756e40e": {
-      "date": "2026-11-14",
-      "title": "'Grey Rocking': The Life-Improving Power of Being Really, Really Boring (2021)",
-      "source": "hackernews"
-    },
-    "d140dbe2bb6cad8b": {
-      "date": "2026-11-14",
-      "title": "Possible Futures",
-      "source": "hackernews"
-    },
-    "661d0b07a67c4e51": {
-      "date": "2026-11-14",
-      "title": "L3Harris Statement on the Nov. 13 Ground Stop",
-      "source": "hackernews"
-    },
-    "f2599aa7e16cf805": {
-      "date": "2026-11-14",
-      "title": "How did Woz write the Apple 1 BASIC before building the computer?",
-      "source": "hackernews"
-    },
-    "191f97b20bca8dac": {
-      "date": "2026-11-14",
-      "title": "Blocking an AI agent's shortcuts with tools: what verifying code comments taught me about steering a",
-      "source": "devto"
-    },
-    "787789f6196f715b": {
-      "date": "2026-11-14",
-      "title": "Dash: An Endless Runner That Races Through Your City",
-      "source": "devto"
-    },
-    "cdd57b89bdae0f5a": {
-      "date": "2026-11-14",
-      "title": "I built a workspace that reads my body, then asked it to leave me alone",
-      "source": "devto"
-    },
     "50646efac2a9f716": {
       "date": "2026-11-15",
       "title": "SpaceX catches the Starship to end Flight 15",
@@ -8496,6 +8126,91 @@
       "date": "2026-12-14",
       "title": "Alishahryar1 / free-claude-code",
       "source": "github"
+    },
+    "f2e3739dbf566b20": {
+      "date": "2026-12-15",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source": "hackernews"
+    },
+    "7d0a59788838a5f0": {
+      "date": "2026-12-15",
+      "title": "Technical Review at Oxide",
+      "source": "hackernews"
+    },
+    "91a65274cf43e853": {
+      "date": "2026-12-15",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "source": "hackernews"
+    },
+    "ede5f3c4a513cea3": {
+      "date": "2026-12-15",
+      "title": "How to get P-384 certificates from Let's Encrypt",
+      "source": "hackernews"
+    },
+    "f7b8fa634e5dc5d5": {
+      "date": "2026-12-15",
+      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+      "source": "hackernews"
+    },
+    "f74ac94146dfd82f": {
+      "date": "2026-12-15",
+      "title": "Open 486",
+      "source": "hackernews"
+    },
+    "fb97b49f63945be9": {
+      "date": "2026-12-15",
+      "title": "Mecari – Japanese pronunciation and pitch accent predictor",
+      "source": "hackernews"
+    },
+    "e5c9250e94eb52ff": {
+      "date": "2026-12-15",
+      "title": "Show DEV: Before AI Hallucinated, Software Just Broke Like This 💥",
+      "source": "devto"
+    },
+    "afda71d0c59ea231": {
+      "date": "2026-12-15",
+      "title": "The 8 Claude Code mods I'm using right now",
+      "source": "devto"
+    },
+    "35507b12c50b38bf": {
+      "date": "2026-12-15",
+      "title": "I Got Tired of Mac Wallpapers, So I Turned My Desktop Into a Live Terminal",
+      "source": "devto"
+    },
+    "1932b6256243e57e": {
+      "date": "2026-12-15",
+      "title": "RSCode",
+      "source": "producthunt"
+    },
+    "2b7c8b8dfcaa193f": {
+      "date": "2026-12-15",
+      "title": "AgentJam",
+      "source": "producthunt"
+    },
+    "d64cea1e5a534ebd": {
+      "date": "2026-12-15",
+      "title": "Rook-1",
+      "source": "producthunt"
+    },
+    "fb97fb5f8ddd7e12": {
+      "date": "2026-12-15",
+      "title": "CtrlOps 2.0",
+      "source": "producthunt"
+    },
+    "8e61375d9057ac54": {
+      "date": "2026-12-15",
+      "title": "Aglit AI",
+      "source": "producthunt"
+    },
+    "0ed11d1da0ff5142": {
+      "date": "2026-12-15",
+      "title": "Agent Max by Animaker",
+      "source": "producthunt"
+    },
+    "9c47ab3e670cc10e": {
+      "date": "2026-12-15",
+      "title": "VILOG",
+      "source": "producthunt"
     }
   }
 }
