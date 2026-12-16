@@ -1,272 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-15T08:21:54.940882",
+  "last_updated": "2026-12-16T00:40:09.082411",
   "sent_items": {
-    "50646efac2a9f716": {
-      "date": "2026-11-15",
-      "title": "SpaceX catches the Starship to end Flight 15",
-      "source": "hackernews"
-    },
-    "d7dfeb76655ba2fc": {
-      "date": "2026-11-15",
-      "title": "Nvidia deliberately kept GPU prices high through circular financing deals",
-      "source": "hackernews"
-    },
-    "610db48379fcb35f": {
-      "date": "2026-11-15",
-      "title": "We're Asking an Appeals Court to Require a Warrant for ALPR Searches",
-      "source": "hackernews"
-    },
-    "c1321f2602e7b855": {
-      "date": "2026-11-15",
-      "title": "500 Lines or Less A 3D Modeller",
-      "source": "hackernews"
-    },
-    "78a44552bc5ec3ee": {
-      "date": "2026-11-15",
-      "title": "The Evolving Story of How Chemistry Became Biology",
-      "source": "hackernews"
-    },
-    "ab6d6367f44a2bf7": {
-      "date": "2026-11-15",
-      "title": "Swizzle Runtime v0.1.0: How We Reached 209 tok/s and 43ms TTFT on a 4GB Laptop GPU in Pure Rust",
-      "source": "devto"
-    },
-    "478d1e86d00d088a": {
-      "date": "2026-11-15",
-      "title": "One Tool Call Instead of Four Pages: Adding WebMCP to My Site",
-      "source": "devto"
-    },
-    "c28c0b3c68a4434c": {
-      "date": "2026-11-15",
-      "title": "Court denies motion to dismiss DRAM price fixing case",
-      "source": "hackernews"
-    },
-    "919552dbbc700b9c": {
-      "date": "2026-11-15",
-      "title": "My favourite modern NES games",
-      "source": "hackernews"
-    },
-    "798308081ff63a33": {
-      "date": "2026-11-15",
-      "title": "Why did some Apollo missions carry a grenade launcher?",
-      "source": "hackernews"
-    },
-    "0eda216e7986e536": {
-      "date": "2026-11-15",
-      "title": "Disk encryption on NetBSD – achieving secrecy",
-      "source": "hackernews"
-    },
-    "63ab61e48b2903fd": {
-      "date": "2026-11-15",
-      "title": "Semicircle Packing",
-      "source": "hackernews"
-    },
-    "2a4a5f997b925974": {
-      "date": "2026-11-15",
-      "title": "Handwritten 200-year-old dismissal notice found on roof tile",
-      "source": "hackernews"
-    },
-    "53067f71ede0354c": {
-      "date": "2026-11-15",
-      "title": "Strictly monotonic timestamps and gapless sequences in Rust",
-      "source": "hackernews"
-    },
-    "543852d1bdb65275": {
-      "date": "2026-11-15",
-      "title": "Emayler",
-      "source": "producthunt"
-    },
-    "0f1fa4ccd8fb853c": {
-      "date": "2026-11-15",
-      "title": "Rakazo",
-      "source": "producthunt"
-    },
-    "9cf5892b358d2fe3": {
-      "date": "2026-11-15",
-      "title": "Pixel Office",
-      "source": "producthunt"
-    },
-    "d80acc9cff4a0a21": {
-      "date": "2026-11-15",
-      "title": "Frevana Multiplayer",
-      "source": "producthunt"
-    },
-    "b8e20632178c64c9": {
-      "date": "2026-11-15",
-      "title": "Privacyboard",
-      "source": "producthunt"
-    },
-    "d5529e00b9c73e9d": {
-      "date": "2026-11-15",
-      "title": "Talyn",
-      "source": "producthunt"
-    },
-    "91dc6354f6b47873": {
-      "date": "2026-11-15",
-      "title": "Remindly",
-      "source": "producthunt"
-    },
-    "1690037ba33916ef": {
-      "date": "2026-11-15",
-      "title": "Ghost Rovers: I Called 12 Machines NASA Left Behind. One Picked Up.",
-      "source": "devto"
-    },
-    "0406119503da67b0": {
-      "date": "2026-11-15",
-      "title": "Cat Mutilation Successful!! 🛸 Welcome New Members!! 🐈🎉",
-      "source": "devto"
-    },
-    "18288a221f730c35": {
-      "date": "2026-11-15",
-      "title": "Jira said Done. It wasn't, and the bug showed up later. So I made Jira check first.",
-      "source": "devto"
-    },
-    "3e7adbcf1ede6c4e": {
-      "date": "2026-11-15",
-      "title": "SHENRON's durability numbers didn't survive review. Here's what did.",
-      "source": "devto"
-    },
-    "6cae62d144ca1a63": {
-      "date": "2026-11-15",
-      "title": "Your AI Coding Agent Wrote a 600-Word Summary. What It Skipped Is in the Fine Print.",
-      "source": "devto"
-    },
-    "4eb27aeb9d06cd88": {
-      "date": "2026-11-15",
-      "title": "Zombies, a Gunship and a Judgment Model: What Could Go Wrong?",
-      "source": "devto"
-    },
-    "2d42bfa88e6caa00": {
-      "date": "2026-11-15",
-      "title": "Show HN: Carton Clock – A working pendulum clock made from empty drink cartons",
-      "source": "hackernews"
-    },
-    "370c927f568a4452": {
-      "date": "2026-11-15",
-      "title": "All AI-generated code should be Open Source",
-      "source": "hackernews"
-    },
-    "7ead853d39e0cb8d": {
-      "date": "2026-11-15",
-      "title": "The MacBook Pro's OLED PWM Problem: When a 'Better' Display Becomes Worse to Use",
-      "source": "hackernews"
-    },
-    "d3009b468fe3fba6": {
-      "date": "2026-11-15",
-      "title": "Understanding Positional Embeddings in Modern LLMs",
-      "source": "hackernews"
-    },
-    "df4a5f2959166576": {
-      "date": "2026-11-15",
-      "title": "Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino [video]",
-      "source": "hackernews"
-    },
-    "fe534d93d0d424bb": {
-      "date": "2026-11-15",
-      "title": "Things That Turbo Pascal Is Smaller Than (2011)",
-      "source": "hackernews"
-    },
-    "52b354371057d81d": {
-      "date": "2026-11-15",
-      "title": "Emacs Is My Browser",
-      "source": "hackernews"
-    },
-    "ba23c2d1176ff725": {
-      "date": "2026-11-15",
-      "title": "Notes on Mathematics for Engineers (1959) [pdf]",
-      "source": "hackernews"
-    },
-    "469684b33fd4a9d5": {
-      "date": "2026-11-15",
-      "title": "'Birdbrain' Is a Misnomer. Crows Make Decisions Faster Than We Can",
-      "source": "hackernews"
-    },
-    "e1a7492298b8988a": {
-      "date": "2026-11-15",
-      "title": "A short explainer on how El Niño works [video]",
-      "source": "hackernews"
-    },
-    "f73b7c861bcc0e09": {
-      "date": "2026-11-15",
-      "title": "google-labs-code / stitch-skills",
-      "source": "github"
-    },
-    "4c6e2b5d342dc532": {
-      "date": "2026-11-15",
-      "title": "ggml-org / ggml",
-      "source": "github"
-    },
-    "5e38703f2df37de8": {
-      "date": "2026-11-15",
-      "title": "elementalsouls / Claude-BugHunter",
-      "source": "github"
-    },
-    "882ce923c486c28e": {
-      "date": "2026-11-15",
-      "title": "NVIDIA / SkillEvaluator",
-      "source": "github"
-    },
-    "cdd60111564623b6": {
-      "date": "2026-11-15",
-      "title": "🐱 The Great Cat Party on necoz Planet! 🚀Python variable",
-      "source": "devto"
-    },
-    "1a8c49466513963c": {
-      "date": "2026-11-15",
-      "title": "🐾 DEV Pet Corner #6: Show Us Your Pets!",
-      "source": "devto"
-    },
-    "1890280e956b09d0": {
-      "date": "2026-11-15",
-      "title": ".NET 11 Unpacked: Why I'm Recommending STS This Time",
-      "source": "devto"
-    },
-    "59d87a376b7eeb09": {
-      "date": "2026-11-15",
-      "title": "Zombie Sweep: A Daily Serverless Hunt for Unused AWS Resources",
-      "source": "devto"
-    },
-    "1f2772da9efee4dd": {
-      "date": "2026-11-15",
-      "title": "How I Built an 8-Skill Research Engineering Plugin, Studio MCP Server & Vector Comic Studio for Goog",
-      "source": "devto"
-    },
-    "58a867f57f03ee00": {
-      "date": "2026-11-15",
-      "title": "Protomaps: Self-hosting map tiles has gotten cheap and easy",
-      "source": "hackernews"
-    },
-    "2f381630686734f8": {
-      "date": "2026-11-15",
-      "title": "Handwriting, as a Font",
-      "source": "hackernews"
-    },
-    "dc75436c077e3dc4": {
-      "date": "2026-11-15",
-      "title": "Your Agent Will Pick the Hackable One",
-      "source": "hackernews"
-    },
-    "5791bd992a12c3b5": {
-      "date": "2026-11-15",
-      "title": "Eclipse Mosquitto – An open source MQTT broker",
-      "source": "hackernews"
-    },
-    "a33482db3f253ac2": {
-      "date": "2026-11-15",
-      "title": "Old Bitly Links Are Being Hijacked",
-      "source": "hackernews"
-    },
-    "4df7d9f64469cbe2": {
-      "date": "2026-11-15",
-      "title": "WebGL Flight Simulator with seed generated terrain",
-      "source": "hackernews"
-    },
-    "b705701ffd72c62c": {
-      "date": "2026-11-15",
-      "title": "Day 83: Two Files and Four Parts",
-      "source": "devto"
-    },
     "3023924dc6a90cc8": {
       "date": "2026-11-16",
       "title": "Preserving 30 years of Salon journalism",
@@ -8211,6 +7946,131 @@
       "date": "2026-12-15",
       "title": "VILOG",
       "source": "producthunt"
+    },
+    "bb10037017e99d1e": {
+      "date": "2026-12-16",
+      "title": "Duplo",
+      "source": "producthunt"
+    },
+    "45a91b027a22831a": {
+      "date": "2026-12-16",
+      "title": "Klex Bots",
+      "source": "producthunt"
+    },
+    "8062e9f62bc360fc": {
+      "date": "2026-12-16",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "source": "hackernews"
+    },
+    "d44cc8c4a94e11a6": {
+      "date": "2026-12-16",
+      "title": "OpenPilot 1.0",
+      "source": "hackernews"
+    },
+    "3e4e3285470fe9c6": {
+      "date": "2026-12-16",
+      "title": "Principles of Loop Engineering",
+      "source": "hackernews"
+    },
+    "010b338abb2aa428": {
+      "date": "2026-12-16",
+      "title": "Go Contributions in the LLM Era",
+      "source": "hackernews"
+    },
+    "353bbaa67e141a50": {
+      "date": "2026-12-16",
+      "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+      "source": "hackernews"
+    },
+    "58bc4cba929cff47": {
+      "date": "2026-12-16",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "source": "hackernews"
+    },
+    "217cf31cfb1bfab0": {
+      "date": "2026-12-16",
+      "title": "Gemini Decision 2",
+      "source": "hackernews"
+    },
+    "b771f46f5bdf399a": {
+      "date": "2026-12-16",
+      "title": "Statement on Blacklight Findings",
+      "source": "hackernews"
+    },
+    "4dd5e19a6cc4adfc": {
+      "date": "2026-12-16",
+      "title": "Historic England's Vanishing Archive",
+      "source": "hackernews"
+    },
+    "9095f81372ec9b53": {
+      "date": "2026-12-16",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "source": "hackernews"
+    },
+    "c4fb3017f297ba4f": {
+      "date": "2026-12-16",
+      "title": "Nobody Talks About the Boring Parts of Being a Developer",
+      "source": "devto"
+    },
+    "0cf6487f67fc2879": {
+      "date": "2026-12-16",
+      "title": "Top 7 Featured DEV Posts of the Week",
+      "source": "devto"
+    },
+    "584cfc0c4866b611": {
+      "date": "2026-12-16",
+      "title": "📚 Year-End Book Exchange: Share the Books You Love!",
+      "source": "devto"
+    },
+    "a2a09301ade03881": {
+      "date": "2026-12-16",
+      "title": "I ask this question 1 year ago and still no one is able to answer it: \"We Automated Writing Code. Bu",
+      "source": "devto"
+    },
+    "c662a27792f59cf4": {
+      "date": "2026-12-16",
+      "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
+      "source": "devto"
+    },
+    "fc427ad273901242": {
+      "date": "2026-12-16",
+      "title": "Works as Designed: Discarding Too Much of a CSS Rule",
+      "source": "devto"
+    },
+    "df77c56704251d94": {
+      "date": "2026-12-16",
+      "title": "The Third Cup: My AI Fixed the Test by Skipping It",
+      "source": "devto"
+    },
+    "cb581fc533cb4e41": {
+      "date": "2026-12-16",
+      "title": "SatisCode: The Simple, Begginner friendly IDE",
+      "source": "devto"
+    },
+    "c41856b0f65fc538": {
+      "date": "2026-12-16",
+      "title": "How Do You Diagnose a Headless Cypress Session That Never Reaches a Test?",
+      "source": "devto"
+    },
+    "691bea9c48ef6c24": {
+      "date": "2026-12-16",
+      "title": "Your React Compiler Is Opting Out and Not Telling You",
+      "source": "devto"
+    },
+    "1ae169fb23a902a7": {
+      "date": "2026-12-16",
+      "title": "mattpocock / skills",
+      "source": "github"
+    },
+    "f0dd8de783e8f32e": {
+      "date": "2026-12-16",
+      "title": "danieldaeschle / rusty-teams",
+      "source": "github"
+    },
+    "8c9e20fc0efe6fec": {
+      "date": "2026-12-16",
+      "title": "openai / plugins",
+      "source": "github"
     }
   }
 }
