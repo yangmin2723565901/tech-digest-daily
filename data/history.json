@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-16T15:00:53.772855",
+  "last_updated": "2026-12-16T15:35:26.878938",
   "sent_items": {
     "3023924dc6a90cc8": {
       "date": "2026-11-16",
@@ -8271,6 +8271,36 @@
       "date": "2026-12-16",
       "title": "gofiber / fiber",
       "source": "github"
+    },
+    "060e87da90bcd664": {
+      "date": "2026-12-16",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "source": "hackernews"
+    },
+    "98459c707ed28f62": {
+      "date": "2026-12-16",
+      "title": "Opensky – The best open-source alternative to OpenAI Skydive",
+      "source": "hackernews"
+    },
+    "2c5a4653d39f1653": {
+      "date": "2026-12-16",
+      "title": "Loosn",
+      "source": "producthunt"
+    },
+    "f1b289c8a21a057f": {
+      "date": "2026-12-16",
+      "title": "Geekflare Crawl API",
+      "source": "producthunt"
+    },
+    "b3deaf080a2e0582": {
+      "date": "2026-12-16",
+      "title": "No Flights Found, or Did One Search Source Never Answer?",
+      "source": "devto"
+    },
+    "262cdaf13e028580": {
+      "date": "2026-12-16",
+      "title": "Our AI Classifier Caught Every Malicious Operator. It Also Caught Every Honest One",
+      "source": "devto"
     }
   }
 }
