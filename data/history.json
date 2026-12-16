@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-16T03:55:14.753455",
+  "last_updated": "2026-12-16T15:00:53.772855",
   "sent_items": {
     "3023924dc6a90cc8": {
       "date": "2026-11-16",
@@ -8136,6 +8136,141 @@
       "date": "2026-12-16",
       "title": "Three days building Colima Desk - my real story!",
       "source": "devto"
+    },
+    "5158dc350151547e": {
+      "date": "2026-12-16",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "source": "hackernews"
+    },
+    "2390c3a0c726fd9f": {
+      "date": "2026-12-16",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "source": "hackernews"
+    },
+    "357bcc4415dfbfb8": {
+      "date": "2026-12-16",
+      "title": "Myths of Maths: The Golden Ratio",
+      "source": "hackernews"
+    },
+    "f5a31d7abc85abbb": {
+      "date": "2026-12-16",
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "source": "hackernews"
+    },
+    "28ca03b7dcf0b500": {
+      "date": "2026-12-16",
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "source": "hackernews"
+    },
+    "99c23bb5cbb772ce": {
+      "date": "2026-12-16",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "source": "hackernews"
+    },
+    "a4209288de6370e5": {
+      "date": "2026-12-16",
+      "title": "WD TrackFlex switches between conventional and shingled capacity levels",
+      "source": "hackernews"
+    },
+    "d9b526a5dee23eb5": {
+      "date": "2026-12-16",
+      "title": "Kea by Heard Labs",
+      "source": "producthunt"
+    },
+    "b91b9c63ad378140": {
+      "date": "2026-12-16",
+      "title": "AIDesigner Desktop",
+      "source": "producthunt"
+    },
+    "8c97f6767a743eb2": {
+      "date": "2026-12-16",
+      "title": "viewtower.ai",
+      "source": "producthunt"
+    },
+    "f8a769f93ffb4682": {
+      "date": "2026-12-16",
+      "title": "Tempo",
+      "source": "producthunt"
+    },
+    "c0b127ac6d8307f0": {
+      "date": "2026-12-16",
+      "title": "RideMyPark",
+      "source": "producthunt"
+    },
+    "ac3f3cb1ff09780e": {
+      "date": "2026-12-16",
+      "title": "Freesolo Gym",
+      "source": "producthunt"
+    },
+    "db0e76466dc21fce": {
+      "date": "2026-12-16",
+      "title": "Google Lyria 4",
+      "source": "producthunt"
+    },
+    "2ee5223cc2f75427": {
+      "date": "2026-12-16",
+      "title": "The Third Cup Has a New Door: Now on GitHub ☕",
+      "source": "devto"
+    },
+    "3357534385e361f0": {
+      "date": "2026-12-16",
+      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+      "source": "devto"
+    },
+    "dcecee5c9cbcd122": {
+      "date": "2026-12-16",
+      "title": "I Hit 10,000 Followers and 50,000 Reads! 🎉",
+      "source": "devto"
+    },
+    "777abd8f327c967e": {
+      "date": "2026-12-16",
+      "title": "What Happens When 1,000 People Show Up?",
+      "source": "devto"
+    },
+    "6c603fd966a813a3": {
+      "date": "2026-12-16",
+      "title": "is-kit Joins Standard Schema!!! 🎉🐈🚪",
+      "source": "devto"
+    },
+    "e8da532880a4febd": {
+      "date": "2026-12-16",
+      "title": "Lessons I learned from building a Mac app for Colima!",
+      "source": "devto"
+    },
+    "81de5ffc0aa139c6": {
+      "date": "2026-12-16",
+      "title": "Awesome Discoveries #1: TryHackMe & Hacksplaining",
+      "source": "devto"
+    },
+    "26ea52d56cf57a70": {
+      "date": "2026-12-16",
+      "title": "shanraisshan / claude-code-best-practice",
+      "source": "github"
+    },
+    "08c5eba970f6e7be": {
+      "date": "2026-12-16",
+      "title": "Zaneris / passenger",
+      "source": "github"
+    },
+    "e7969addf9dd898b": {
+      "date": "2026-12-16",
+      "title": "jamwithai / production-agentic-rag-course",
+      "source": "github"
+    },
+    "b71d2e6df84c308b": {
+      "date": "2026-12-16",
+      "title": "vllm-project / vllm-ascend",
+      "source": "github"
+    },
+    "7fdb3d2f4950e680": {
+      "date": "2026-12-16",
+      "title": "aquasecurity / trivy",
+      "source": "github"
+    },
+    "2a60b9190e74d296": {
+      "date": "2026-12-16",
+      "title": "gofiber / fiber",
+      "source": "github"
     }
   }
 }
