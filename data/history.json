@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-16T15:35:26.878938",
+  "last_updated": "2026-12-16T22:33:04.569125",
   "sent_items": {
     "3023924dc6a90cc8": {
       "date": "2026-11-16",
@@ -8300,6 +8300,81 @@
     "262cdaf13e028580": {
       "date": "2026-12-16",
       "title": "Our AI Classifier Caught Every Malicious Operator. It Also Caught Every Honest One",
+      "source": "devto"
+    },
+    "e9a3273713619e99": {
+      "date": "2026-12-16",
+      "title": "Cra",
+      "source": "producthunt"
+    },
+    "50c052b011496745": {
+      "date": "2026-12-16",
+      "title": "Clypy Teams",
+      "source": "producthunt"
+    },
+    "48d6a04b3d163994": {
+      "date": "2026-12-16",
+      "title": "Zots",
+      "source": "producthunt"
+    },
+    "d62ece714daa5d11": {
+      "date": "2026-12-16",
+      "title": "The end of Anna's Archive",
+      "source": "hackernews"
+    },
+    "e63dee1aba8203da": {
+      "date": "2026-12-16",
+      "title": "Own Your Phone Initiative",
+      "source": "hackernews"
+    },
+    "2df2948aa289e7d8": {
+      "date": "2026-12-16",
+      "title": "AI undermines decades of research on effective problem solving",
+      "source": "hackernews"
+    },
+    "9e87a4bddf158730": {
+      "date": "2026-12-16",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "source": "hackernews"
+    },
+    "ef5451aa1ec4dfd9": {
+      "date": "2026-12-16",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "source": "hackernews"
+    },
+    "9067184443066606": {
+      "date": "2026-12-16",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "source": "hackernews"
+    },
+    "06dbcc8793d3d8d5": {
+      "date": "2026-12-16",
+      "title": "Xorg-Server 26.1.0",
+      "source": "hackernews"
+    },
+    "a2001ead94555f15": {
+      "date": "2026-12-16",
+      "title": "Muse Ember 1.1",
+      "source": "hackernews"
+    },
+    "fa7daa24d8bb5014": {
+      "date": "2026-12-16",
+      "title": "Exploring Decision Models, Part 2: Testing Gemini Decision 2",
+      "source": "devto"
+    },
+    "b01888f47712969e": {
+      "date": "2026-12-16",
+      "title": "Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity",
+      "source": "devto"
+    },
+    "36837344fe23de50": {
+      "date": "2026-12-16",
+      "title": "I Built a 60fps Three.js & Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and Pulled ",
+      "source": "devto"
+    },
+    "c95d776c9e8507fa": {
+      "date": "2026-12-16",
+      "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
       "source": "devto"
     }
   }
