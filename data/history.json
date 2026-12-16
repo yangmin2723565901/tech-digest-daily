@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-16T00:40:09.082411",
+  "last_updated": "2026-12-16T03:55:14.753455",
   "sent_items": {
     "3023924dc6a90cc8": {
       "date": "2026-11-16",
@@ -8071,6 +8071,71 @@
       "date": "2026-12-16",
       "title": "openai / plugins",
       "source": "github"
+    },
+    "7b47ab15fd20defd": {
+      "date": "2026-12-16",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "source": "hackernews"
+    },
+    "4a9b43208f8220a3": {
+      "date": "2026-12-16",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "source": "hackernews"
+    },
+    "c7bea1be7a135bdc": {
+      "date": "2026-12-16",
+      "title": "AI was cheap until we couldn't work without it",
+      "source": "hackernews"
+    },
+    "13cb0b448522789c": {
+      "date": "2026-12-16",
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "source": "hackernews"
+    },
+    "66786436e994c61e": {
+      "date": "2026-12-16",
+      "title": "Way faster lossless compression with LLMs",
+      "source": "hackernews"
+    },
+    "f91aba990a15e290": {
+      "date": "2026-12-16",
+      "title": "SciSpace API",
+      "source": "producthunt"
+    },
+    "ff6060129a542911": {
+      "date": "2026-12-16",
+      "title": "Krisp Voice Isolation API",
+      "source": "producthunt"
+    },
+    "4d1ec65af0ca97ff": {
+      "date": "2026-12-16",
+      "title": "notarity",
+      "source": "producthunt"
+    },
+    "a6756bc9361c54fa": {
+      "date": "2026-12-16",
+      "title": "Stoic Browser",
+      "source": "producthunt"
+    },
+    "0c87259a31a21926": {
+      "date": "2026-12-16",
+      "title": "TurnShift",
+      "source": "producthunt"
+    },
+    "abfe2762ed16c22a": {
+      "date": "2026-12-16",
+      "title": "ProxyRouter",
+      "source": "producthunt"
+    },
+    "12d92b329c903a8e": {
+      "date": "2026-12-16",
+      "title": "Nuv1",
+      "source": "producthunt"
+    },
+    "3cfb2a24de2290e0": {
+      "date": "2026-12-16",
+      "title": "Three days building Colima Desk - my real story!",
+      "source": "devto"
     }
   }
 }
