@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-17T02:45:31.480309",
+  "last_updated": "2026-12-17T09:07:23.331785",
   "sent_items": {
     "2de8db6929761565": {
       "date": "2026-11-17",
@@ -8110,6 +8110,71 @@
     "10350ea8840573d3": {
       "date": "2026-12-17",
       "title": "What did you delete that made your project better?",
+      "source": "devto"
+    },
+    "ac4727a57b069632": {
+      "date": "2026-12-17",
+      "title": "Clueso AI",
+      "source": "producthunt"
+    },
+    "fdec9b5a654eaf34": {
+      "date": "2026-12-17",
+      "title": "Vibe Buddy",
+      "source": "producthunt"
+    },
+    "234d3546a811e85b": {
+      "date": "2026-12-17",
+      "title": "Keyplar",
+      "source": "producthunt"
+    },
+    "5deaccb8ba7ec213": {
+      "date": "2026-12-17",
+      "title": "Vocci",
+      "source": "producthunt"
+    },
+    "a73f8d45977aeb76": {
+      "date": "2026-12-17",
+      "title": "Search Everything by Context.dev",
+      "source": "producthunt"
+    },
+    "4643909c8db91c36": {
+      "date": "2026-12-17",
+      "title": "Mailspring 2.0",
+      "source": "producthunt"
+    },
+    "aa6b2dfb6d256ede": {
+      "date": "2026-12-17",
+      "title": "Gemini Decision 2",
+      "source": "producthunt"
+    },
+    "621ac6ed3f117d45": {
+      "date": "2026-12-17",
+      "title": "FreeBSD 15.2",
+      "source": "hackernews"
+    },
+    "b1c1cc693f500338": {
+      "date": "2026-12-17",
+      "title": "Our buildings have grown uglier",
+      "source": "hackernews"
+    },
+    "34060fea2c8b503b": {
+      "date": "2026-12-17",
+      "title": "The Third Cup: Less Is More",
+      "source": "devto"
+    },
+    "86eba6d9dc61accd": {
+      "date": "2026-12-17",
+      "title": "Understanding Debt: Are We Shipping Faster Than We Understand?",
+      "source": "devto"
+    },
+    "63969a8b74ad544d": {
+      "date": "2026-12-17",
+      "title": "Summarizing 200 Discord Messages into One TL;DR: What Actually Works",
+      "source": "devto"
+    },
+    "cba358a48fbcb19c": {
+      "date": "2026-12-17",
+      "title": "I Trapped an AI Agent in a Dungeon. Every Decision Costs Tokens. 🏰",
       "source": "devto"
     }
   }
