@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-17T11:12:07.240944",
+  "last_updated": "2026-12-17T15:50:49.131631",
   "sent_items": {
     "2de8db6929761565": {
       "date": "2026-11-17",
@@ -8241,6 +8241,46 @@
       "date": "2026-12-17",
       "title": "commaai / openpilot",
       "source": "github"
+    },
+    "b36d952bf6a4b134": {
+      "date": "2026-12-17",
+      "title": "Bill C-22's passage is a generational mistake",
+      "source": "hackernews"
+    },
+    "afe5173785e963b8": {
+      "date": "2026-12-17",
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "source": "hackernews"
+    },
+    "814a543f33d18acc": {
+      "date": "2026-12-17",
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "source": "hackernews"
+    },
+    "974669e6dfbdd96d": {
+      "date": "2026-12-17",
+      "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+      "source": "hackernews"
+    },
+    "617210fe469b7c3e": {
+      "date": "2026-12-17",
+      "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
+      "source": "devto"
+    },
+    "63f80c9c18f38646": {
+      "date": "2026-12-17",
+      "title": "The Startup Café Weekly ☕ Edition 1, pull up a chair",
+      "source": "devto"
+    },
+    "a9e9f6c193297312": {
+      "date": "2026-12-17",
+      "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
+      "source": "devto"
+    },
+    "a4b20d17a721d794": {
+      "date": "2026-12-17",
+      "title": "Local Kubernetes on your Mac, without Docker Desktop",
+      "source": "devto"
     }
   }
 }
