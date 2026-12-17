@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-17T09:07:23.331785",
+  "last_updated": "2026-12-17T11:12:07.240944",
   "sent_items": {
     "2de8db6929761565": {
       "date": "2026-11-17",
@@ -8176,6 +8176,71 @@
       "date": "2026-12-17",
       "title": "I Trapped an AI Agent in a Dungeon. Every Decision Costs Tokens. 🏰",
       "source": "devto"
+    },
+    "b33e98cbfd7fdaa1": {
+      "date": "2026-12-17",
+      "title": "Windscribe Is Leaving Canada",
+      "source": "hackernews"
+    },
+    "db131d7961d09ec4": {
+      "date": "2026-12-17",
+      "title": "2027 is prime year",
+      "source": "hackernews"
+    },
+    "f1b462baa41538ec": {
+      "date": "2026-12-17",
+      "title": "Typography of Neon Genesis Evangelion (2019)",
+      "source": "hackernews"
+    },
+    "c9c64d0efac72194": {
+      "date": "2026-12-17",
+      "title": "Hermes Mobile",
+      "source": "producthunt"
+    },
+    "b14e269b1f09c139": {
+      "date": "2026-12-17",
+      "title": "Aina Ring",
+      "source": "producthunt"
+    },
+    "e923d67c3c8678a4": {
+      "date": "2026-12-17",
+      "title": "Ateve",
+      "source": "producthunt"
+    },
+    "4c089b7078f393d9": {
+      "date": "2026-12-17",
+      "title": "Asa: Calendar",
+      "source": "producthunt"
+    },
+    "74e2d01333c94016": {
+      "date": "2026-12-17",
+      "title": "InferCloud",
+      "source": "producthunt"
+    },
+    "424bcceb73c3ee2f": {
+      "date": "2026-12-17",
+      "title": "Madiroom Studio",
+      "source": "producthunt"
+    },
+    "73d9e4aebe5c5f50": {
+      "date": "2026-12-17",
+      "title": "Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry ",
+      "source": "devto"
+    },
+    "24c9aa5f5a0bfd3f": {
+      "date": "2026-12-17",
+      "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
+      "source": "devto"
+    },
+    "bccd4b4a288c4802": {
+      "date": "2026-12-17",
+      "title": "google-gemini / gemini-skills",
+      "source": "github"
+    },
+    "09f8f47833523a25": {
+      "date": "2026-12-17",
+      "title": "commaai / openpilot",
+      "source": "github"
     }
   }
 }
