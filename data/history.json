@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-17T20:12:50.969816",
+  "last_updated": "2026-12-17T23:40:38.223637",
   "sent_items": {
     "2de8db6929761565": {
       "date": "2026-11-17",
@@ -8350,6 +8350,61 @@
     "d79bc7703e053e6e": {
       "date": "2026-12-17",
       "title": "Sky Wishes 2027",
+      "source": "devto"
+    },
+    "e6106cbccdc2e739": {
+      "date": "2026-12-17",
+      "title": "Internet Friends",
+      "source": "hackernews"
+    },
+    "0b336be8991de9b8": {
+      "date": "2026-12-17",
+      "title": "Google Search now forcing login after 30 results",
+      "source": "hackernews"
+    },
+    "e6d3cc5cef89cca4": {
+      "date": "2026-12-17",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "source": "hackernews"
+    },
+    "cfbacc5f7d76c8b1": {
+      "date": "2026-12-17",
+      "title": "Pangram Bounty Claimed",
+      "source": "hackernews"
+    },
+    "63c2273d9e222ded": {
+      "date": "2026-12-17",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "source": "hackernews"
+    },
+    "6cf72af57bca70ee": {
+      "date": "2026-12-17",
+      "title": "OneStats",
+      "source": "producthunt"
+    },
+    "fd06b15fd6abeebb": {
+      "date": "2026-12-17",
+      "title": "ZPLAYER",
+      "source": "producthunt"
+    },
+    "24f5f9017f781e26": {
+      "date": "2026-12-17",
+      "title": "Bezelcut",
+      "source": "producthunt"
+    },
+    "85a49b33ba00da6e": {
+      "date": "2026-12-17",
+      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "source": "devto"
+    },
+    "39e44326c60df7cb": {
+      "date": "2026-12-17",
+      "title": "Your Type Is Not Your Contract",
+      "source": "devto"
+    },
+    "de64d925169465e7": {
+      "date": "2026-12-17",
+      "title": "My AI-guardrails for JVM projects",
       "source": "devto"
     }
   }
