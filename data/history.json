@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-17T15:50:49.131631",
+  "last_updated": "2026-12-17T20:12:50.969816",
   "sent_items": {
     "2de8db6929761565": {
       "date": "2026-11-17",
@@ -8280,6 +8280,76 @@
     "a4b20d17a721d794": {
       "date": "2026-12-17",
       "title": "Local Kubernetes on your Mac, without Docker Desktop",
+      "source": "devto"
+    },
+    "042321c8f6949bc5": {
+      "date": "2026-12-17",
+      "title": "Mistral 5 Nano and Flash",
+      "source": "hackernews"
+    },
+    "2a5f7e9909c80c5f": {
+      "date": "2026-12-17",
+      "title": "Claude Conjectures",
+      "source": "hackernews"
+    },
+    "5070aa3e3b2c5632": {
+      "date": "2026-12-17",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "source": "hackernews"
+    },
+    "1da01f9206da814a": {
+      "date": "2026-12-17",
+      "title": "Go 1.28 Release Candidate is released",
+      "source": "hackernews"
+    },
+    "cfb4a8465bf5395f": {
+      "date": "2026-12-17",
+      "title": "Unshredding the Epstein Files",
+      "source": "hackernews"
+    },
+    "b79db642e884adb1": {
+      "date": "2026-12-17",
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "source": "hackernews"
+    },
+    "8c319b239d835703": {
+      "date": "2026-12-17",
+      "title": "Mojo v1.3.0 Release",
+      "source": "hackernews"
+    },
+    "866ba9006de23c05": {
+      "date": "2026-12-17",
+      "title": "Google Maps Driving Simulator",
+      "source": "producthunt"
+    },
+    "812679acfee23b2c": {
+      "date": "2026-12-17",
+      "title": "Caramel-2",
+      "source": "producthunt"
+    },
+    "4742ac49388baab8": {
+      "date": "2026-12-17",
+      "title": "Metergraph Fine Tuned Models",
+      "source": "producthunt"
+    },
+    "0eea143b29358df4": {
+      "date": "2026-12-17",
+      "title": "SideChime",
+      "source": "producthunt"
+    },
+    "a9ede0cab2f4071e": {
+      "date": "2026-12-17",
+      "title": "Tonen",
+      "source": "producthunt"
+    },
+    "20f4ae9fadefe5a8": {
+      "date": "2026-12-17",
+      "title": "Vanishing Into a Meme Blog, Coming Out With a Career: My DEV Origin Story",
+      "source": "devto"
+    },
+    "d79bc7703e053e6e": {
+      "date": "2026-12-17",
+      "title": "Sky Wishes 2027",
       "source": "devto"
     }
   }
