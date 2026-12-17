@@ -1,307 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-16T22:33:04.569125",
+  "last_updated": "2026-12-17T02:45:31.480309",
   "sent_items": {
-    "3023924dc6a90cc8": {
-      "date": "2026-11-16",
-      "title": "Preserving 30 years of Salon journalism",
-      "source": "hackernews"
-    },
-    "1c5753a50253a37d": {
-      "date": "2026-11-16",
-      "title": "Coles hit by a cybersecurity incident",
-      "source": "hackernews"
-    },
-    "f33fd9c9238bbcf7": {
-      "date": "2026-11-16",
-      "title": "Tor Project Issues Rapid-Response DoS-Defense Fix Amid Sustained DDoS Attack",
-      "source": "hackernews"
-    },
-    "87f7053ab1c57d56": {
-      "date": "2026-11-16",
-      "title": "Mini.nvim Is Now on Tangled",
-      "source": "hackernews"
-    },
-    "aebd864fa2e7bee1": {
-      "date": "2026-11-16",
-      "title": "Universal XSS in uBlock Origin from website-driven element picker",
-      "source": "hackernews"
-    },
-    "9a66e5d8e0acdafc": {
-      "date": "2026-11-16",
-      "title": "Qwen4-Max",
-      "source": "hackernews"
-    },
-    "19ec54f86173dab5": {
-      "date": "2026-11-16",
-      "title": "How to make almost anything",
-      "source": "hackernews"
-    },
-    "a8d1ffab09423ca5": {
-      "date": "2026-11-16",
-      "title": "What's Next for Nvidia?",
-      "source": "hackernews"
-    },
-    "7f8cf94c7e0459eb": {
-      "date": "2026-11-16",
-      "title": "Researchers track whole body movement with just a smartwatch",
-      "source": "hackernews"
-    },
-    "3e7eafc36a550be0": {
-      "date": "2026-11-16",
-      "title": "The Lasting Influence of John Berger",
-      "source": "hackernews"
-    },
-    "a944d0e03bd66e1a": {
-      "date": "2026-11-16",
-      "title": "ByteVoice",
-      "source": "producthunt"
-    },
-    "e740bbcfb21b981d": {
-      "date": "2026-11-16",
-      "title": "StateWeave",
-      "source": "producthunt"
-    },
-    "0aacff3e8dd8390a": {
-      "date": "2026-11-16",
-      "title": "Findy",
-      "source": "producthunt"
-    },
-    "bc0a04f99d674ba3": {
-      "date": "2026-11-16",
-      "title": "Blomma for Organizations",
-      "source": "producthunt"
-    },
-    "59cce29415600da1": {
-      "date": "2026-11-16",
-      "title": "Notebook to Notes",
-      "source": "producthunt"
-    },
-    "1ce59db1b9253d6d": {
-      "date": "2026-11-16",
-      "title": "Pharen Hub",
-      "source": "producthunt"
-    },
-    "109198db254b4097": {
-      "date": "2026-11-16",
-      "title": "Trusty CSV",
-      "source": "producthunt"
-    },
-    "1d40c9f18b9cf26e": {
-      "date": "2026-11-16",
-      "title": "Degla AI",
-      "source": "producthunt"
-    },
-    "7e1d7914ad40d28b": {
-      "date": "2026-11-16",
-      "title": "AI Avatar v28 (Security Support, Voxel Avatar)🛡️",
-      "source": "devto"
-    },
-    "191e09e9742b8dd5": {
-      "date": "2026-11-16",
-      "title": "Using AI for Anonymity",
-      "source": "devto"
-    },
-    "98905cc8cf5b607d": {
-      "date": "2026-11-16",
-      "title": "Give Your Voice Agent Hands: Let It Act Across Sales and Marketing",
-      "source": "devto"
-    },
-    "5684a00a26a14af8": {
-      "date": "2026-11-16",
-      "title": "Correcting \"897 Fake Followers\": What My Own Follower Data Actually Shows",
-      "source": "devto"
-    },
-    "320fa03c0838a335": {
-      "date": "2026-11-16",
-      "title": "Introducing Sawala Mono: An Ergonomic Coding Font Built for Code Reviews and Terminal Workflows",
-      "source": "devto"
-    },
-    "15c2d95bf6c2bea9": {
-      "date": "2026-11-16",
-      "title": "Coffeehouses and the Rise of Science [pdf]",
-      "source": "hackernews"
-    },
-    "97fc39f66f783a10": {
-      "date": "2026-11-16",
-      "title": "The Secret ThinkPad Powerbutton Code to Bring Dead Laptops Back to Life (2007)",
-      "source": "hackernews"
-    },
-    "912096b0f28cca81": {
-      "date": "2026-11-16",
-      "title": "OOS – an open operating system for the Rigol Scopes",
-      "source": "hackernews"
-    },
-    "ae19d064633c88b6": {
-      "date": "2026-11-16",
-      "title": "Exact Gradients Through a BRep Kernel",
-      "source": "hackernews"
-    },
-    "06b407e52492ae87": {
-      "date": "2026-11-16",
-      "title": "Freebuff",
-      "source": "producthunt"
-    },
-    "8153f3c799821a42": {
-      "date": "2026-11-16",
-      "title": "LingoMic",
-      "source": "producthunt"
-    },
-    "2e874f2bae4b91a7": {
-      "date": "2026-11-16",
-      "title": "UI SDK by Vercel",
-      "source": "producthunt"
-    },
-    "eb5bd0e0159a1fb2": {
-      "date": "2026-11-16",
-      "title": "Glifa",
-      "source": "producthunt"
-    },
-    "702e9d6b1f2a6642": {
-      "date": "2026-11-16",
-      "title": "Puffin",
-      "source": "producthunt"
-    },
-    "8cf8cdd6642699ab": {
-      "date": "2026-11-16",
-      "title": "getarcaneapp / arcane",
-      "source": "github"
-    },
-    "8b235f88e20fd260": {
-      "date": "2026-11-16",
-      "title": "DeanChensj / jiangshan-map",
-      "source": "github"
-    },
-    "cb3eddfe11b539d1": {
-      "date": "2026-11-16",
-      "title": "mvanhorn / last30days-skill",
-      "source": "github"
-    },
-    "486c77414293b921": {
-      "date": "2026-11-16",
-      "title": "google-research / paper-orchestra",
-      "source": "github"
-    },
-    "f43dc28dacfdd0a3": {
-      "date": "2026-11-16",
-      "title": "sveltejs / svelte",
-      "source": "github"
-    },
-    "a4f2eba28135a7fc": {
-      "date": "2026-11-16",
-      "title": "kajisho5 / ffmpeg-skill",
-      "source": "github"
-    },
-    "8fddac8c187a9ebe": {
-      "date": "2026-11-16",
-      "title": "Outages reported at Bank of America, Chase, U.S. Bank, Wells Fargo and Zelle",
-      "source": "hackernews"
-    },
-    "f5b157ff25381782": {
-      "date": "2026-11-16",
-      "title": "Software is breaking down at a systemic level",
-      "source": "hackernews"
-    },
-    "4dcb9e2a13b54233": {
-      "date": "2026-11-16",
-      "title": "Jiff 1.0: A datetime library for Rust",
-      "source": "hackernews"
-    },
-    "58dec51a0fe37d9e": {
-      "date": "2026-11-16",
-      "title": "Frame – 31.5\" color ePaper display",
-      "source": "hackernews"
-    },
-    "2e7ee656e324cda9": {
-      "date": "2026-11-16",
-      "title": "Grazing sheep in fields with solar arrays",
-      "source": "hackernews"
-    },
-    "df5ef89f075239c6": {
-      "date": "2026-11-16",
-      "title": "Aristotle Expands into Rust",
-      "source": "hackernews"
-    },
-    "795261b255e28209": {
-      "date": "2026-11-16",
-      "title": "Michael Mann's 'Heat' Copyright Fight Turns on a Deal with Himself",
-      "source": "hackernews"
-    },
-    "1418436dd7135b4b": {
-      "date": "2026-11-16",
-      "title": "Squircles",
-      "source": "hackernews"
-    },
-    "0fea9fd4ed1272fe": {
-      "date": "2026-11-16",
-      "title": "Giant Roadside Attractions Face Mounting Costs and an Uncertain Future",
-      "source": "hackernews"
-    },
-    "520e1e2fefdc4c1e": {
-      "date": "2026-11-16",
-      "title": "Cal.com v7",
-      "source": "producthunt"
-    },
-    "f5e44d8064d6f070": {
-      "date": "2026-11-16",
-      "title": "Punchcutter",
-      "source": "producthunt"
-    },
-    "7e940b70891df98a": {
-      "date": "2026-11-16",
-      "title": "Curates",
-      "source": "producthunt"
-    },
-    "7561f9d2093e27d4": {
-      "date": "2026-11-16",
-      "title": "Fluid",
-      "source": "producthunt"
-    },
-    "9458b19987b47536": {
-      "date": "2026-11-16",
-      "title": "Papyras",
-      "source": "producthunt"
-    },
-    "f638a484930de068": {
-      "date": "2026-11-16",
-      "title": "What does DEV stand for?",
-      "source": "devto"
-    },
-    "4861450825f4da70": {
-      "date": "2026-11-16",
-      "title": "10 Things Every Coder Has Blamed at Least Once (at Least I Have)",
-      "source": "devto"
-    },
-    "506ab20e280d2f9d": {
-      "date": "2026-11-16",
-      "title": "PostgreSQL 19's pg_plan_advice turned a 28ms query into 264ms under load",
-      "source": "devto"
-    },
-    "8f902d8aca285735": {
-      "date": "2026-11-16",
-      "title": "PitchPulse — Rehearsing Recovery for High-Pressure Speaking (Powered by Presage SmartSpectra)",
-      "source": "devto"
-    },
-    "92c69359b962a220": {
-      "date": "2026-11-16",
-      "title": "High or Low Thinking? Gemini 4 and Gemma 4 on Hard Math, Cost First",
-      "source": "devto"
-    },
-    "5d5cec979a4ce98a": {
-      "date": "2026-11-16",
-      "title": "One model gateway across clouds: LiteLLM on Cloud Run and Azure with zero API keys",
-      "source": "devto"
-    },
-    "6f0bb61398ee45d4": {
-      "date": "2026-11-16",
-      "title": "Your Webcam Is Your Health Check-Up",
-      "source": "devto"
-    },
-    "720bf83d462b840e": {
-      "date": "2026-11-16",
-      "title": "An MCP Tool Call Can Resolve and Still Fail",
-      "source": "devto"
-    },
     "2de8db6929761565": {
       "date": "2026-11-17",
       "title": "Carnegie Mellon is putting computer science courses on YouTube for free",
@@ -8375,6 +8075,41 @@
     "c95d776c9e8507fa": {
       "date": "2026-12-16",
       "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
+      "source": "devto"
+    },
+    "9167d291ce785554": {
+      "date": "2026-12-17",
+      "title": "Upcoming Critical PHP Security Release",
+      "source": "hackernews"
+    },
+    "dd5774e867c9e015": {
+      "date": "2026-12-17",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "source": "hackernews"
+    },
+    "df70da0708d9b9cb": {
+      "date": "2026-12-17",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "source": "hackernews"
+    },
+    "245d48cc5a439f54": {
+      "date": "2026-12-17",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "source": "hackernews"
+    },
+    "721722c2a8daa3f8": {
+      "date": "2026-12-17",
+      "title": "Opendive",
+      "source": "producthunt"
+    },
+    "ae2f507dcfb8c765": {
+      "date": "2026-12-17",
+      "title": "Cap Table by Lovie",
+      "source": "producthunt"
+    },
+    "10350ea8840573d3": {
+      "date": "2026-12-17",
+      "title": "What did you delete that made your project better?",
       "source": "devto"
     }
   }
