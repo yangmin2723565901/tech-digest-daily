@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-18T15:48:34.785020",
+  "last_updated": "2026-12-18T20:16:16.770509",
   "sent_items": {
     "aa01c0990a6af558": {
       "date": "2026-11-18",
@@ -8316,6 +8316,81 @@
       "date": "2026-12-18",
       "title": "NVIDIA / physicsnemo",
       "source": "github"
+    },
+    "d178e66e975a4f85": {
+      "date": "2026-12-18",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "source": "hackernews"
+    },
+    "9b8d1f972dddee29": {
+      "date": "2026-12-18",
+      "title": "Gemini Helium",
+      "source": "hackernews"
+    },
+    "f4b3f521583b22a8": {
+      "date": "2026-12-18",
+      "title": "Anthropic's Rattle Language",
+      "source": "hackernews"
+    },
+    "f5063f003c6432f8": {
+      "date": "2026-12-18",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "source": "hackernews"
+    },
+    "830f1899ac966343": {
+      "date": "2026-12-18",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "source": "hackernews"
+    },
+    "bf6490fa4bb8b19b": {
+      "date": "2026-12-18",
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "source": "hackernews"
+    },
+    "68df6201f695c885": {
+      "date": "2026-12-18",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "source": "hackernews"
+    },
+    "33284bc479f7f7e2": {
+      "date": "2026-12-18",
+      "title": "Revolte 2.0",
+      "source": "producthunt"
+    },
+    "77fb988690e25bc4": {
+      "date": "2026-12-18",
+      "title": "Aura",
+      "source": "producthunt"
+    },
+    "c7b74520fc05cc7e": {
+      "date": "2026-12-18",
+      "title": "Infinomni",
+      "source": "producthunt"
+    },
+    "c6ed412fd8e3211c": {
+      "date": "2026-12-18",
+      "title": "Termexo Server",
+      "source": "producthunt"
+    },
+    "3b914228547c1ce9": {
+      "date": "2026-12-18",
+      "title": "ulpaso",
+      "source": "producthunt"
+    },
+    "ae2edd65e07f7936": {
+      "date": "2026-12-18",
+      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+      "source": "devto"
+    },
+    "8496d842b29bce14": {
+      "date": "2026-12-18",
+      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
+      "source": "devto"
+    },
+    "ed0d2931708cd3a6": {
+      "date": "2026-12-18",
+      "title": "Dev Opportunity Radar #30: $100K AWS Amplify Competition, Shopify Dev Degree, and AAIF Ambassador Pr",
+      "source": "devto"
     }
   }
 }
