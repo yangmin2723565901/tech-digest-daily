@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-18T09:02:01.280971",
+  "last_updated": "2026-12-18T10:44:56.815055",
   "sent_items": {
     "aa01c0990a6af558": {
       "date": "2026-11-18",
@@ -8171,6 +8171,66 @@
       "date": "2026-12-18",
       "title": "obra / superpowers",
       "source": "github"
+    },
+    "2820abffa5e934e4": {
+      "date": "2026-12-18",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "source": "hackernews"
+    },
+    "07171328d8b23a84": {
+      "date": "2026-12-18",
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "source": "hackernews"
+    },
+    "f31c5568a6e5779b": {
+      "date": "2026-12-18",
+      "title": "Show HN: Linear Algebra book (with Lean proofs)",
+      "source": "hackernews"
+    },
+    "456de02fbe6fe11e": {
+      "date": "2026-12-18",
+      "title": "B8Grid",
+      "source": "producthunt"
+    },
+    "474933e6d41e3c59": {
+      "date": "2026-12-18",
+      "title": "Gesit",
+      "source": "producthunt"
+    },
+    "0e8e10a4a3ac7441": {
+      "date": "2026-12-18",
+      "title": "Spitball",
+      "source": "producthunt"
+    },
+    "1600c154f18aa438": {
+      "date": "2026-12-18",
+      "title": "Vaultite",
+      "source": "producthunt"
+    },
+    "265da22018199d5a": {
+      "date": "2026-12-18",
+      "title": "Ichi Go",
+      "source": "producthunt"
+    },
+    "2242b033cffa7c33": {
+      "date": "2026-12-18",
+      "title": "Radiq",
+      "source": "producthunt"
+    },
+    "65be671c79d111c5": {
+      "date": "2026-12-18",
+      "title": "Neural Canvas",
+      "source": "producthunt"
+    },
+    "ea9016e2c6b16e91": {
+      "date": "2026-12-18",
+      "title": "Frontend JavaScript: Hello World",
+      "source": "devto"
+    },
+    "534403733493f57a": {
+      "date": "2026-12-18",
+      "title": "What happened when I pointed a Valkey replica at my Redis primary",
+      "source": "devto"
     }
   }
 }
