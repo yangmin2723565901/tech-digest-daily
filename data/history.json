@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-18T02:43:30.819446",
+  "last_updated": "2026-12-18T09:02:01.280971",
   "sent_items": {
     "aa01c0990a6af558": {
       "date": "2026-11-18",
@@ -8091,6 +8091,86 @@
       "date": "2026-12-18",
       "title": "Π1: Expanding the Horizon of Physical Autonomy",
       "source": "hackernews"
+    },
+    "5e5911d8ea24754c": {
+      "date": "2026-12-18",
+      "title": "The Hacker News community in your city",
+      "source": "hackernews"
+    },
+    "db13f65e9a740a0b": {
+      "date": "2026-12-18",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "source": "hackernews"
+    },
+    "d7d574e60bf2d558": {
+      "date": "2026-12-18",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "source": "hackernews"
+    },
+    "2c72a38575fc7283": {
+      "date": "2026-12-18",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "source": "hackernews"
+    },
+    "2556f7cc66909f6d": {
+      "date": "2026-12-18",
+      "title": "Drift: One Life",
+      "source": "producthunt"
+    },
+    "5c6d0ad48d42f7a7": {
+      "date": "2026-12-18",
+      "title": "Revternal",
+      "source": "producthunt"
+    },
+    "17854f10a03de5f0": {
+      "date": "2026-12-18",
+      "title": "Wandeo",
+      "source": "producthunt"
+    },
+    "2587ad0d1088074e": {
+      "date": "2026-12-18",
+      "title": "Clipwing",
+      "source": "producthunt"
+    },
+    "18f7084847899c18": {
+      "date": "2026-12-18",
+      "title": "KADS",
+      "source": "producthunt"
+    },
+    "89b69c2ed3d316b8": {
+      "date": "2026-12-18",
+      "title": "Tandem for Mac",
+      "source": "producthunt"
+    },
+    "0e613c546306e74e": {
+      "date": "2026-12-18",
+      "title": "Suzu Transcribe",
+      "source": "producthunt"
+    },
+    "fd98a0f0f50c80b0": {
+      "date": "2026-12-18",
+      "title": "Cubicles",
+      "source": "producthunt"
+    },
+    "b928ecb505cabd1e": {
+      "date": "2026-12-18",
+      "title": "A Year in a Galaxy Far, Far Away...",
+      "source": "devto"
+    },
+    "5cf2ce02ee329b6c": {
+      "date": "2026-12-18",
+      "title": "My Typecheck Got 10x Faster. My Typed Lint Stopped Working.",
+      "source": "devto"
+    },
+    "0fb2dd07cbf2f54c": {
+      "date": "2026-12-18",
+      "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message d",
+      "source": "devto"
+    },
+    "c3257d531a3c4d89": {
+      "date": "2026-12-18",
+      "title": "obra / superpowers",
+      "source": "github"
     }
   }
 }
