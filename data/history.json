@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-18T10:44:56.815055",
+  "last_updated": "2026-12-18T15:48:34.785020",
   "sent_items": {
     "aa01c0990a6af558": {
       "date": "2026-11-18",
@@ -8231,6 +8231,91 @@
       "date": "2026-12-18",
       "title": "What happened when I pointed a Valkey replica at my Redis primary",
       "source": "devto"
+    },
+    "c9fc128f6de75f72": {
+      "date": "2026-12-18",
+      "title": "Long Live Anna's Archive",
+      "source": "hackernews"
+    },
+    "ab8e148462f412a7": {
+      "date": "2026-12-18",
+      "title": "IP address retention by ISPs approved in Germany",
+      "source": "hackernews"
+    },
+    "a7b594b795a5a5c8": {
+      "date": "2026-12-18",
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "source": "hackernews"
+    },
+    "d12b553416402043": {
+      "date": "2026-12-18",
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "source": "hackernews"
+    },
+    "1737bb3c10433c22": {
+      "date": "2026-12-18",
+      "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
+      "source": "hackernews"
+    },
+    "9f84f9bb148ef98b": {
+      "date": "2026-12-18",
+      "title": "The Future of Libjpeg-Turbo",
+      "source": "hackernews"
+    },
+    "79fcad6ab9fa7799": {
+      "date": "2026-12-18",
+      "title": "Inflow AI",
+      "source": "producthunt"
+    },
+    "566d3c9bf2c72ec4": {
+      "date": "2026-12-18",
+      "title": "Snap by Brila",
+      "source": "producthunt"
+    },
+    "e27d3b5e26bb9ba4": {
+      "date": "2026-12-18",
+      "title": "What was your win this week?!",
+      "source": "devto"
+    },
+    "4e570234547f2ba8": {
+      "date": "2026-12-18",
+      "title": "Execution Is Cheap Now. Attention Isn't.",
+      "source": "devto"
+    },
+    "acbecda72f57e82d": {
+      "date": "2026-12-18",
+      "title": "The tool said \"evidence incomplete\". My agent answered anyway.",
+      "source": "devto"
+    },
+    "4c54f03ab92fa80a": {
+      "date": "2026-12-18",
+      "title": "Same AES, Different Universe: Browser Crypto vs Application Crypto 🔐",
+      "source": "devto"
+    },
+    "b396c7653e12e225": {
+      "date": "2026-12-18",
+      "title": "Leonxlnx / cinetic",
+      "source": "github"
+    },
+    "7166b39e50075007": {
+      "date": "2026-12-18",
+      "title": "php / php-src",
+      "source": "github"
+    },
+    "e62dc3fcff83f340": {
+      "date": "2026-12-18",
+      "title": "unitycatalog / unitycatalog",
+      "source": "github"
+    },
+    "c7ac67186a6fb4f7": {
+      "date": "2026-12-18",
+      "title": "fastrepl / anarlog",
+      "source": "github"
+    },
+    "58b170177d996a1c": {
+      "date": "2026-12-18",
+      "title": "NVIDIA / physicsnemo",
+      "source": "github"
     }
   }
 }
