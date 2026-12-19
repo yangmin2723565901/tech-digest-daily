@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-19T19:08:11.391814",
+  "last_updated": "2026-12-19T22:13:43.180185",
   "sent_items": {
     "a4e093dd2fdce993": {
       "date": "2026-11-19",
@@ -8420,6 +8420,46 @@
     "970517387079a990": {
       "date": "2026-12-19",
       "title": "When Does an MLflow Span End for a Streamed Response?",
+      "source": "devto"
+    },
+    "41f620f9a1df7168": {
+      "date": "2026-12-19",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "source": "hackernews"
+    },
+    "add61084c5b00ed6": {
+      "date": "2026-12-19",
+      "title": "What code looks like when you're blind",
+      "source": "hackernews"
+    },
+    "1f746957f75aeedd": {
+      "date": "2026-12-19",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "source": "hackernews"
+    },
+    "0d8fc070db2e0a0f": {
+      "date": "2026-12-19",
+      "title": "City Wikis could make the internet kinda fun again",
+      "source": "hackernews"
+    },
+    "8edcea91248673bf": {
+      "date": "2026-12-19",
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "source": "hackernews"
+    },
+    "4cb048fe7f9f29a8": {
+      "date": "2026-12-19",
+      "title": "Notes from atop the A.I. summit",
+      "source": "hackernews"
+    },
+    "20cabc049ef8ab62": {
+      "date": "2026-12-19",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "source": "hackernews"
+    },
+    "58b5e2a40f1b59fa": {
+      "date": "2026-12-19",
+      "title": "Can you prove why your AI declined a customer?",
       "source": "devto"
     }
   }
