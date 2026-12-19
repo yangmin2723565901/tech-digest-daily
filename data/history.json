@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-19T10:15:26.740847",
+  "last_updated": "2026-12-19T15:09:33.317678",
   "sent_items": {
     "a4e093dd2fdce993": {
       "date": "2026-11-19",
@@ -8265,6 +8265,96 @@
     "29ba2ae65683c203": {
       "date": "2026-12-19",
       "title": "Beyond the Code: Revisiting Problem-Solving Fundamentals in the Age of AI",
+      "source": "devto"
+    },
+    "a4f423995c4a88e3": {
+      "date": "2026-12-19",
+      "title": "Wring 2.0",
+      "source": "producthunt"
+    },
+    "9244e6e5b5e8ec71": {
+      "date": "2026-12-19",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "source": "hackernews"
+    },
+    "15711c4d46d9f2bf": {
+      "date": "2026-12-19",
+      "title": "The Wastefulness of Tech",
+      "source": "hackernews"
+    },
+    "9a7cb9fee76988cc": {
+      "date": "2026-12-19",
+      "title": "What Happened to 3dfx",
+      "source": "hackernews"
+    },
+    "56fe80e5f42d2676": {
+      "date": "2026-12-19",
+      "title": "PureDarwin 2026.12: A Fresh Start",
+      "source": "hackernews"
+    },
+    "ede5e7b7dda68f20": {
+      "date": "2026-12-19",
+      "title": "google / GNM",
+      "source": "github"
+    },
+    "ff1ceb5a331e6f4a": {
+      "date": "2026-12-19",
+      "title": "sickn33 / agentic-awesome-skills",
+      "source": "github"
+    },
+    "096f75ff35d4f5d6": {
+      "date": "2026-12-19",
+      "title": "HiveForensics-AI / knolo-core",
+      "source": "github"
+    },
+    "016bf4c0be9de95f": {
+      "date": "2026-12-19",
+      "title": "antirez / ds4",
+      "source": "github"
+    },
+    "2237a98b601c0ed9": {
+      "date": "2026-12-19",
+      "title": "0x4m4 / hexstrike-ai",
+      "source": "github"
+    },
+    "89f86353ab0d195f": {
+      "date": "2026-12-19",
+      "title": "seemoo-lab / openhaystack",
+      "source": "github"
+    },
+    "f6d44bafc3780456": {
+      "date": "2026-12-19",
+      "title": "immich-app / immich",
+      "source": "github"
+    },
+    "3888eecb3f450ecd": {
+      "date": "2026-12-19",
+      "title": "HKUDS / Vibe-Trading",
+      "source": "github"
+    },
+    "17296129bf03ed3a": {
+      "date": "2026-12-19",
+      "title": "CPM - A Cargo Like Build Tool For C",
+      "source": "devto"
+    },
+    "2d554607955e60e0": {
+      "date": "2026-12-19",
+      "title": "Leaving a \"Good Enough\" Job Is Weirdly Harder Than Leaving a Bad One",
+      "source": "devto"
+    },
+    "cdc617750626af12": {
+      "date": "2026-12-19",
+      "title": "MarkBase V2.1: The \"Already Built\" Menu, The Hard Truth About CM6, and What YOU Want Next",
+      "source": "devto"
+    },
+    "8f499f67b4070b3c": {
+      "date": "2026-12-19",
+      "title": "Red light, green light but it's a statue heist :)",
+      "source": "devto"
+    },
+    "cd4fd14c99440844": {
+      "date": "2026-12-19",
+      "title": "My OpenClaw agent quoted a ticket it hadn't opened yet. The gate caught it.",
       "source": "devto"
     }
   }
