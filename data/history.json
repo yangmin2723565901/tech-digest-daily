@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-19T09:36:46.332189",
+  "last_updated": "2026-12-19T10:15:26.740847",
   "sent_items": {
     "a4e093dd2fdce993": {
       "date": "2026-11-19",
@@ -8255,6 +8255,16 @@
     "d18e3a71f9b766b6": {
       "date": "2026-12-19",
       "title": "The ADK Hello World on a Cloud TPU VM, Next to Gemma 4",
+      "source": "devto"
+    },
+    "b7a66d980245d3cd": {
+      "date": "2026-12-19",
+      "title": "The Missing IBM Slides",
+      "source": "hackernews"
+    },
+    "29ba2ae65683c203": {
+      "date": "2026-12-19",
+      "title": "Beyond the Code: Revisiting Problem-Solving Fundamentals in the Age of AI",
       "source": "devto"
     }
   }
