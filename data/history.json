@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-19T15:09:33.317678",
+  "last_updated": "2026-12-19T19:08:11.391814",
   "sent_items": {
     "a4e093dd2fdce993": {
       "date": "2026-11-19",
@@ -8355,6 +8355,71 @@
     "cd4fd14c99440844": {
       "date": "2026-12-19",
       "title": "My OpenClaw agent quoted a ticket it hadn't opened yet. The gate caught it.",
+      "source": "devto"
+    },
+    "f5e520a9d9363735": {
+      "date": "2026-12-19",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "source": "hackernews"
+    },
+    "4bcd6d2547297070": {
+      "date": "2026-12-19",
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "source": "hackernews"
+    },
+    "fb4b2138ef6b2d54": {
+      "date": "2026-12-19",
+      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+      "source": "hackernews"
+    },
+    "849a9636ab2481d4": {
+      "date": "2026-12-19",
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "source": "hackernews"
+    },
+    "6407bd90f5e01545": {
+      "date": "2026-12-19",
+      "title": "Lisperati 1000 DIY handheld computer",
+      "source": "hackernews"
+    },
+    "5dbc243cffe96c39": {
+      "date": "2026-12-19",
+      "title": "Low Tech Webring Directory",
+      "source": "hackernews"
+    },
+    "665a0a2a5df68063": {
+      "date": "2026-12-19",
+      "title": "Brilliant Computer Chip Diné Weaving",
+      "source": "hackernews"
+    },
+    "6d09823af534d59e": {
+      "date": "2026-12-19",
+      "title": "Capitalism and Inefficient Consumption",
+      "source": "hackernews"
+    },
+    "b1649adb484afe99": {
+      "date": "2026-12-19",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "source": "hackernews"
+    },
+    "7092b95f5863211b": {
+      "date": "2026-12-19",
+      "title": "QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned From as an ADK Agent",
+      "source": "devto"
+    },
+    "483803515a3839f4": {
+      "date": "2026-12-19",
+      "title": "Offline SMS Buddy: Explaining Confusing SMS to Older Users, 100% On-Device",
+      "source": "devto"
+    },
+    "7cea815fbfec1e05": {
+      "date": "2026-12-19",
+      "title": "Show me your open-source project (Second Edition)",
+      "source": "devto"
+    },
+    "970517387079a990": {
+      "date": "2026-12-19",
+      "title": "When Does an MLflow Span End for a Streamed Response?",
       "source": "devto"
     }
   }
