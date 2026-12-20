@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-20T12:49:12.165201",
+  "last_updated": "2026-12-20T17:34:57.929219",
   "sent_items": {
     "24e3e4aa5a875ba1": {
       "date": "2026-11-20",
@@ -8346,6 +8346,96 @@
       "date": "2026-12-20",
       "title": "5 tools that helped me stop reaching for my phone between builds",
       "source": "devto"
+    },
+    "464c6f9bbbaf9291": {
+      "date": "2026-12-20",
+      "title": "It's already too late",
+      "source": "hackernews"
+    },
+    "28b998e670c4ea53": {
+      "date": "2026-12-20",
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "source": "hackernews"
+    },
+    "9f4f0d4d91065b4a": {
+      "date": "2026-12-20",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "source": "hackernews"
+    },
+    "13b89a201da88ce8": {
+      "date": "2026-12-20",
+      "title": "Was It Picasso's Work? Is It Yours?",
+      "source": "hackernews"
+    },
+    "71588b2748ca95e4": {
+      "date": "2026-12-20",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "source": "hackernews"
+    },
+    "c095d03d120b67dc": {
+      "date": "2026-12-20",
+      "title": "What if the genie helped us experience beauty in code?",
+      "source": "hackernews"
+    },
+    "14e2088a5343323e": {
+      "date": "2026-12-20",
+      "title": "FolderKlick",
+      "source": "producthunt"
+    },
+    "50a4627e4c38d617": {
+      "date": "2026-12-20",
+      "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
+      "source": "devto"
+    },
+    "4ee5c0b81142a5bf": {
+      "date": "2026-12-20",
+      "title": "What's the biggest project you've ever built based on Lines of Code (LOC)?",
+      "source": "devto"
+    },
+    "3b6d85ae9067b6bc": {
+      "date": "2026-12-20",
+      "title": "Reddit experts please help me!",
+      "source": "devto"
+    },
+    "c339ea0967832244": {
+      "date": "2026-12-20",
+      "title": "I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
+      "source": "devto"
+    },
+    "f27f563f83320060": {
+      "date": "2026-12-20",
+      "title": "I checked whether a QR code really flips a 422B model",
+      "source": "devto"
+    },
+    "dc6cbbda1a8ce8ca": {
+      "date": "2026-12-20",
+      "title": "ag-ui-protocol / ag-ui",
+      "source": "github"
+    },
+    "7d0e9c89c3e6f05b": {
+      "date": "2026-12-20",
+      "title": "1jehuang / jcode",
+      "source": "github"
+    },
+    "c71876af6df935a3": {
+      "date": "2026-12-20",
+      "title": "google-research / harness2",
+      "source": "github"
+    },
+    "fed9e93b0bd2dda1": {
+      "date": "2026-12-20",
+      "title": "SnailSploit / Claude-Red",
+      "source": "github"
+    },
+    "ec9e66be4f03db4b": {
+      "date": "2026-12-20",
+      "title": "openhackai / OpenHack",
+      "source": "github"
+    },
+    "7e618b493908e3cf": {
+      "date": "2026-12-20",
+      "title": "ZigZagBoi1 / V14.00-v14.23-Research",
+      "source": "github"
     }
   }
 }
