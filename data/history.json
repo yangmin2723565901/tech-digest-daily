@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-20T17:34:57.929219",
+  "last_updated": "2026-12-20T20:42:32.839571",
   "sent_items": {
     "24e3e4aa5a875ba1": {
       "date": "2026-11-20",
@@ -8436,6 +8436,46 @@
       "date": "2026-12-20",
       "title": "ZigZagBoi1 / V14.00-v14.23-Research",
       "source": "github"
+    },
+    "9143228280cfa2bd": {
+      "date": "2026-12-20",
+      "title": "Mistral 5 Architecture Notes",
+      "source": "hackernews"
+    },
+    "13465420961da62d": {
+      "date": "2026-12-20",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "source": "hackernews"
+    },
+    "10da4a4a91306038": {
+      "date": "2026-12-20",
+      "title": "A 17 year old macOS bug",
+      "source": "hackernews"
+    },
+    "812b76d6703ad586": {
+      "date": "2026-12-20",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "source": "hackernews"
+    },
+    "a0f842c22a605efe": {
+      "date": "2026-12-20",
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "source": "hackernews"
+    },
+    "25a398c342aa9c45": {
+      "date": "2026-12-20",
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "source": "hackernews"
+    },
+    "53ded522c3f4301a": {
+      "date": "2026-12-20",
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "source": "hackernews"
+    },
+    "366c5ee40b3e11f3": {
+      "date": "2026-12-20",
+      "title": "🐾 DEV Pet Corner #11: Show Us Your Pets!",
+      "source": "devto"
     }
   }
 }
