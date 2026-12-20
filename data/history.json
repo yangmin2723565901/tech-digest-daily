@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-20T06:26:48.118883",
+  "last_updated": "2026-12-20T10:21:09.483843",
   "sent_items": {
     "24e3e4aa5a875ba1": {
       "date": "2026-11-20",
@@ -8230,6 +8230,66 @@
     "54718731090fbe14": {
       "date": "2026-12-20",
       "title": "My Tamper-Evident Log Wasn't. Release Day Caught It.",
+      "source": "devto"
+    },
+    "5e62321449eb55dd": {
+      "date": "2026-12-20",
+      "title": "Aureum",
+      "source": "producthunt"
+    },
+    "50c715ff8bd49406": {
+      "date": "2026-12-20",
+      "title": "Hue",
+      "source": "producthunt"
+    },
+    "ffc40ec1f2def561": {
+      "date": "2026-12-20",
+      "title": "Tarry",
+      "source": "producthunt"
+    },
+    "38d70ca3fc7671c7": {
+      "date": "2026-12-20",
+      "title": "Helmo",
+      "source": "producthunt"
+    },
+    "ffcff8e7f2afb450": {
+      "date": "2026-12-20",
+      "title": "Awake",
+      "source": "producthunt"
+    },
+    "4c813df2ac4789db": {
+      "date": "2026-12-20",
+      "title": "Circul",
+      "source": "producthunt"
+    },
+    "4fd976b79b8f52bf": {
+      "date": "2026-12-20",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "source": "hackernews"
+    },
+    "c2c50aac4124c7c1": {
+      "date": "2026-12-20",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "source": "hackernews"
+    },
+    "e933caa29d1ff1ed": {
+      "date": "2026-12-20",
+      "title": "Replicas halved p99 for my vector search; shards didn't",
+      "source": "hackernews"
+    },
+    "774cccffd2aca73d": {
+      "date": "2026-12-20",
+      "title": "I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict",
+      "source": "devto"
+    },
+    "a373c6160a5ef09c": {
+      "date": "2026-12-20",
+      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+      "source": "devto"
+    },
+    "1de83728bb9caae0": {
+      "date": "2026-12-20",
+      "title": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
       "source": "devto"
     }
   }
