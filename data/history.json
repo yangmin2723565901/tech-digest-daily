@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-20T10:21:09.483843",
+  "last_updated": "2026-12-20T12:49:12.165201",
   "sent_items": {
     "24e3e4aa5a875ba1": {
       "date": "2026-11-20",
@@ -8290,6 +8290,61 @@
     "1de83728bb9caae0": {
       "date": "2026-12-20",
       "title": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
+      "source": "devto"
+    },
+    "3a8550e1438ad84c": {
+      "date": "2026-12-20",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "source": "hackernews"
+    },
+    "c57455c080477954": {
+      "date": "2026-12-20",
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "source": "hackernews"
+    },
+    "27b5cf388686d75a": {
+      "date": "2026-12-20",
+      "title": "We Still Need to Memorise",
+      "source": "hackernews"
+    },
+    "8585116c8d6632f1": {
+      "date": "2026-12-20",
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "source": "hackernews"
+    },
+    "179d1a9e509c37d2": {
+      "date": "2026-12-20",
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "source": "hackernews"
+    },
+    "e639f4ce20087567": {
+      "date": "2026-12-20",
+      "title": "Block Anthropic traffic from your websites",
+      "source": "hackernews"
+    },
+    "608a79e6a31064b8": {
+      "date": "2026-12-20",
+      "title": "Great Stalacpipe Organ",
+      "source": "hackernews"
+    },
+    "5f1dbe7c0e181861": {
+      "date": "2026-12-20",
+      "title": "Upwind",
+      "source": "producthunt"
+    },
+    "20f1ee92e750a1ea": {
+      "date": "2026-12-20",
+      "title": "Rocky",
+      "source": "producthunt"
+    },
+    "9eb15c3afcd3b1e8": {
+      "date": "2026-12-20",
+      "title": "Welcome to Our New Necoz Secret Home!! 🏠🐈🎉",
+      "source": "devto"
+    },
+    "645afd2d59e018f4": {
+      "date": "2026-12-20",
+      "title": "5 tools that helped me stop reaching for my phone between builds",
       "source": "devto"
     }
   }
