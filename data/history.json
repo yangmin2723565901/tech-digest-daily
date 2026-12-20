@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-20T01:01:50.514988",
+  "last_updated": "2026-12-20T06:26:48.118883",
   "sent_items": {
     "24e3e4aa5a875ba1": {
       "date": "2026-11-20",
@@ -8190,6 +8190,46 @@
     "c15c0080cc7f9b9a": {
       "date": "2026-12-20",
       "title": "Just Tell Us Exactly How You Did It",
+      "source": "devto"
+    },
+    "5561e2b5ffaef2cd": {
+      "date": "2026-12-20",
+      "title": "Don't pay Claude API rates",
+      "source": "hackernews"
+    },
+    "5ae4ccceafccd75d": {
+      "date": "2026-12-20",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "source": "hackernews"
+    },
+    "1c3832963dcab2e1": {
+      "date": "2026-12-20",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "source": "hackernews"
+    },
+    "ab81fc82ed81b802": {
+      "date": "2026-12-20",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "source": "hackernews"
+    },
+    "9228aa5fdad3815e": {
+      "date": "2026-12-20",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "source": "hackernews"
+    },
+    "d134dda585eff8ef": {
+      "date": "2026-12-20",
+      "title": "5k chariots: the largest chariot battle ever fought",
+      "source": "hackernews"
+    },
+    "3e0bf8fbff04a519": {
+      "date": "2026-12-20",
+      "title": "To Ship or Not to Ship... Not Quite",
+      "source": "devto"
+    },
+    "54718731090fbe14": {
+      "date": "2026-12-20",
+      "title": "My Tamper-Evident Log Wasn't. Release Day Caught It.",
       "source": "devto"
     }
   }
