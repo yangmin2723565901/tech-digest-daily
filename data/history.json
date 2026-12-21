@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-21T13:57:15.009110",
+  "last_updated": "2026-12-21T21:56:37.569469",
   "sent_items": {
     "9c04e30a597c0b48": {
       "date": "2026-11-21",
@@ -8326,6 +8326,106 @@
       "date": "2026-12-21",
       "title": "How Personal Agents Sign In with Poppy",
       "source": "devto"
+    },
+    "0459a34573ae0071": {
+      "date": "2026-12-21",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "source": "hackernews"
+    },
+    "8db2ae057aaecdc8": {
+      "date": "2026-12-21",
+      "title": "Pi Roam",
+      "source": "hackernews"
+    },
+    "29c482f7ca9d139e": {
+      "date": "2026-12-21",
+      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "source": "hackernews"
+    },
+    "4420a8b7498d62f9": {
+      "date": "2026-12-21",
+      "title": "Google Antigravity on Android and iOS",
+      "source": "hackernews"
+    },
+    "88e28e2b34686d80": {
+      "date": "2026-12-21",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "source": "hackernews"
+    },
+    "421eb017ae78ca6f": {
+      "date": "2026-12-21",
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "source": "hackernews"
+    },
+    "60497d719e8281ca": {
+      "date": "2026-12-21",
+      "title": "Starship Flight 16",
+      "source": "hackernews"
+    },
+    "4ead667d1fdc1bc0": {
+      "date": "2026-12-21",
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "source": "hackernews"
+    },
+    "1f71b050f1ddf6bc": {
+      "date": "2026-12-21",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "source": "hackernews"
+    },
+    "496954e10d379a9e": {
+      "date": "2026-12-21",
+      "title": "Portugal's largest bank shuts website and app after cyberattack",
+      "source": "hackernews"
+    },
+    "eeca18879f410d77": {
+      "date": "2026-12-21",
+      "title": "OpenWaka",
+      "source": "producthunt"
+    },
+    "9a8d4b521ea563ab": {
+      "date": "2026-12-21",
+      "title": "Tembo Bots",
+      "source": "producthunt"
+    },
+    "767d347ecb8d3de3": {
+      "date": "2026-12-21",
+      "title": "I'm going on parental leave",
+      "source": "devto"
+    },
+    "bd35feb08b484b3a": {
+      "date": "2026-12-21",
+      "title": "music monday",
+      "source": "devto"
+    },
+    "e5e29c01326804ea": {
+      "date": "2026-12-21",
+      "title": "The Third Cup: My Build Passed, My First Video Didn't",
+      "source": "devto"
+    },
+    "d33298ce6b7d07a6": {
+      "date": "2026-12-21",
+      "title": "One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe",
+      "source": "devto"
+    },
+    "944e13cb7d9257f1": {
+      "date": "2026-12-21",
+      "title": "My phone felt the microwave running. My agent read the numbers and said it didn't know.",
+      "source": "devto"
+    },
+    "7fe2b35caca50c43": {
+      "date": "2026-12-21",
+      "title": "Why AGENTS.md fails at Accessibility (and How to give your AI Persistent Memory)",
+      "source": "devto"
+    },
+    "e2648dfa6010b19e": {
+      "date": "2026-12-21",
+      "title": "DriftWatch: Giving AI Agents an Organisational Radar with OpenClaw",
+      "source": "devto"
+    },
+    "9159bcbcf037e998": {
+      "date": "2026-12-21",
+      "title": "MengTo / Skills",
+      "source": "github"
     }
   }
 }
