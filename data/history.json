@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-21T00:04:57.823643",
+  "last_updated": "2026-12-21T05:46:56.727931",
   "sent_items": {
     "9c04e30a597c0b48": {
       "date": "2026-11-21",
@@ -8096,6 +8096,56 @@
       "date": "2026-12-21",
       "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
       "source": "hackernews"
+    },
+    "d5f95beadc46df8a": {
+      "date": "2026-12-21",
+      "title": "Goodbye, Anthropic",
+      "source": "hackernews"
+    },
+    "e88c0dee0063f7bc": {
+      "date": "2026-12-21",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "source": "hackernews"
+    },
+    "dd266ad0fd914b8d": {
+      "date": "2026-12-21",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "source": "hackernews"
+    },
+    "23a74462def6f87d": {
+      "date": "2026-12-21",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "source": "hackernews"
+    },
+    "6e78b71119abbea5": {
+      "date": "2026-12-21",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "source": "hackernews"
+    },
+    "90a8cb38265b64af": {
+      "date": "2026-12-21",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "source": "hackernews"
+    },
+    "deae3d39ff400103": {
+      "date": "2026-12-21",
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "source": "hackernews"
+    },
+    "12091fd005d465b8": {
+      "date": "2026-12-21",
+      "title": "The rise and fall of hallucinated citations",
+      "source": "hackernews"
+    },
+    "63f1a15cab27e2b2": {
+      "date": "2026-12-21",
+      "title": "I fired a burst of requests at DigitalOcean's new quota endpoint",
+      "source": "devto"
+    },
+    "0219abf0b57f1ce4": {
+      "date": "2026-12-21",
+      "title": "Embeddings Explained: From LLM Internals to Vector Databases and RAG",
+      "source": "devto"
     }
   }
 }
