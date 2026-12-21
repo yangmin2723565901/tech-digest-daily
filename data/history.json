@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-21T12:14:23.931902",
+  "last_updated": "2026-12-21T13:57:15.009110",
   "sent_items": {
     "9c04e30a597c0b48": {
       "date": "2026-11-21",
@@ -8276,6 +8276,56 @@
       "date": "2026-12-21",
       "title": "ZhuLinsen / daily_stock_analysis",
       "source": "github"
+    },
+    "b0c4b804683b9ba1": {
+      "date": "2026-12-21",
+      "title": "Raycast Agents",
+      "source": "producthunt"
+    },
+    "f308303526f7cfeb": {
+      "date": "2026-12-21",
+      "title": "WhatsUp",
+      "source": "producthunt"
+    },
+    "9d5947eb6f8f6b99": {
+      "date": "2026-12-21",
+      "title": "Descript Expand Frame & Erase",
+      "source": "producthunt"
+    },
+    "011925ba2dbd7d5b": {
+      "date": "2026-12-21",
+      "title": "Meta Spies on Muse Conversations",
+      "source": "hackernews"
+    },
+    "d5b7bd802f26a958": {
+      "date": "2026-12-21",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "source": "hackernews"
+    },
+    "bc5cf4460a917315": {
+      "date": "2026-12-21",
+      "title": "Good Rag: Typography details and meticulous typesetting",
+      "source": "hackernews"
+    },
+    "47dc60d3e4898977": {
+      "date": "2026-12-21",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "source": "hackernews"
+    },
+    "1598e8cf04622955": {
+      "date": "2026-12-21",
+      "title": "music monday",
+      "source": "devto"
+    },
+    "0fc891d182be0e0e": {
+      "date": "2026-12-21",
+      "title": "Can Modern Web Guidance Improve a Booking Dialog?",
+      "source": "devto"
+    },
+    "1123a478dbf542f6": {
+      "date": "2026-12-21",
+      "title": "How Personal Agents Sign In with Poppy",
+      "source": "devto"
     }
   }
 }
