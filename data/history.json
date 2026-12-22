@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-22T17:22:25.271274",
+  "last_updated": "2026-12-22T22:25:10.203968",
   "sent_items": {
     "bd6d6f827e75f1a1": {
       "date": "2026-11-22",
@@ -8430,6 +8430,66 @@
     "7766b704309a0fb4": {
       "date": "2026-12-22",
       "title": "Has an API Key Ever Cost You?",
+      "source": "devto"
+    },
+    "d496457a1f6f2b03": {
+      "date": "2026-12-22",
+      "title": "Starship Caught",
+      "source": "hackernews"
+    },
+    "e5a0c589ab77176c": {
+      "date": "2026-12-22",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "source": "hackernews"
+    },
+    "65ec40fcb742d13e": {
+      "date": "2026-12-22",
+      "title": "Blood – Programming Language",
+      "source": "hackernews"
+    },
+    "a46e36318a6a16d0": {
+      "date": "2026-12-22",
+      "title": "Google got Gemini back to the frontier",
+      "source": "hackernews"
+    },
+    "64aebae45688ab36": {
+      "date": "2026-12-22",
+      "title": "I do not consent to be governed by AI corporations",
+      "source": "hackernews"
+    },
+    "8bb14d1a16a6e79e": {
+      "date": "2026-12-22",
+      "title": "Anthropic's Crypto-Notes",
+      "source": "hackernews"
+    },
+    "cc85c3bb2ddddb2f": {
+      "date": "2026-12-22",
+      "title": "The NSF wants to fast-track PhDs",
+      "source": "hackernews"
+    },
+    "2d12e306b78b801d": {
+      "date": "2026-12-22",
+      "title": "Making AI represent knowledge more accurately using less space",
+      "source": "hackernews"
+    },
+    "68f56ec60729d2d3": {
+      "date": "2026-12-22",
+      "title": "Rumio Assets",
+      "source": "producthunt"
+    },
+    "b3eabe397c2254ea": {
+      "date": "2026-12-22",
+      "title": "Flytrap",
+      "source": "producthunt"
+    },
+    "3ae5a0b03f529647": {
+      "date": "2026-12-22",
+      "title": "Filix",
+      "source": "producthunt"
+    },
+    "1d19876e04909302": {
+      "date": "2026-12-22",
+      "title": "Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.",
       "source": "devto"
     }
   }
