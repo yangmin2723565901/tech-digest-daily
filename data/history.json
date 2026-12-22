@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-22T09:56:33.948203",
+  "last_updated": "2026-12-22T11:59:16.419494",
   "sent_items": {
     "bd6d6f827e75f1a1": {
       "date": "2026-11-22",
@@ -8290,6 +8290,66 @@
     "9331981e2bbc1b20": {
       "date": "2026-12-22",
       "title": "anomalyco / rune",
+      "source": "github"
+    },
+    "669ac3f79706cf07": {
+      "date": "2026-12-22",
+      "title": "T3 Air",
+      "source": "producthunt"
+    },
+    "1617748296494e4e": {
+      "date": "2026-12-22",
+      "title": "ox",
+      "source": "producthunt"
+    },
+    "811cc53a8a4a7139": {
+      "date": "2026-12-22",
+      "title": "Shell",
+      "source": "producthunt"
+    },
+    "4d58d1df3a9c8a46": {
+      "date": "2026-12-22",
+      "title": "tastelab",
+      "source": "producthunt"
+    },
+    "ffba40ae3d55a1f8": {
+      "date": "2026-12-22",
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "source": "hackernews"
+    },
+    "6a83113f6997d2e2": {
+      "date": "2026-12-22",
+      "title": "Simulated Violin",
+      "source": "hackernews"
+    },
+    "1e6d88cc54b73af5": {
+      "date": "2026-12-22",
+      "title": "NVIDIA / NOCA",
+      "source": "github"
+    },
+    "03ab27e654149618": {
+      "date": "2026-12-22",
+      "title": "kalil0321 / reverse-api-engineer",
+      "source": "github"
+    },
+    "69c7eb76fe0b1fcc": {
+      "date": "2026-12-22",
+      "title": "google / skills",
+      "source": "github"
+    },
+    "9cd514d03f14c102": {
+      "date": "2026-12-22",
+      "title": "alibaba / open-code-review",
+      "source": "github"
+    },
+    "d43413dd9d298b24": {
+      "date": "2026-12-22",
+      "title": "twbs / bootstrap",
+      "source": "github"
+    },
+    "ab2a47c969d424c6": {
+      "date": "2026-12-22",
+      "title": "nextlevelbuilder / ui-ux-pro-max-skill",
       "source": "github"
     }
   }
