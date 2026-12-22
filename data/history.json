@@ -1,262 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-21T21:56:37.569469",
+  "last_updated": "2026-12-22T02:59:35.451788",
   "sent_items": {
-    "9c04e30a597c0b48": {
-      "date": "2026-11-21",
-      "title": "NINLIVE: The Nine Inch Nails live archive",
-      "source": "hackernews"
-    },
-    "b063372052df2bae": {
-      "date": "2026-11-21",
-      "title": "DreamCoder: Coding harness and IDE from the author of Mastering Emacs",
-      "source": "hackernews"
-    },
-    "4a66352c04d4b5a1": {
-      "date": "2026-11-21",
-      "title": "Valkey kills the skiplist, cuts sorted set overhead by up to 43%",
-      "source": "hackernews"
-    },
-    "0527d0499a332958": {
-      "date": "2026-11-21",
-      "title": "Sir Brian May adds new dimension to Hera asteroid",
-      "source": "hackernews"
-    },
-    "56e261894de6f266": {
-      "date": "2026-11-21",
-      "title": "Same Moon",
-      "source": "producthunt"
-    },
-    "1d6c2ea301ae951e": {
-      "date": "2026-11-21",
-      "title": "InteraOne",
-      "source": "producthunt"
-    },
-    "34007bf145064eb7": {
-      "date": "2026-11-21",
-      "title": "Groundwork",
-      "source": "producthunt"
-    },
-    "00df97e63507bad8": {
-      "date": "2026-11-21",
-      "title": "NetSieve",
-      "source": "producthunt"
-    },
-    "5648252a2eb384eb": {
-      "date": "2026-11-21",
-      "title": "Marking a container unhealthy didn't stop it from taking traffic",
-      "source": "devto"
-    },
-    "0671ec0c303915df": {
-      "date": "2026-11-21",
-      "title": "Day 88: A Marker in the File and a Disputed Status Code",
-      "source": "devto"
-    },
-    "d1b3e875681965f8": {
-      "date": "2026-11-21",
-      "title": "Clojure will affect the way you think about programming (2017)",
-      "source": "hackernews"
-    },
-    "bb26c35d25c6b202": {
-      "date": "2026-11-21",
-      "title": "ClawDOS – An AI coding agent for DOS",
-      "source": "hackernews"
-    },
-    "7ca85af00a1d90d5": {
-      "date": "2026-11-21",
-      "title": "Surprisingly Adorable Insect Portraits",
-      "source": "hackernews"
-    },
-    "75d173e1a6fffff9": {
-      "date": "2026-11-21",
-      "title": "RCE in Gnupg",
-      "source": "hackernews"
-    },
-    "fd09c3129c621a01": {
-      "date": "2026-11-21",
-      "title": "Doddle",
-      "source": "producthunt"
-    },
-    "9aaa0345b7cdbce2": {
-      "date": "2026-11-21",
-      "title": "Alter Contacts",
-      "source": "producthunt"
-    },
-    "41b94431dca62e07": {
-      "date": "2026-11-21",
-      "title": "Shipyard",
-      "source": "producthunt"
-    },
-    "a42c96d86f190156": {
-      "date": "2026-11-21",
-      "title": "Publicit",
-      "source": "producthunt"
-    },
-    "fe385fdbdf46b452": {
-      "date": "2026-11-21",
-      "title": "WaitFeed",
-      "source": "producthunt"
-    },
-    "ba4f3b8de8c71230": {
-      "date": "2026-11-21",
-      "title": "Backspin",
-      "source": "producthunt"
-    },
-    "230e71fbd9c1b915": {
-      "date": "2026-11-21",
-      "title": "gitroots",
-      "source": "producthunt"
-    },
-    "487f252ec9758bc1": {
-      "date": "2026-11-21",
-      "title": "Stitch Loop",
-      "source": "producthunt"
-    },
-    "cd87776884a68b1e": {
-      "date": "2026-11-21",
-      "title": "🐱 The Function Factory of Necoz! ⚙️ | Learning Python Functions 🚀",
-      "source": "devto"
-    },
-    "f0f948d8f6d5970e": {
-      "date": "2026-11-21",
-      "title": "Day 89: A Dead Service and a Private Container That Serves",
-      "source": "devto"
-    },
-    "7287a193035d436a": {
-      "date": "2026-11-21",
-      "title": "Harvard Says Most Organizations are Using AI Write More Code but Don't Deliver More. Here's How to F",
-      "source": "devto"
-    },
-    "2b83c56e190099ee": {
-      "date": "2026-11-21",
-      "title": "I built an app so I stop crashing out at work",
-      "source": "devto"
-    },
-    "196e9e2d6038fd92": {
-      "date": "2026-11-21",
-      "title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT",
-      "source": "hackernews"
-    },
-    "e096d5532956818d": {
-      "date": "2026-11-21",
-      "title": "My Monitor Was Cutting My Download Speed by 75%",
-      "source": "hackernews"
-    },
-    "0f12d2dd3e881bf3": {
-      "date": "2026-11-21",
-      "title": "Smorza",
-      "source": "producthunt"
-    },
-    "c46157416a8bdfc8": {
-      "date": "2026-11-21",
-      "title": "OpenVorld",
-      "source": "producthunt"
-    },
-    "7b12d98e55a7a06c": {
-      "date": "2026-11-21",
-      "title": "The Chairs Are Back. The Coffee Is On. ☕",
-      "source": "devto"
-    },
-    "f685bb94d72f0c98": {
-      "date": "2026-11-21",
-      "title": "Microsoft Ignite 2026: Every Announcement, Sorted (Models, GitHub Copilot, Azure, Windows & More)",
-      "source": "devto"
-    },
-    "2df9c52b7c22e96a": {
-      "date": "2026-11-21",
-      "title": "Lean verification of the Riemann Hypothesis",
-      "source": "hackernews"
-    },
-    "13b40b11332332ff": {
-      "date": "2026-11-21",
-      "title": "Detonating a pile of lead azide",
-      "source": "hackernews"
-    },
-    "9d931fe29c78b0ea": {
-      "date": "2026-11-21",
-      "title": "Jensen Huang's fall is bad news for Silicon Valley's accelerationists",
-      "source": "hackernews"
-    },
-    "386beabd2302aa4d": {
-      "date": "2026-11-21",
-      "title": "PostgreSQL Extensions in Go",
-      "source": "hackernews"
-    },
-    "3e31e4e8a06b34ad": {
-      "date": "2026-11-21",
-      "title": "Verification files for the Lean proof of the Riemann Hypothesis",
-      "source": "hackernews"
-    },
-    "d4e6dd6b21d36d03": {
-      "date": "2026-11-21",
-      "title": "Inkling-2-Mini in 5.4 GB Memory",
-      "source": "hackernews"
-    },
-    "ba05dace6cb0da4e": {
-      "date": "2026-11-21",
-      "title": "Beat Watcher",
-      "source": "producthunt"
-    },
-    "f0ceeae6c50df059": {
-      "date": "2026-11-21",
-      "title": "Test the npm Package, Not Just the Monorepo",
-      "source": "devto"
-    },
-    "5e9604e6c646fdd9": {
-      "date": "2026-11-21",
-      "title": "A VS Code extension to turn ANY free chatbot website into an AI agent (kind of)",
-      "source": "devto"
-    },
-    "7ac0646e031ac66f": {
-      "date": "2026-11-21",
-      "title": "Your IR Runbook Is a PDF Nobody Reads at 3 AM. I Turned Mine Into a State Machine.",
-      "source": "devto"
-    },
-    "22947b19473be0ba": {
-      "date": "2026-11-21",
-      "title": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
-      "source": "hackernews"
-    },
-    "096fc0d5fb4f86c0": {
-      "date": "2026-11-21",
-      "title": "Getting the mind to steer the body to steer you",
-      "source": "hackernews"
-    },
-    "4f37a0a2fb58333e": {
-      "date": "2026-11-21",
-      "title": "Advice for the next 100 Rust GUIs",
-      "source": "hackernews"
-    },
-    "7f062c485c75764b": {
-      "date": "2026-11-21",
-      "title": "PcapAnalyzer – self-hosted pcap analyzer with 27 problem detectors",
-      "source": "hackernews"
-    },
-    "6fb235468c6211b7": {
-      "date": "2026-11-21",
-      "title": "Windows has two settings that bring work back after restart, both off by default",
-      "source": "hackernews"
-    },
-    "e7bce4a7c8f88cea": {
-      "date": "2026-11-21",
-      "title": "Hollr",
-      "source": "producthunt"
-    },
-    "3a4df75006d55f58": {
-      "date": "2026-11-21",
-      "title": "Dead Keys: I Brought Back the Typing Games. Kiro Did the Heavy Lifting.",
-      "source": "devto"
-    },
-    "30d044a98996694e": {
-      "date": "2026-11-21",
-      "title": "What survived when I moved a small Compose app into Swarm mode",
-      "source": "devto"
-    },
-    "de54ce2ad267532f": {
-      "date": "2026-11-21",
-      "title": "AfterBurn Timer🔥 - SmartSpectra SDK Project",
-      "source": "devto"
-    },
     "bd6d6f827e75f1a1": {
       "date": "2026-11-22",
       "title": "Sandwich Simulator",
@@ -8426,6 +8171,51 @@
       "date": "2026-12-21",
       "title": "MengTo / Skills",
       "source": "github"
+    },
+    "8421b875aef71f93": {
+      "date": "2026-12-22",
+      "title": "Elyx",
+      "source": "producthunt"
+    },
+    "a359df992d2224a2": {
+      "date": "2026-12-22",
+      "title": "Opus 5.6 can't write a tokenizer",
+      "source": "hackernews"
+    },
+    "f6b90900bc490ff5": {
+      "date": "2026-12-22",
+      "title": "Apple Container (2025)",
+      "source": "hackernews"
+    },
+    "43fee926fad23c1f": {
+      "date": "2026-12-22",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "source": "hackernews"
+    },
+    "4f3bda3049c3d093": {
+      "date": "2026-12-22",
+      "title": "Kimi K3.2 Flash",
+      "source": "hackernews"
+    },
+    "b8109e3f4bc374e1": {
+      "date": "2026-12-22",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "source": "hackernews"
+    },
+    "012cd39d227743ca": {
+      "date": "2026-12-22",
+      "title": "The worst advice juniors get is \"just build something\"",
+      "source": "devto"
+    },
+    "7358662a6c83a631": {
+      "date": "2026-12-22",
+      "title": "We Understand Our Systems Less Than We Think",
+      "source": "devto"
+    },
+    "26bb293ebbf289ca": {
+      "date": "2026-12-22",
+      "title": "We built a Dynamic Island for Windows screenshots. Should ASNIPP become our open source app series?",
+      "source": "devto"
     }
   }
 }
