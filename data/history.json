@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-22T02:59:35.451788",
+  "last_updated": "2026-12-22T09:56:33.948203",
   "sent_items": {
     "bd6d6f827e75f1a1": {
       "date": "2026-11-22",
@@ -8216,6 +8216,81 @@
       "date": "2026-12-22",
       "title": "We built a Dynamic Island for Windows screenshots. Should ASNIPP become our open source app series?",
       "source": "devto"
+    },
+    "fc237acb4e79f27c": {
+      "date": "2026-12-22",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "source": "hackernews"
+    },
+    "812fb1c86456ad80": {
+      "date": "2026-12-22",
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "source": "hackernews"
+    },
+    "f0bdc203a383f2a2": {
+      "date": "2026-12-22",
+      "title": "ASML Statement on Match Act",
+      "source": "hackernews"
+    },
+    "2a825a845e12dd9d": {
+      "date": "2026-12-22",
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "source": "hackernews"
+    },
+    "594ac3a8d806c136": {
+      "date": "2026-12-22",
+      "title": "Pointy",
+      "source": "producthunt"
+    },
+    "facc9d3c6697f76c": {
+      "date": "2026-12-22",
+      "title": "Higgsfield Anime Studio",
+      "source": "producthunt"
+    },
+    "f66226a3fc90c58a": {
+      "date": "2026-12-22",
+      "title": "GPT-Ada",
+      "source": "producthunt"
+    },
+    "c4ca0ea1b98c9087": {
+      "date": "2026-12-22",
+      "title": "Utsumana",
+      "source": "producthunt"
+    },
+    "c0d833cdb67aa856": {
+      "date": "2026-12-22",
+      "title": "Ample Computer",
+      "source": "producthunt"
+    },
+    "76d4927a4082024f": {
+      "date": "2026-12-22",
+      "title": "SoterAI",
+      "source": "producthunt"
+    },
+    "3aa811c5e2587179": {
+      "date": "2026-12-22",
+      "title": "Matty",
+      "source": "producthunt"
+    },
+    "aec6430cff166928": {
+      "date": "2026-12-22",
+      "title": "String",
+      "source": "producthunt"
+    },
+    "54cd68890f51633f": {
+      "date": "2026-12-22",
+      "title": "What's Your Chinese Zodiac Animal? Join The Third Cup's New Year Postcard Event",
+      "source": "devto"
+    },
+    "43efbb4f3cb9499f": {
+      "date": "2026-12-22",
+      "title": "Why Are We Rewriting Everything in Rust?",
+      "source": "devto"
+    },
+    "9331981e2bbc1b20": {
+      "date": "2026-12-22",
+      "title": "anomalyco / rune",
+      "source": "github"
     }
   }
 }
