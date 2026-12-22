@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-22T11:59:16.419494",
+  "last_updated": "2026-12-22T17:22:25.271274",
   "sent_items": {
     "bd6d6f827e75f1a1": {
       "date": "2026-11-22",
@@ -8351,6 +8351,86 @@
       "date": "2026-12-22",
       "title": "nextlevelbuilder / ui-ux-pro-max-skill",
       "source": "github"
+    },
+    "79f86dab062128da": {
+      "date": "2026-12-22",
+      "title": "Linux on Apple Silicon M1-M6",
+      "source": "hackernews"
+    },
+    "5569a1cd624aebff": {
+      "date": "2026-12-22",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "source": "hackernews"
+    },
+    "86df9b6a6238a855": {
+      "date": "2026-12-22",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "source": "hackernews"
+    },
+    "d88e91ef56f732ae": {
+      "date": "2026-12-22",
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "source": "hackernews"
+    },
+    "ae052ef6991de2ea": {
+      "date": "2026-12-22",
+      "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+      "source": "hackernews"
+    },
+    "4f97b524cb15aa72": {
+      "date": "2026-12-22",
+      "title": "Show HN: Native macOS Immich App",
+      "source": "hackernews"
+    },
+    "44cde8daef9eb8b7": {
+      "date": "2026-12-22",
+      "title": "W3C Security incident of 19–20 December 2026",
+      "source": "hackernews"
+    },
+    "c8db85639b9e3857": {
+      "date": "2026-12-22",
+      "title": "Google Antigravity Mobile",
+      "source": "producthunt"
+    },
+    "920cea76e4631dfb": {
+      "date": "2026-12-22",
+      "title": "Flowhow",
+      "source": "producthunt"
+    },
+    "8ed76d0f711e179e": {
+      "date": "2026-12-22",
+      "title": "MotionUIKit",
+      "source": "producthunt"
+    },
+    "c793b9a4f15c0306": {
+      "date": "2026-12-22",
+      "title": "Top 7 Featured DEV Posts of the Week",
+      "source": "devto"
+    },
+    "3a9034945b497d5d": {
+      "date": "2026-12-22",
+      "title": "DEVengers Weekly #2 | 6 Top 7 Wins, Early Access Pro Org & 200-Star Open Source",
+      "source": "devto"
+    },
+    "a523f7f6e6fc7fc0": {
+      "date": "2026-12-22",
+      "title": "ReptClip got a browser extension. No more Ctrl+C & Ctrl+V. 🦎",
+      "source": "devto"
+    },
+    "71fea683889189a9": {
+      "date": "2026-12-22",
+      "title": "c-bytes - Fail Fast On Allocation Failure",
+      "source": "devto"
+    },
+    "a81395a6bedec8e9": {
+      "date": "2026-12-22",
+      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+      "source": "devto"
+    },
+    "7766b704309a0fb4": {
+      "date": "2026-12-22",
+      "title": "Has an API Key Ever Cost You?",
+      "source": "devto"
     }
   }
 }
