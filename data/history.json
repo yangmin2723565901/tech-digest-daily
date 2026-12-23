@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-23T16:51:11.851152",
+  "last_updated": "2026-12-23T21:45:55.699463",
   "sent_items": {
     "22ec5246ece46e2f": {
       "date": "2026-11-23",
@@ -8541,6 +8541,111 @@
       "date": "2026-12-23",
       "title": "earendil-works / pi",
       "source": "github"
+    },
+    "bbf5ea38152fe7ed": {
+      "date": "2026-12-23",
+      "title": "Shellvetica",
+      "source": "hackernews"
+    },
+    "30876b90eefec7d4": {
+      "date": "2026-12-23",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "source": "hackernews"
+    },
+    "df40d248d682c9e4": {
+      "date": "2026-12-23",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "source": "hackernews"
+    },
+    "04c7ab1a4b18ee61": {
+      "date": "2026-12-23",
+      "title": "What happened to SkyMall's IP addresses?",
+      "source": "hackernews"
+    },
+    "1be9e64f3141fefc": {
+      "date": "2026-12-23",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "source": "hackernews"
+    },
+    "5eac95ed2f4f9502": {
+      "date": "2026-12-23",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "source": "hackernews"
+    },
+    "eda94bbf6bcef116": {
+      "date": "2026-12-23",
+      "title": "Paged Out Issue #10 [pdf]",
+      "source": "hackernews"
+    },
+    "37c32e851113b038": {
+      "date": "2026-12-23",
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "source": "hackernews"
+    },
+    "4ed7f85b06bbc6e7": {
+      "date": "2026-12-23",
+      "title": "Exercise does not cause Atrial Fibrillation in men",
+      "source": "hackernews"
+    },
+    "051de43777328a57": {
+      "date": "2026-12-23",
+      "title": "TraceX",
+      "source": "producthunt"
+    },
+    "6a172d6286727e7f": {
+      "date": "2026-12-23",
+      "title": "Muse Glimmer 1.5",
+      "source": "producthunt"
+    },
+    "cc02f08f57f254c9": {
+      "date": "2026-12-23",
+      "title": "HNPeek",
+      "source": "producthunt"
+    },
+    "02b6625bbf127c39": {
+      "date": "2026-12-23",
+      "title": "Cherrypick",
+      "source": "producthunt"
+    },
+    "a3cb3b0c1fa9af9d": {
+      "date": "2026-12-23",
+      "title": "YoLearn Live Tutor",
+      "source": "producthunt"
+    },
+    "b61a600c3b9e4587": {
+      "date": "2026-12-23",
+      "title": "Browser use Permission Layer for agents",
+      "source": "producthunt"
+    },
+    "116bba15cd3e7626": {
+      "date": "2026-12-23",
+      "title": "The DEV Gift Exchange is now open!",
+      "source": "devto"
+    },
+    "faaf2ea27c7452a8": {
+      "date": "2026-12-23",
+      "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
+      "source": "devto"
+    },
+    "5b3e1f0668348dcc": {
+      "date": "2026-12-23",
+      "title": "I Built an Agentic Video Editor Without Reading the Code",
+      "source": "devto"
+    },
+    "b13cd2ed29ccd113": {
+      "date": "2026-12-23",
+      "title": "Rust Saves You Memory. Speed Is Driven by the Underlying Model",
+      "source": "devto"
+    },
+    "1706ad6e7489612c": {
+      "date": "2026-12-23",
+      "title": "I Asked My C# Agent How Many Customers Live in Dubai. It Tried to Send 67,000 Tokens.",
+      "source": "devto"
+    },
+    "a6119ef9f2d801a4": {
+      "date": "2026-12-23",
+      "title": "CloudWatch now speaks OpenTelemetry. You might not need that Collector",
+      "source": "devto"
     }
   }
 }
