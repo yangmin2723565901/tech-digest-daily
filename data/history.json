@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-23T09:26:29.442955",
+  "last_updated": "2026-12-23T11:45:39.020310",
   "sent_items": {
     "22ec5246ece46e2f": {
       "date": "2026-11-23",
@@ -8430,6 +8430,36 @@
     "fdb719fc8e09b86d": {
       "date": "2026-12-23",
       "title": "I gave OpenClaw a broken checkout and took away its shell",
+      "source": "devto"
+    },
+    "4f73216b0cb156e1": {
+      "date": "2026-12-23",
+      "title": "The PhD System in Mathematics",
+      "source": "hackernews"
+    },
+    "a8bdad9bf8d53f28": {
+      "date": "2026-12-23",
+      "title": "Are We Starting to Talk Like Chatbots?",
+      "source": "hackernews"
+    },
+    "a0adf35e99586731": {
+      "date": "2026-12-23",
+      "title": "Devin for iPhone and iPad",
+      "source": "producthunt"
+    },
+    "d9a39fa4289a7887": {
+      "date": "2026-12-23",
+      "title": "Bob",
+      "source": "producthunt"
+    },
+    "e922ae81181eb5ed": {
+      "date": "2026-12-23",
+      "title": "Statefold",
+      "source": "producthunt"
+    },
+    "24d47f628928768a": {
+      "date": "2026-12-23",
+      "title": "Revisiting MicroPython: Building a Journal Worth Trusting",
       "source": "devto"
     }
   }
