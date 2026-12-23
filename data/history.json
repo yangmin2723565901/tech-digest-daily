@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-23T11:45:39.020310",
+  "last_updated": "2026-12-23T16:51:11.851152",
   "sent_items": {
     "22ec5246ece46e2f": {
       "date": "2026-11-23",
@@ -8461,6 +8461,86 @@
       "date": "2026-12-23",
       "title": "Revisiting MicroPython: Building a Journal Worth Trusting",
       "source": "devto"
+    },
+    "101b30713147e359": {
+      "date": "2026-12-23",
+      "title": "Undocumented Hacker News Features",
+      "source": "hackernews"
+    },
+    "171808aa2c2f12cb": {
+      "date": "2026-12-23",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "source": "hackernews"
+    },
+    "76f7493fededd6c3": {
+      "date": "2026-12-23",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "source": "hackernews"
+    },
+    "2350a984f00cea5b": {
+      "date": "2026-12-23",
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "source": "hackernews"
+    },
+    "08e95237a619da0a": {
+      "date": "2026-12-23",
+      "title": "C Appreciation: Curl",
+      "source": "hackernews"
+    },
+    "de413e383ca64ab8": {
+      "date": "2026-12-23",
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "source": "hackernews"
+    },
+    "64b8e926bd8edb19": {
+      "date": "2026-12-23",
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "source": "hackernews"
+    },
+    "3cf876fe44aa702e": {
+      "date": "2026-12-23",
+      "title": "edie",
+      "source": "producthunt"
+    },
+    "f3eea355560ccd85": {
+      "date": "2026-12-23",
+      "title": "Devin for iPhone and iPad",
+      "source": "producthunt"
+    },
+    "ac6ece17965d68a5": {
+      "date": "2026-12-23",
+      "title": "How to Stop Proving the Wrong Bug Theory",
+      "source": "devto"
+    },
+    "59dff5ae7edfa9dc": {
+      "date": "2026-12-23",
+      "title": "React ref is null but the element is in the DOM?",
+      "source": "devto"
+    },
+    "576126902cc1ba53": {
+      "date": "2026-12-23",
+      "title": "We Asked It to Lend a Book. It Lent Out the Kids' Presents: A Household Memory Built on OpenClaw",
+      "source": "devto"
+    },
+    "c072f4f6bdea2a2f": {
+      "date": "2026-12-23",
+      "title": "The 30 seconds Compose made me wait for an already-fine container",
+      "source": "devto"
+    },
+    "582c227763dd52f3": {
+      "date": "2026-12-23",
+      "title": "Measuring the network between DigitalOcean regions",
+      "source": "devto"
+    },
+    "7dec41aa81fc2698": {
+      "date": "2026-12-23",
+      "title": "How I Made My Voice Agent Respond Faster with Jev and GPT-6.3 Astra",
+      "source": "devto"
+    },
+    "d37649da1014b56f": {
+      "date": "2026-12-23",
+      "title": "earendil-works / pi",
+      "source": "github"
     }
   }
 }
