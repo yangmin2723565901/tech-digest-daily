@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-23T02:52:51.014714",
+  "last_updated": "2026-12-23T09:26:29.442955",
   "sent_items": {
     "22ec5246ece46e2f": {
       "date": "2026-11-23",
@@ -8335,6 +8335,101 @@
     "cb7229a9828fb9e8": {
       "date": "2026-12-23",
       "title": "Software Forged in Fire",
+      "source": "devto"
+    },
+    "d6876f22ce70ce11": {
+      "date": "2026-12-23",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "source": "hackernews"
+    },
+    "123572befe669681": {
+      "date": "2026-12-23",
+      "title": "The bitter lesson is still upon us",
+      "source": "hackernews"
+    },
+    "0a0364a769a67999": {
+      "date": "2026-12-23",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "source": "hackernews"
+    },
+    "d23f58f569a3b2d6": {
+      "date": "2026-12-23",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "source": "hackernews"
+    },
+    "9a027993f88383e4": {
+      "date": "2026-12-23",
+      "title": "Baldur's Gate II",
+      "source": "hackernews"
+    },
+    "b163ef5e57aa5ab4": {
+      "date": "2026-12-23",
+      "title": "Using GitHub from IPv6-only hosts",
+      "source": "hackernews"
+    },
+    "9efaf2fab0eb278c": {
+      "date": "2026-12-23",
+      "title": "Targeted model compression leads to compute multipliers",
+      "source": "hackernews"
+    },
+    "1914f69cabfecace": {
+      "date": "2026-12-23",
+      "title": "Microsoft's 1.4B Buildings",
+      "source": "hackernews"
+    },
+    "3d1add94b5f608c9": {
+      "date": "2026-12-23",
+      "title": "Things MCP",
+      "source": "producthunt"
+    },
+    "457adbab8de1131a": {
+      "date": "2026-12-23",
+      "title": "MusicXML Singer",
+      "source": "producthunt"
+    },
+    "95cfaa1d3a876e99": {
+      "date": "2026-12-23",
+      "title": "Playyy",
+      "source": "producthunt"
+    },
+    "a64532791983283e": {
+      "date": "2026-12-23",
+      "title": "Speechless",
+      "source": "producthunt"
+    },
+    "99bf8b439d6a56c9": {
+      "date": "2026-12-23",
+      "title": "Tesla Dive",
+      "source": "producthunt"
+    },
+    "ac3611894f7c4662": {
+      "date": "2026-12-23",
+      "title": "Lelu",
+      "source": "producthunt"
+    },
+    "b5d146881351a4e1": {
+      "date": "2026-12-23",
+      "title": "Osaurus for iPhone and iPad",
+      "source": "producthunt"
+    },
+    "31adbd5356153014": {
+      "date": "2026-12-23",
+      "title": "I run four agents from four files. Here is every line of the setup.",
+      "source": "devto"
+    },
+    "0555249b5a571fcb": {
+      "date": "2026-12-23",
+      "title": "Timing Git's new way to fold commits against the old one",
+      "source": "devto"
+    },
+    "ea15d5febafcfd44": {
+      "date": "2026-12-23",
+      "title": "5 ways to practice a tech talk (or your next standup) before it counts",
+      "source": "devto"
+    },
+    "fdb719fc8e09b86d": {
+      "date": "2026-12-23",
+      "title": "I gave OpenClaw a broken checkout and took away its shell",
       "source": "devto"
     }
   }
