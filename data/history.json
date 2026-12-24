@@ -1,287 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-23T21:45:55.699463",
+  "last_updated": "2026-12-24T02:08:43.629810",
   "sent_items": {
-    "22ec5246ece46e2f": {
-      "date": "2026-11-23",
-      "title": "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife",
-      "source": "hackernews"
-    },
-    "f22fe240c1087c85": {
-      "date": "2026-11-23",
-      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "source": "hackernews"
-    },
-    "11b36f8a9adc216d": {
-      "date": "2026-11-23",
-      "title": "A miniature San Francisco with live buses, planes and boats",
-      "source": "hackernews"
-    },
-    "7cf819a334a7d5c2": {
-      "date": "2026-11-23",
-      "title": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
-      "source": "hackernews"
-    },
-    "66cc21b933434080": {
-      "date": "2026-11-23",
-      "title": "Nyx, the Oldest Internet Service Provider",
-      "source": "hackernews"
-    },
-    "f5a57ad935f3a3a0": {
-      "date": "2026-11-23",
-      "title": "Cathedral floor emerges in Sudan, revealing one of the biggest medieval churches",
-      "source": "hackernews"
-    },
-    "2ee025d052cf7761": {
-      "date": "2026-11-23",
-      "title": "The Usefulness of Useless Knowledge [pdf] (1939)",
-      "source": "hackernews"
-    },
-    "438ca2090a9b9149": {
-      "date": "2026-11-23",
-      "title": "GL.iNet Security Notice 2026-11-20",
-      "source": "hackernews"
-    },
-    "215fe07a7c8dd267": {
-      "date": "2026-11-23",
-      "title": "The struggle for freedom: How BSD escaped AT&T licensing",
-      "source": "hackernews"
-    },
-    "00f9bdbf13d64528": {
-      "date": "2026-11-23",
-      "title": "3Draft: Five Percent — 30 Minutes to Deadline",
-      "source": "devto"
-    },
-    "10e92aee0ceaa1a0": {
-      "date": "2026-11-23",
-      "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
-      "source": "hackernews"
-    },
-    "368452c044ee37b5": {
-      "date": "2026-11-23",
-      "title": "XNU Linux: Full OS X GUI Userspace on Linux",
-      "source": "hackernews"
-    },
-    "58bd064b240b321f": {
-      "date": "2026-11-23",
-      "title": "Masullo on the Riemann Hypothesis",
-      "source": "hackernews"
-    },
-    "443d611ae2aae0de": {
-      "date": "2026-11-23",
-      "title": "A Partial Evaluator for C",
-      "source": "hackernews"
-    },
-    "37dc6dd3a52d6b67": {
-      "date": "2026-11-23",
-      "title": "Yes, 17M lines of Lean is a lot",
-      "source": "hackernews"
-    },
-    "8b49a56e8e70819f": {
-      "date": "2026-11-23",
-      "title": "oovi",
-      "source": "producthunt"
-    },
-    "2f59599c9e014f5c": {
-      "date": "2026-11-23",
-      "title": "Wrist vs Camera: Can I Trust a Camera Pulse on My Own Laptop?",
-      "source": "devto"
-    },
-    "8962fe7be2381edc": {
-      "date": "2026-11-23",
-      "title": "C++ STL: WHERE HAVE YOU BEEN ALL MY LIFE? 😭",
-      "source": "devto"
-    },
-    "3bef7dfb5e557c97": {
-      "date": "2026-11-23",
-      "title": "Strict",
-      "source": "producthunt"
-    },
-    "a06b8e48dee5f303": {
-      "date": "2026-11-23",
-      "title": "Omi Work",
-      "source": "producthunt"
-    },
-    "6533afef460d6bcf": {
-      "date": "2026-11-23",
-      "title": "Gauth Personal Study Agent",
-      "source": "producthunt"
-    },
-    "0934e2c4e03d0ad4": {
-      "date": "2026-11-23",
-      "title": "Plango",
-      "source": "producthunt"
-    },
-    "eaf0c7355b5c077c": {
-      "date": "2026-11-23",
-      "title": "Spikely",
-      "source": "producthunt"
-    },
-    "a85d5c35ce5f7979": {
-      "date": "2026-11-23",
-      "title": "naturefunding.org",
-      "source": "producthunt"
-    },
-    "74916aba62d35f3b": {
-      "date": "2026-11-23",
-      "title": "Chat with Work",
-      "source": "producthunt"
-    },
-    "8acd6144ae124f68": {
-      "date": "2026-11-23",
-      "title": "LeanTake",
-      "source": "producthunt"
-    },
-    "e88453f27c54f913": {
-      "date": "2026-11-23",
-      "title": "Jensen Huang Reinstated as Nvidia CEO",
-      "source": "hackernews"
-    },
-    "a891b76437f3f315": {
-      "date": "2026-11-23",
-      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-      "source": "hackernews"
-    },
-    "de22ae58475a8d7e": {
-      "date": "2026-11-23",
-      "title": "The next circle of security hell",
-      "source": "hackernews"
-    },
-    "fa6a7389ccc6c36e": {
-      "date": "2026-11-23",
-      "title": "Elixir HLS makes FPGA circuits from functions written in Elixir",
-      "source": "hackernews"
-    },
-    "8aa7ac6be56dea1e": {
-      "date": "2026-11-23",
-      "title": "Win4wine – Run Windows Shell as the Linux Desktop on Wine",
-      "source": "hackernews"
-    },
-    "dc7652eccaa9d093": {
-      "date": "2026-11-23",
-      "title": "MRAM Basics: How Magnetic Memory Is Replacing Embedded Flash",
-      "source": "hackernews"
-    },
-    "d920a35eac9296c8": {
-      "date": "2026-11-23",
-      "title": "What's the difference between an integer and a pointer?",
-      "source": "hackernews"
-    },
-    "a73a3adf7940c148": {
-      "date": "2026-11-23",
-      "title": "Reviving the Donkey Car with Erlang",
-      "source": "hackernews"
-    },
-    "8aece5d2f48bd30f": {
-      "date": "2026-11-23",
-      "title": "The Third Cup: Change Never Sleeps",
-      "source": "devto"
-    },
-    "f212d4bba2a4393e": {
-      "date": "2026-11-23",
-      "title": "Netlify Isn't Just a Static CDN: How Atomic Deploys, Edge Isolates, and Content-Addressed Storage Ac",
-      "source": "devto"
-    },
-    "e12fe529aa9e3262": {
-      "date": "2026-11-23",
-      "title": "A challenge won against myself (and the Chrome Web Store)",
-      "source": "devto"
-    },
-    "7f5ec9c02b2216a6": {
-      "date": "2026-11-23",
-      "title": "8 Best MCP Gateways",
-      "source": "devto"
-    },
-    "408af6bf11c163a1": {
-      "date": "2026-11-23",
-      "title": "Stand-In Studio: I Automated How Much of You Others See in Video Calls, with SmartSpectra! 📸",
-      "source": "devto"
-    },
-    "3f793b0acd1a9b20": {
-      "date": "2026-11-23",
-      "title": "6 Lessons Every Developer Should Learn",
-      "source": "devto"
-    },
-    "fdf47165d0deb7ab": {
-      "date": "2026-11-23",
-      "title": "Presage-ADHD: Bio-Adaptive Co-Pilot",
-      "source": "devto"
-    },
-    "e27c29bc7a7b7b74": {
-      "date": "2026-11-23",
-      "title": "Nvidia Reinstates Jensen Huang as CEO",
-      "source": "hackernews"
-    },
-    "17de5cdec97671af": {
-      "date": "2026-11-23",
-      "title": "Ladybird is now in alpha",
-      "source": "hackernews"
-    },
-    "1c5becbbc0fd53fd": {
-      "date": "2026-11-23",
-      "title": "Nospeaker ─ Make your MacBook's trackpad talk using its haptic motor",
-      "source": "hackernews"
-    },
-    "d793bc444ea24ea6": {
-      "date": "2026-11-23",
-      "title": "Spacecraft reaches Mercury on second-ever mission to enter its orbit",
-      "source": "hackernews"
-    },
-    "0d8cc8030c2996d8": {
-      "date": "2026-11-23",
-      "title": "Dario is hyping the dangers so OSS models are illegal and *he* stays in control",
-      "source": "hackernews"
-    },
-    "05fb5eb5e1c2625d": {
-      "date": "2026-11-23",
-      "title": "Kagi Mail (public beta)",
-      "source": "hackernews"
-    },
-    "cf1f437ad7c00871": {
-      "date": "2026-11-23",
-      "title": "\"Per ARM's Request, This Site Will Be Discontinued on 4 December 2026\"",
-      "source": "hackernews"
-    },
-    "5440160064ac10a9": {
-      "date": "2026-11-23",
-      "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
-      "source": "hackernews"
-    },
-    "9aca67e3d9a16f6f": {
-      "date": "2026-11-23",
-      "title": "Open Source Solana Wallet",
-      "source": "producthunt"
-    },
-    "fbd80249c8669b21": {
-      "date": "2026-11-23",
-      "title": "MAI Image 2.7",
-      "source": "producthunt"
-    },
-    "6692a6671140681e": {
-      "date": "2026-11-23",
-      "title": "Kopyo",
-      "source": "producthunt"
-    },
-    "2f496bbea3b98d61": {
-      "date": "2026-11-23",
-      "title": "What are you Grateful for this Thanksgiving?",
-      "source": "devto"
-    },
-    "d22dd35e473d9537": {
-      "date": "2026-11-23",
-      "title": "🎨 NECOZ Art Class: The Day 35 Cats Painted a Portrait of the King 👑 | How Pixels Work",
-      "source": "devto"
-    },
-    "2befba72cbd5b880": {
-      "date": "2026-11-23",
-      "title": "Rent the Job. Own the Life.",
-      "source": "devto"
-    },
-    "8a5048748cfde9dc": {
-      "date": "2026-11-23",
-      "title": "Proofreader vs. Rewriter vs. Prompt API: Test the Task, Not the Demo",
-      "source": "devto"
-    },
     "c5535432c4b2ca80": {
       "date": "2026-11-24",
       "title": "GPUI is getting its own repository",
@@ -8645,6 +8365,121 @@
     "a6119ef9f2d801a4": {
       "date": "2026-12-23",
       "title": "CloudWatch now speaks OpenTelemetry. You might not need that Collector",
+      "source": "devto"
+    },
+    "f715733673829b9a": {
+      "date": "2026-12-24",
+      "title": "We are entering the software singularity",
+      "source": "hackernews"
+    },
+    "2adaa692b1a7baf0": {
+      "date": "2026-12-24",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "source": "hackernews"
+    },
+    "81af0872f72163c7": {
+      "date": "2026-12-24",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "source": "hackernews"
+    },
+    "96f427cfc47d81ac": {
+      "date": "2026-12-24",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "source": "hackernews"
+    },
+    "2d33edce73e3f257": {
+      "date": "2026-12-24",
+      "title": "I Stand with ASML",
+      "source": "hackernews"
+    },
+    "5a9e1895b51ffbe8": {
+      "date": "2026-12-24",
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "source": "hackernews"
+    },
+    "8e35cbf9ddc464b2": {
+      "date": "2026-12-24",
+      "title": "Starship Tracker",
+      "source": "producthunt"
+    },
+    "d29312cdd3b35e1a": {
+      "date": "2026-12-24",
+      "title": "mlflow / mlflow",
+      "source": "github"
+    },
+    "2ca2df989642b59e": {
+      "date": "2026-12-24",
+      "title": "pydantic / pydantic",
+      "source": "github"
+    },
+    "3a282443f1fc7fd9": {
+      "date": "2026-12-24",
+      "title": "apache / kafka",
+      "source": "github"
+    },
+    "ba546c62102474ab": {
+      "date": "2026-12-24",
+      "title": "solidjs / solid",
+      "source": "github"
+    },
+    "f43dc28dacfdd0a3": {
+      "date": "2026-12-24",
+      "title": "sveltejs / svelte",
+      "source": "github"
+    },
+    "9ada988b350746ad": {
+      "date": "2026-12-24",
+      "title": "golang / go",
+      "source": "github"
+    },
+    "7ee4908d4f0b9e64": {
+      "date": "2026-12-24",
+      "title": "dmlc / xgboost",
+      "source": "github"
+    },
+    "6caed060135fb093": {
+      "date": "2026-12-24",
+      "title": "vllm-project / vllm",
+      "source": "github"
+    },
+    "feb34faf0b30f401": {
+      "date": "2026-12-24",
+      "title": "n8n-io / n8n",
+      "source": "github"
+    },
+    "6e7bfea2850d1ffd": {
+      "date": "2026-12-24",
+      "title": "electron / electron",
+      "source": "github"
+    },
+    "0666c423761a7c81": {
+      "date": "2026-12-24",
+      "title": "eslint / eslint",
+      "source": "github"
+    },
+    "361d8d37c3971cf9": {
+      "date": "2026-12-24",
+      "title": "ruvnet / RuView",
+      "source": "github"
+    },
+    "01f33f54fbb117b4": {
+      "date": "2026-12-24",
+      "title": "gohugoio / hugo",
+      "source": "github"
+    },
+    "f9a66018c970cece": {
+      "date": "2026-12-24",
+      "title": "mongodb / mongo",
+      "source": "github"
+    },
+    "acaac461699e25bf": {
+      "date": "2026-12-24",
+      "title": "A gift skill tried to take 12 family secrets. I gave my agent tickets.",
+      "source": "devto"
+    },
+    "33f7a9cb253b54f4": {
+      "date": "2026-12-24",
+      "title": "AWS Data Services I'd Stop Paying For in 2027",
       "source": "devto"
     }
   }
