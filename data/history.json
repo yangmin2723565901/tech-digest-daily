@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-24T16:03:31.433917",
+  "last_updated": "2026-12-24T21:19:45.096491",
   "sent_items": {
     "c5535432c4b2ca80": {
       "date": "2026-11-24",
@@ -8670,6 +8670,71 @@
     "66fc4dc696895be2": {
       "date": "2026-12-24",
       "title": "Close Your Eyes to Take a Photo With Your Eyes Open",
+      "source": "devto"
+    },
+    "91220f10f5a66f85": {
+      "date": "2026-12-24",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "source": "hackernews"
+    },
+    "aa22856a0c0f57f6": {
+      "date": "2026-12-24",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "source": "hackernews"
+    },
+    "34dd2b762da7ae36": {
+      "date": "2026-12-24",
+      "title": "Getting Started with Open Models",
+      "source": "hackernews"
+    },
+    "654d4bfa0c21575c": {
+      "date": "2026-12-24",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "source": "hackernews"
+    },
+    "b5f86a07a00d2cef": {
+      "date": "2026-12-24",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "source": "hackernews"
+    },
+    "3de89322ee360364": {
+      "date": "2026-12-24",
+      "title": "Show HN: Say Sans – see how English sounds",
+      "source": "hackernews"
+    },
+    "751feb327b81f5b0": {
+      "date": "2026-12-24",
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "source": "hackernews"
+    },
+    "a5afe4240803986a": {
+      "date": "2026-12-24",
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "source": "hackernews"
+    },
+    "f5b2acf9d2b870f7": {
+      "date": "2026-12-24",
+      "title": "Roc is sans-io",
+      "source": "hackernews"
+    },
+    "d2dfa88409e0a823": {
+      "date": "2026-12-24",
+      "title": "My account got suspended, because of my own tool 😢",
+      "source": "devto"
+    },
+    "ea8334c7e76fbb9c": {
+      "date": "2026-12-24",
+      "title": "AI Dev: Specs Don't Work",
+      "source": "devto"
+    },
+    "254c86d306f02da1": {
+      "date": "2026-12-24",
+      "title": "Revision 0 Is Not an Address: A React Race in Browser Tools",
+      "source": "devto"
+    },
+    "864c3c823d722eb8": {
+      "date": "2026-12-24",
+      "title": "Bench & Whiskers #02 - How Circuits Remember (Latches, Flip-Flops & That Fuzzy Middle Zone) 🐾",
       "source": "devto"
     }
   }
