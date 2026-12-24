@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-24T08:55:40.199963",
+  "last_updated": "2026-12-24T11:51:58.287688",
   "sent_items": {
     "c5535432c4b2ca80": {
       "date": "2026-11-24",
@@ -8561,6 +8561,76 @@
       "date": "2026-12-24",
       "title": "Why JSON.stringify(tool) Can Print {} for a Working WebMCP Tool",
       "source": "devto"
+    },
+    "434dc6ddb15d7703": {
+      "date": "2026-12-24",
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "source": "hackernews"
+    },
+    "53ebdab8f48a1304": {
+      "date": "2026-12-24",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "source": "hackernews"
+    },
+    "df4b07de0064e092": {
+      "date": "2026-12-24",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "source": "hackernews"
+    },
+    "abc21b21943b59ca": {
+      "date": "2026-12-24",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "source": "hackernews"
+    },
+    "5249d1f47f93e658": {
+      "date": "2026-12-24",
+      "title": "Flights by The Weather Channel",
+      "source": "producthunt"
+    },
+    "dd0091e12ff9b622": {
+      "date": "2026-12-24",
+      "title": "Prismfold",
+      "source": "producthunt"
+    },
+    "a007d135d213952f": {
+      "date": "2026-12-24",
+      "title": "google-gemini / demolab",
+      "source": "github"
+    },
+    "d7dc32f00be2e8f5": {
+      "date": "2026-12-24",
+      "title": "stablyai / orca",
+      "source": "github"
+    },
+    "f4dc7845d5a0da45": {
+      "date": "2026-12-24",
+      "title": "f / prompts.chat",
+      "source": "github"
+    },
+    "bd74c2a4ab5ba468": {
+      "date": "2026-12-24",
+      "title": "hacksider / Deep-Live-Cam",
+      "source": "github"
+    },
+    "04c2ea756fd7e571": {
+      "date": "2026-12-24",
+      "title": "BerriAI / litellm",
+      "source": "github"
+    },
+    "ea97e2f9b3078078": {
+      "date": "2026-12-24",
+      "title": "anthropics / skills",
+      "source": "github"
+    },
+    "d2e7f6acabc603da": {
+      "date": "2026-12-24",
+      "title": "pingdotgg / t3code",
+      "source": "github"
+    },
+    "32417d782202dbfd": {
+      "date": "2026-12-24",
+      "title": "anthropics / sandbox-runtime",
+      "source": "github"
     }
   }
 }
