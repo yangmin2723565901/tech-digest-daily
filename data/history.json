@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-24T02:08:43.629810",
+  "last_updated": "2026-12-24T08:55:40.199963",
   "sent_items": {
     "c5535432c4b2ca80": {
       "date": "2026-11-24",
@@ -8480,6 +8480,86 @@
     "33f7a9cb253b54f4": {
       "date": "2026-12-24",
       "title": "AWS Data Services I'd Stop Paying For in 2027",
+      "source": "devto"
+    },
+    "679d4cc3712dc9bb": {
+      "date": "2026-12-24",
+      "title": "21st",
+      "source": "producthunt"
+    },
+    "742468d0637844b3": {
+      "date": "2026-12-24",
+      "title": "Fastdive",
+      "source": "producthunt"
+    },
+    "c7ddf619ac0f9045": {
+      "date": "2026-12-24",
+      "title": "Skylight",
+      "source": "producthunt"
+    },
+    "26ea28dd9d0cf6ce": {
+      "date": "2026-12-24",
+      "title": "PlainReq",
+      "source": "producthunt"
+    },
+    "3a63299ddaf9a685": {
+      "date": "2026-12-24",
+      "title": "Clips Collect",
+      "source": "producthunt"
+    },
+    "cacad0167667ff3e": {
+      "date": "2026-12-24",
+      "title": "n8n Werk",
+      "source": "producthunt"
+    },
+    "fcc7c5c4595f242d": {
+      "date": "2026-12-24",
+      "title": "Stream My Drone",
+      "source": "producthunt"
+    },
+    "47503b9e53395eb9": {
+      "date": "2026-12-24",
+      "title": "Roblox Build",
+      "source": "producthunt"
+    },
+    "d2309711210428e9": {
+      "date": "2026-12-24",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "source": "hackernews"
+    },
+    "a60f2aad47d788a0": {
+      "date": "2026-12-24",
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "source": "hackernews"
+    },
+    "277b65516faffbf4": {
+      "date": "2026-12-24",
+      "title": "New Inkling Interaction Model",
+      "source": "hackernews"
+    },
+    "1bf7ec17b7e77225": {
+      "date": "2026-12-24",
+      "title": "ChromaType: Syntax Highlighting Baked into the Font",
+      "source": "hackernews"
+    },
+    "042fc0efa166adcf": {
+      "date": "2026-12-24",
+      "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
+      "source": "hackernews"
+    },
+    "ee450ccb9601798b": {
+      "date": "2026-12-24",
+      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
+      "source": "devto"
+    },
+    "ab9e00299d83a9ad": {
+      "date": "2026-12-24",
+      "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
+      "source": "devto"
+    },
+    "a5c9e6751c74a46f": {
+      "date": "2026-12-24",
+      "title": "Why JSON.stringify(tool) Can Print {} for a Working WebMCP Tool",
       "source": "devto"
     }
   }
