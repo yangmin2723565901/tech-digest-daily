@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-24T11:51:58.287688",
+  "last_updated": "2026-12-24T16:03:31.433917",
   "sent_items": {
     "c5535432c4b2ca80": {
       "date": "2026-11-24",
@@ -8631,6 +8631,46 @@
       "date": "2026-12-24",
       "title": "anthropics / sandbox-runtime",
       "source": "github"
+    },
+    "9f1062f56dec2371": {
+      "date": "2026-12-24",
+      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "source": "hackernews"
+    },
+    "b7590d66196ad8fb": {
+      "date": "2026-12-24",
+      "title": "Meta Glasses Banned in the Netherlands",
+      "source": "hackernews"
+    },
+    "d82a8a917d551adc": {
+      "date": "2026-12-24",
+      "title": "Loyal Puli 1.5",
+      "source": "hackernews"
+    },
+    "6e3f3b4aa892a22b": {
+      "date": "2026-12-24",
+      "title": "The Hackintosh Is Back",
+      "source": "hackernews"
+    },
+    "f5888ba7ec04e2e3": {
+      "date": "2026-12-24",
+      "title": "Railway Express",
+      "source": "producthunt"
+    },
+    "d2f3b715b8ef59da": {
+      "date": "2026-12-24",
+      "title": "How I made a Python file locker that fights back",
+      "source": "devto"
+    },
+    "f075dc29273ec876": {
+      "date": "2026-12-24",
+      "title": "Property-based testing (vs. mutation testing)",
+      "source": "devto"
+    },
+    "66fc4dc696895be2": {
+      "date": "2026-12-24",
+      "title": "Close Your Eyes to Take a Photo With Your Eyes Open",
+      "source": "devto"
     }
   }
 }
