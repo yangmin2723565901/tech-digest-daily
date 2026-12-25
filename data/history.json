@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-25T15:46:41.169232",
+  "last_updated": "2026-12-25T21:01:52.054722",
   "sent_items": {
     "03061f7a974feac9": {
       "date": "2026-11-25",
@@ -8670,6 +8670,56 @@
     "7b76974fa52b1cd9": {
       "date": "2026-12-25",
       "title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
+      "source": "devto"
+    },
+    "6944c77bcc7a54f1": {
+      "date": "2026-12-25",
+      "title": "Freenet 1.0",
+      "source": "hackernews"
+    },
+    "14a0e35ac3da88f5": {
+      "date": "2026-12-25",
+      "title": "Inference Cooperative",
+      "source": "hackernews"
+    },
+    "8cad476332069326": {
+      "date": "2026-12-25",
+      "title": "Jev 1.16",
+      "source": "hackernews"
+    },
+    "2c5149f7b0bcf717": {
+      "date": "2026-12-25",
+      "title": "Challenging projects every programmer should try (2019)",
+      "source": "hackernews"
+    },
+    "5d3508a248eb68e7": {
+      "date": "2026-12-25",
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "source": "hackernews"
+    },
+    "615f7ee875e67185": {
+      "date": "2026-12-25",
+      "title": "Hy4.1 Flash",
+      "source": "hackernews"
+    },
+    "5c1c26bff62e9e95": {
+      "date": "2026-12-25",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "source": "hackernews"
+    },
+    "4f21c1891b01a537": {
+      "date": "2026-12-25",
+      "title": "I Built a Ruby Compiler",
+      "source": "hackernews"
+    },
+    "43587109bd8199c2": {
+      "date": "2026-12-25",
+      "title": "Dev Opportunity Radar #31: $50K Nebius AI Hackathon, Hack-Nation Global AI Hackathon, and Entreprene",
+      "source": "devto"
+    },
+    "3ce7454030bb0708": {
+      "date": "2026-12-25",
+      "title": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
       "source": "devto"
     }
   }
