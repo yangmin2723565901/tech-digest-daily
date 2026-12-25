@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-25T08:03:01.334588",
+  "last_updated": "2026-12-25T11:44:28.922816",
   "sent_items": {
     "03061f7a974feac9": {
       "date": "2026-11-25",
@@ -8526,6 +8526,71 @@
       "date": "2026-12-25",
       "title": "Airgen",
       "source": "producthunt"
+    },
+    "50ca4c3a5665371a": {
+      "date": "2026-12-25",
+      "title": "Vercel Drives",
+      "source": "producthunt"
+    },
+    "8c60d8de78377c04": {
+      "date": "2026-12-25",
+      "title": "Sound Generation in ChatGPT and Codex",
+      "source": "producthunt"
+    },
+    "e35e7387fe5c1a99": {
+      "date": "2026-12-25",
+      "title": "Evenlab, a new color space",
+      "source": "hackernews"
+    },
+    "42f2288edf336e5a": {
+      "date": "2026-12-25",
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "source": "hackernews"
+    },
+    "cd38ba469454c0f1": {
+      "date": "2026-12-25",
+      "title": "The Model Worked. The Shell Pretending to Be a Human Didn't.",
+      "source": "devto"
+    },
+    "83235384b0db3f52": {
+      "date": "2026-12-25",
+      "title": "What's Your Favorite Animal, and Why? (Mine Is the Black Panther 🐆)",
+      "source": "devto"
+    },
+    "2a4f190b580ce22d": {
+      "date": "2026-12-25",
+      "title": "Thysrael / Horizon",
+      "source": "github"
+    },
+    "0b7e73ee563e350a": {
+      "date": "2026-12-25",
+      "title": "ccch1mneyyy / dsh-Go",
+      "source": "github"
+    },
+    "aa7fd75e985d47fc": {
+      "date": "2026-12-25",
+      "title": "Gamer92000 / echo-dot-assist",
+      "source": "github"
+    },
+    "7665473c05743b90": {
+      "date": "2026-12-25",
+      "title": "ccch1mneyyy / dsh-TUI",
+      "source": "github"
+    },
+    "1487f491e0bfbf35": {
+      "date": "2026-12-25",
+      "title": "pydantic / monty",
+      "source": "github"
+    },
+    "c1f4d54711909c17": {
+      "date": "2026-12-25",
+      "title": "armanlife / arman-vpn-client",
+      "source": "github"
+    },
+    "5b5da3d72e6cbe4a": {
+      "date": "2026-12-25",
+      "title": "0x0funky / agent-sprite-forge",
+      "source": "github"
     }
   }
 }
