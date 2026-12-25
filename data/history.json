@@ -1,322 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-24T21:19:45.096491",
+  "last_updated": "2026-12-25T01:27:53.959342",
   "sent_items": {
-    "c5535432c4b2ca80": {
-      "date": "2026-11-24",
-      "title": "GPUI is getting its own repository",
-      "source": "hackernews"
-    },
-    "d564c737008a1d15": {
-      "date": "2026-11-24",
-      "title": "Bored.com: Fun, interesting and cool websites to explore when bored",
-      "source": "hackernews"
-    },
-    "f570160794417e60": {
-      "date": "2026-11-24",
-      "title": "Freeing the iPod Nano 5G",
-      "source": "hackernews"
-    },
-    "36485b8341c0de93": {
-      "date": "2026-11-24",
-      "title": "New York Bans Subscription and Post-Purchase Fees on Cars",
-      "source": "hackernews"
-    },
-    "123280833a4c3a10": {
-      "date": "2026-11-24",
-      "title": "The search for a top dark matter candidate",
-      "source": "hackernews"
-    },
-    "47e46deb8950ef53": {
-      "date": "2026-11-24",
-      "title": "Making a dumb TV just smart enough",
-      "source": "hackernews"
-    },
-    "dbbe741f40867950": {
-      "date": "2026-11-24",
-      "title": "Drone Maps of Salvage Yards",
-      "source": "hackernews"
-    },
-    "09901b395d0588ac": {
-      "date": "2026-11-24",
-      "title": "Replit Missions",
-      "source": "producthunt"
-    },
-    "8a42a167a512992f": {
-      "date": "2026-11-24",
-      "title": "Snowly",
-      "source": "producthunt"
-    },
-    "d472ffd6041f8984": {
-      "date": "2026-11-24",
-      "title": "Branchery",
-      "source": "producthunt"
-    },
-    "1174545412eba94b": {
-      "date": "2026-11-24",
-      "title": "C# 15 Unpacked: Practical Use Cases for Unions with Real Examples",
-      "source": "devto"
-    },
-    "f7937ba16faa1db2": {
-      "date": "2026-11-24",
-      "title": "Why millions of agents don't need millions of VMs on Agent Substrate",
-      "source": "devto"
-    },
-    "1b8548da6315c6d4": {
-      "date": "2026-11-24",
-      "title": "Blobasaur and the 4th Cross way: how Zerodha's ~35-person tech team keeps shipping open source",
-      "source": "devto"
-    },
-    "a275508edaf787c5": {
-      "date": "2026-11-24",
-      "title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
-      "source": "hackernews"
-    },
-    "79e836ced805a955": {
-      "date": "2026-11-24",
-      "title": "2035 Came Early",
-      "source": "hackernews"
-    },
-    "cca18b0381f3eaab": {
-      "date": "2026-11-24",
-      "title": "LLM agents work for their parent companies, not for you",
-      "source": "hackernews"
-    },
-    "532476bb321a5524": {
-      "date": "2026-11-24",
-      "title": "Who in Washington owns and trades Nvidia stock",
-      "source": "hackernews"
-    },
-    "295798a5f08af93e": {
-      "date": "2026-11-24",
-      "title": "Worshipping at the Altar of Brendan Gregg",
-      "source": "hackernews"
-    },
-    "5fca115e43433335": {
-      "date": "2026-11-24",
-      "title": "Quad9 pulled their DNS service from France",
-      "source": "hackernews"
-    },
-    "77eb4b0ee14aa242": {
-      "date": "2026-11-24",
-      "title": "Just a Few Bugs",
-      "source": "hackernews"
-    },
-    "57194ca2d7ca67cb": {
-      "date": "2026-11-24",
-      "title": "How a Mechanical Watch Keeps Time (Interactive 3D)",
-      "source": "hackernews"
-    },
-    "de203240e404ce9f": {
-      "date": "2026-11-24",
-      "title": "An anti-slavery sugar bowl (2024)",
-      "source": "hackernews"
-    },
-    "20bf1dd9832fa9ac": {
-      "date": "2026-11-24",
-      "title": "Ohhai",
-      "source": "producthunt"
-    },
-    "f8661857b279f77d": {
-      "date": "2026-11-24",
-      "title": "Wellbreak",
-      "source": "producthunt"
-    },
-    "72abf2b84ca9b5f8": {
-      "date": "2026-11-24",
-      "title": "Astrolabio",
-      "source": "producthunt"
-    },
-    "35214eab24330d49": {
-      "date": "2026-11-24",
-      "title": "Granular.Build",
-      "source": "producthunt"
-    },
-    "2ad40d61568f2c99": {
-      "date": "2026-11-24",
-      "title": "Mystonie",
-      "source": "producthunt"
-    },
-    "95aa50f81c4764fe": {
-      "date": "2026-11-24",
-      "title": "Umami Manager",
-      "source": "producthunt"
-    },
-    "978a653480028418": {
-      "date": "2026-11-24",
-      "title": "SparrowDesk Phone Calls",
-      "source": "producthunt"
-    },
-    "4b466618618dc889": {
-      "date": "2026-11-24",
-      "title": "Claude Ship",
-      "source": "producthunt"
-    },
-    "0d3df893c466119a": {
-      "date": "2026-11-24",
-      "title": "Top 7 Featured DEV Posts of the Week",
-      "source": "devto"
-    },
-    "dc26a84476095aff": {
-      "date": "2026-11-24",
-      "title": "The Third Cup: After Everything Has a Name",
-      "source": "devto"
-    },
-    "ecd48989256497c1": {
-      "date": "2026-11-24",
-      "title": "2026 Black Friday Developer Deals.",
-      "source": "devto"
-    },
-    "d66ad521ab0caf3e": {
-      "date": "2026-11-24",
-      "title": "Why Your Android App Drops Frames: The Jetpack Compose Architecture Guide That Fixes Recomposition F",
-      "source": "devto"
-    },
-    "ba6797c700aa3489": {
-      "date": "2026-11-24",
-      "title": "Ship Your Game on Steam, and Why the Art Matters More Than the Engine",
-      "source": "devto"
-    },
-    "efcc902d8c67d89d": {
-      "date": "2026-11-24",
-      "title": "Kafka Listeners, Mail and Live Streams in Your Backend, With Records as Entities",
-      "source": "devto"
-    },
-    "9facefd81e664851": {
-      "date": "2026-11-24",
-      "title": "AMD EPYC Zen 6 vs. Zen 1 Performance: 12.1x Geo Mean in Less Than 10 Years",
-      "source": "hackernews"
-    },
-    "598e78c7061f4b10": {
-      "date": "2026-11-24",
-      "title": "The new set of problems for engineers to solve",
-      "source": "hackernews"
-    },
-    "69d870132ae94c6b": {
-      "date": "2026-11-24",
-      "title": "Juncts",
-      "source": "producthunt"
-    },
-    "09c2d87c4222f84b": {
-      "date": "2026-11-24",
-      "title": "frwrd.to",
-      "source": "producthunt"
-    },
-    "1bd9cd0e13ad6c32": {
-      "date": "2026-11-24",
-      "title": "Willow iOS 2.0",
-      "source": "producthunt"
-    },
-    "3742eddbc0b54cf9": {
-      "date": "2026-11-24",
-      "title": "Turning on Postgres logical replication without a restart",
-      "source": "devto"
-    },
-    "403def06fca6165e": {
-      "date": "2026-11-24",
-      "title": "The Spray Bottle",
-      "source": "hackernews"
-    },
-    "90cede4cba6a9014": {
-      "date": "2026-11-24",
-      "title": "Ternary Bonsai 2.5 27B",
-      "source": "hackernews"
-    },
-    "20d0d697a21e8f25": {
-      "date": "2026-11-24",
-      "title": "Active intrusion campaign against Check Point security management servers",
-      "source": "hackernews"
-    },
-    "70a9b23303d3cc34": {
-      "date": "2026-11-24",
-      "title": "Jetty Pro",
-      "source": "hackernews"
-    },
-    "5d4b3a2e1385197b": {
-      "date": "2026-11-24",
-      "title": "Splitting USB-C: USB 3 and USB 2 on one port",
-      "source": "hackernews"
-    },
-    "0b109bc7e36ce0d9": {
-      "date": "2026-11-24",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "source": "hackernews"
-    },
-    "2629e9d488b41171": {
-      "date": "2026-11-24",
-      "title": "Heart attack and stroke risk detectable decades in advance",
-      "source": "hackernews"
-    },
-    "47c67fd27e6376a1": {
-      "date": "2026-11-24",
-      "title": "Calculate how many mesh radio nodes your city needs",
-      "source": "hackernews"
-    },
-    "08b455fc8974b7e5": {
-      "date": "2026-11-24",
-      "title": "Gödel Enigma",
-      "source": "hackernews"
-    },
-    "0dd4b224923e15bd": {
-      "date": "2026-11-24",
-      "title": "From CUDA and Jax to TorchTPU: Lessons from a Cayley Graph Solver",
-      "source": "hackernews"
-    },
-    "21b7eae82bc071a5": {
-      "date": "2026-11-24",
-      "title": "tday.com",
-      "source": "producthunt"
-    },
-    "f8fc1da608d22b7e": {
-      "date": "2026-11-24",
-      "title": "Viktor Code",
-      "source": "producthunt"
-    },
-    "81723bde7d02c93b": {
-      "date": "2026-11-24",
-      "title": "Rotara",
-      "source": "producthunt"
-    },
-    "a2ca0a2132118a16": {
-      "date": "2026-11-24",
-      "title": "Finer Screenshot",
-      "source": "producthunt"
-    },
-    "2b4396e49c51976c": {
-      "date": "2026-11-24",
-      "title": "Kodak SlideTag",
-      "source": "producthunt"
-    },
-    "6a6d048a03b836c3": {
-      "date": "2026-11-24",
-      "title": "Why Your AI Release Notes Hallucinate: The \"Why vs What\" Problem in Git History",
-      "source": "devto"
-    },
-    "6fc3825fc6e9c967": {
-      "date": "2026-11-24",
-      "title": "String Type In C",
-      "source": "devto"
-    },
-    "416948b554e80a79": {
-      "date": "2026-11-24",
-      "title": "I Let Claude Code Create My AWS Account",
-      "source": "devto"
-    },
-    "ed81b68de63e552e": {
-      "date": "2026-11-24",
-      "title": "One Man Built Linux in a Bedroom. Another Blew Up Three Rockets. Both Are My Idols. Who's Yours? 🚀🐧",
-      "source": "devto"
-    },
-    "338a61f7908e350c": {
-      "date": "2026-11-24",
-      "title": "Tuesday music",
-      "source": "devto"
-    },
-    "29ce59c5c09359d9": {
-      "date": "2026-11-24",
-      "title": "One Script, Four Documents",
-      "source": "devto"
-    },
     "03061f7a974feac9": {
       "date": "2026-11-25",
       "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
@@ -8735,6 +8420,41 @@
     "864c3c823d722eb8": {
       "date": "2026-12-24",
       "title": "Bench & Whiskers #02 - How Circuits Remember (Latches, Flip-Flops & That Fuzzy Middle Zone) 🐾",
+      "source": "devto"
+    },
+    "1368fc9fd3abf3dc": {
+      "date": "2026-12-25",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "source": "hackernews"
+    },
+    "48aa825d11383e67": {
+      "date": "2026-12-25",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "source": "hackernews"
+    },
+    "94c9794b95aad4ad": {
+      "date": "2026-12-25",
+      "title": "Ombrine – a web browser written from scratch in Go",
+      "source": "hackernews"
+    },
+    "430435c8e3cbf360": {
+      "date": "2026-12-25",
+      "title": "OpenSurgery",
+      "source": "producthunt"
+    },
+    "9c3cf6846a6fabb4": {
+      "date": "2026-12-25",
+      "title": "I'm Exhausted.",
+      "source": "devto"
+    },
+    "6ab72245692b6841": {
+      "date": "2026-12-25",
+      "title": "Santa's route through eleven DigitalOcean regions",
+      "source": "devto"
+    },
+    "d42aee5bc199b18a": {
+      "date": "2026-12-25",
+      "title": "No Docker CLI, No Curl: I Talked to dockerd Over a Unix Socket",
       "source": "devto"
     }
   }
