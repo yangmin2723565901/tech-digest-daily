@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-25T01:27:53.959342",
+  "last_updated": "2026-12-25T08:03:01.334588",
   "sent_items": {
     "03061f7a974feac9": {
       "date": "2026-11-25",
@@ -8456,6 +8456,76 @@
       "date": "2026-12-25",
       "title": "No Docker CLI, No Curl: I Talked to dockerd Over a Unix Socket",
       "source": "devto"
+    },
+    "f2bcf1bc504bc106": {
+      "date": "2026-12-25",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "source": "hackernews"
+    },
+    "03d41d22de6e0b51": {
+      "date": "2026-12-25",
+      "title": "What's New in Ruby 4.1",
+      "source": "hackernews"
+    },
+    "469c4f5c98c173db": {
+      "date": "2026-12-25",
+      "title": "Zerotier Data Security Incident",
+      "source": "hackernews"
+    },
+    "eda154d912b36ee7": {
+      "date": "2026-12-25",
+      "title": "Anacron was backdoored, what now",
+      "source": "hackernews"
+    },
+    "39c71e5b2fd40e2f": {
+      "date": "2026-12-25",
+      "title": "How to Turn Your PDFs and SDK Docs into Reusable Google Antigravity SKILL.md Files with NotebookLM",
+      "source": "devto"
+    },
+    "0956940533f0a71a": {
+      "date": "2026-12-25",
+      "title": "Tattoo. Do you have one?",
+      "source": "devto"
+    },
+    "5d7ed1a51f96b8b0": {
+      "date": "2026-12-25",
+      "title": "We're Using StoreString on the Wire Here",
+      "source": "devto"
+    },
+    "e333ec1b922fd205": {
+      "date": "2026-12-25",
+      "title": "Neutrino-2",
+      "source": "producthunt"
+    },
+    "3a32542b18968c9d": {
+      "date": "2026-12-25",
+      "title": "Diffkind",
+      "source": "producthunt"
+    },
+    "554ceb1668b3a2d9": {
+      "date": "2026-12-25",
+      "title": "Apps in ElevenCreative",
+      "source": "producthunt"
+    },
+    "f8efb768780a6012": {
+      "date": "2026-12-25",
+      "title": "Comilla",
+      "source": "producthunt"
+    },
+    "4d12ab4d84b510cd": {
+      "date": "2026-12-25",
+      "title": "Bun 1.5",
+      "source": "producthunt"
+    },
+    "de973cd584e5fdb3": {
+      "date": "2026-12-25",
+      "title": "Hey Mint",
+      "source": "producthunt"
+    },
+    "a50c2f82a59994cf": {
+      "date": "2026-12-25",
+      "title": "Airgen",
+      "source": "producthunt"
     }
   }
 }
