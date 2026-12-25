@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-25T11:44:28.922816",
+  "last_updated": "2026-12-25T15:46:41.169232",
   "sent_items": {
     "03061f7a974feac9": {
       "date": "2026-11-25",
@@ -8591,6 +8591,86 @@
       "date": "2026-12-25",
       "title": "0x0funky / agent-sprite-forge",
       "source": "github"
+    },
+    "116148176235b122": {
+      "date": "2026-12-25",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "source": "hackernews"
+    },
+    "10f0bf154e81dbae": {
+      "date": "2026-12-25",
+      "title": "The Grug Brained Developer",
+      "source": "hackernews"
+    },
+    "0d6438f60eee8e4a": {
+      "date": "2026-12-25",
+      "title": "Ruby 4.1.0 Released",
+      "source": "hackernews"
+    },
+    "ee4a530ac11a98ce": {
+      "date": "2026-12-25",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "source": "hackernews"
+    },
+    "1fdcaba9a89de35e": {
+      "date": "2026-12-25",
+      "title": "Found a backdoor on my NixOS laptop",
+      "source": "hackernews"
+    },
+    "13bbed7480aeef86": {
+      "date": "2026-12-25",
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "source": "hackernews"
+    },
+    "a5e49e77513978fd": {
+      "date": "2026-12-25",
+      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "source": "hackernews"
+    },
+    "886eeac827916dba": {
+      "date": "2026-12-25",
+      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+      "source": "hackernews"
+    },
+    "227d78f6e01d315e": {
+      "date": "2026-12-25",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix",
+      "source": "hackernews"
+    },
+    "07857e96f78f8bc9": {
+      "date": "2026-12-25",
+      "title": "Sound Generation in ChatGPT and Codex",
+      "source": "producthunt"
+    },
+    "4bbfeda96d799cea": {
+      "date": "2026-12-25",
+      "title": "Replying to a comment is much harder now 😖",
+      "source": "devto"
+    },
+    "9a331676b049492c": {
+      "date": "2026-12-25",
+      "title": "Elon Musk's Advice on Learning Finally Made Sense to Me.",
+      "source": "devto"
+    },
+    "8b7429e814b9daa1": {
+      "date": "2026-12-25",
+      "title": "Free Coffee for Anyone Who Doesn't Ask",
+      "source": "devto"
+    },
+    "7f146e373b02854a": {
+      "date": "2026-12-25",
+      "title": "The Third Cup: Stop-Motion All-Nighters vs. Chapter 3",
+      "source": "devto"
+    },
+    "e5a30e47d3a12b3f": {
+      "date": "2026-12-25",
+      "title": "What was your win this week!?",
+      "source": "devto"
+    },
+    "7b76974fa52b1cd9": {
+      "date": "2026-12-25",
+      "title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
+      "source": "devto"
     }
   }
 }
