@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-26T11:14:11.443672",
+  "last_updated": "2026-12-26T14:17:43.963076",
   "sent_items": {
     "27287bd1c8edd41a": {
       "date": "2026-11-26",
@@ -8625,6 +8625,61 @@
     "1740ecc33df74ed4": {
       "date": "2026-12-26",
       "title": "2026 in Review: Oatopia, Rev6, Two Agencies, and the Things I Built in Between",
+      "source": "devto"
+    },
+    "115335e545892bbe": {
+      "date": "2026-12-26",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "source": "hackernews"
+    },
+    "094c513b2e029a45": {
+      "date": "2026-12-26",
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "source": "hackernews"
+    },
+    "f0273d6672a75111": {
+      "date": "2026-12-26",
+      "title": "Glibc cbrt is not monotonic",
+      "source": "hackernews"
+    },
+    "7acdbf4541d37068": {
+      "date": "2026-12-26",
+      "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+      "source": "hackernews"
+    },
+    "2c46415221edaea2": {
+      "date": "2026-12-26",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "source": "hackernews"
+    },
+    "c5c6814fc522202e": {
+      "date": "2026-12-26",
+      "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
+      "source": "devto"
+    },
+    "87767c9dabb94060": {
+      "date": "2026-12-26",
+      "title": "The Pillars of Cryptographic Security",
+      "source": "devto"
+    },
+    "c0a6f1587a53a890": {
+      "date": "2026-12-26",
+      "title": "Nobody Talks About How Lonely It Feels to Build Something From Nothing",
+      "source": "devto"
+    },
+    "93fb2f50f7e88099": {
+      "date": "2026-12-26",
+      "title": "My coding agent knew its code was wrong. It just didn't tell me ;)",
+      "source": "devto"
+    },
+    "29b2d9440d74ec40": {
+      "date": "2026-12-26",
+      "title": "When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure?",
+      "source": "devto"
+    },
+    "4ebe42b00b091da3": {
+      "date": "2026-12-26",
+      "title": "My local agent scored 0 out of 24 and Sentry showed no errors",
       "source": "devto"
     }
   }
