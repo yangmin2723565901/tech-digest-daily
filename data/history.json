@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-26T07:19:51.842663",
+  "last_updated": "2026-12-26T11:14:11.443672",
   "sent_items": {
     "27287bd1c8edd41a": {
       "date": "2026-11-26",
@@ -8545,6 +8545,86 @@
     "dfc367b5e6198c6c": {
       "date": "2026-12-26",
       "title": "My SEO agent got 23 out of 24 title counts wrong. Sentry revealed it. Code fixed it.",
+      "source": "devto"
+    },
+    "97990b6fb6e0654b": {
+      "date": "2026-12-26",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "source": "hackernews"
+    },
+    "56405c3370619e83": {
+      "date": "2026-12-26",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "source": "hackernews"
+    },
+    "23e74189cc7eecdf": {
+      "date": "2026-12-26",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "source": "hackernews"
+    },
+    "358c4e03eeb7288b": {
+      "date": "2026-12-26",
+      "title": "Google Flow Agent",
+      "source": "producthunt"
+    },
+    "00f0de028c9afd3a": {
+      "date": "2026-12-26",
+      "title": "Second Brain for AI 4.2",
+      "source": "producthunt"
+    },
+    "94fbc14cf246fbc4": {
+      "date": "2026-12-26",
+      "title": "SolidCraft",
+      "source": "producthunt"
+    },
+    "e7bf0cf41afc7ff4": {
+      "date": "2026-12-26",
+      "title": "Google Stitch Skills",
+      "source": "producthunt"
+    },
+    "4fd3e1292e8a0e86": {
+      "date": "2026-12-26",
+      "title": "google / or-tools",
+      "source": "github"
+    },
+    "2fd47ee6db0cd559": {
+      "date": "2026-12-26",
+      "title": "anthropics / claude-code-action",
+      "source": "github"
+    },
+    "f2b6905af9010cca": {
+      "date": "2026-12-26",
+      "title": "future-agi / future-agi",
+      "source": "github"
+    },
+    "5b105e99be7c424d": {
+      "date": "2026-12-26",
+      "title": "sergebulaev / linkedin-skills",
+      "source": "github"
+    },
+    "31817dfd77ef0b8a": {
+      "date": "2026-12-26",
+      "title": "meta / astryx",
+      "source": "github"
+    },
+    "51b54e6ba59dd077": {
+      "date": "2026-12-26",
+      "title": "RxinnotRstar / Rxinns-video-museum",
+      "source": "github"
+    },
+    "0882c05ca7034b93": {
+      "date": "2026-12-26",
+      "title": "opendatalab / MinerU",
+      "source": "github"
+    },
+    "9607fa6f1ecfad5b": {
+      "date": "2026-12-26",
+      "title": "The Underrated Luxury of Having Time to Think.",
+      "source": "devto"
+    },
+    "1740ecc33df74ed4": {
+      "date": "2026-12-26",
+      "title": "2026 in Review: Oatopia, Rev6, Two Agencies, and the Things I Built in Between",
       "source": "devto"
     }
   }
