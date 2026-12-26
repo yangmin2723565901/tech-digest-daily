@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-26T01:14:44.468954",
+  "last_updated": "2026-12-26T07:19:51.842663",
   "sent_items": {
     "27287bd1c8edd41a": {
       "date": "2026-11-26",
@@ -8510,6 +8510,41 @@
     "be9e0bf6253f2a6e": {
       "date": "2026-12-26",
       "title": "My coding agent doesn't decide when it's done. A 9-line script does, and it has two holes",
+      "source": "devto"
+    },
+    "c767112eabf63fd9": {
+      "date": "2026-12-26",
+      "title": "End of an Era",
+      "source": "hackernews"
+    },
+    "1a77149c3ef3fef6": {
+      "date": "2026-12-26",
+      "title": "A proposal for a new KDE design system",
+      "source": "hackernews"
+    },
+    "54f63e3e49a39889": {
+      "date": "2026-12-26",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "source": "hackernews"
+    },
+    "bddb44f0c2278a5e": {
+      "date": "2026-12-26",
+      "title": "FTLC is a _fast_ C and C++ compiler",
+      "source": "hackernews"
+    },
+    "6c2455d655f59264": {
+      "date": "2026-12-26",
+      "title": "You Are Not Google",
+      "source": "hackernews"
+    },
+    "8e5624404031efe2": {
+      "date": "2026-12-26",
+      "title": "Free Coffee for Anyone Who Doesn't Ask",
+      "source": "devto"
+    },
+    "dfc367b5e6198c6c": {
+      "date": "2026-12-26",
+      "title": "My SEO agent got 23 out of 24 title counts wrong. Sentry revealed it. Code fixed it.",
       "source": "devto"
     }
   }
