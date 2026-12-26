@@ -1,252 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-25T21:01:52.054722",
+  "last_updated": "2026-12-26T01:14:44.468954",
   "sent_items": {
-    "03061f7a974feac9": {
-      "date": "2026-11-25",
-      "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
-      "source": "hackernews"
-    },
-    "76d1ff43ef752155": {
-      "date": "2026-11-25",
-      "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
-      "source": "hackernews"
-    },
-    "d62fb8a47f8596e8": {
-      "date": "2026-11-25",
-      "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
-      "source": "hackernews"
-    },
-    "e9cbb368eaea8414": {
-      "date": "2026-11-25",
-      "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-      "source": "hackernews"
-    },
-    "6cc4943646224a7b": {
-      "date": "2026-11-25",
-      "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
-      "source": "hackernews"
-    },
-    "361a95afbb6bdcde": {
-      "date": "2026-11-25",
-      "title": "Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native",
-      "source": "hackernews"
-    },
-    "f43975927e591bac": {
-      "date": "2026-11-25",
-      "title": "Treasury CIO is too busy vibecoding instead of doing his job #147",
-      "source": "hackernews"
-    },
-    "9b05556798a99e4c": {
-      "date": "2026-11-25",
-      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
-      "source": "hackernews"
-    },
-    "35471e4255b034a8": {
-      "date": "2026-11-25",
-      "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
-      "source": "hackernews"
-    },
-    "3016519eb10091db": {
-      "date": "2026-11-25",
-      "title": "A Year of Hacking: a Cloudinary Hackathon Retrospective",
-      "source": "devto"
-    },
-    "9ec17bd57132d706": {
-      "date": "2026-11-25",
-      "title": "How One Blind Reply on X Took Me to DeepMind's London HQ Twice",
-      "source": "devto"
-    },
-    "1b59ed173395c00a": {
-      "date": "2026-11-25",
-      "title": "The Art of the Canary in the Age of AI",
-      "source": "devto"
-    },
-    "98f52a9ed591fb24": {
-      "date": "2026-11-25",
-      "title": "Install and Use the Google Workspace CLI: gwscli on Linux, From curl to Agent Skills",
-      "source": "devto"
-    },
-    "c840cde9de6cc57e": {
-      "date": "2026-11-25",
-      "title": "Windows Loudness Equalization, reverse-engineered and ported to PipeWire",
-      "source": "hackernews"
-    },
-    "37a4afa96e291202": {
-      "date": "2026-11-25",
-      "title": "The short age of dragon riders",
-      "source": "hackernews"
-    },
-    "39f894ba45601103": {
-      "date": "2026-11-25",
-      "title": "Google Releases Cogentic Papers on Integer Factorization, Discrete Logs and More",
-      "source": "hackernews"
-    },
-    "2a2c072b514aa57a": {
-      "date": "2026-11-25",
-      "title": "Getting old Java phones online again",
-      "source": "hackernews"
-    },
-    "2845b9b5ee157f5e": {
-      "date": "2026-11-25",
-      "title": "U.S. jury convicts Huawei of fraud, Iran sanctions violations",
-      "source": "hackernews"
-    },
-    "070132e5148f5737": {
-      "date": "2026-11-25",
-      "title": "MyClaw 3.0",
-      "source": "producthunt"
-    },
-    "4be274e09733e8e0": {
-      "date": "2026-11-25",
-      "title": "Airbot",
-      "source": "producthunt"
-    },
-    "180ea39ac21c0538": {
-      "date": "2026-11-25",
-      "title": "Hiring Right Now",
-      "source": "producthunt"
-    },
-    "b8db8fea5013b3dc": {
-      "date": "2026-11-25",
-      "title": "VibeCode.surf",
-      "source": "producthunt"
-    },
-    "20b5ee88fdc78f10": {
-      "date": "2026-11-25",
-      "title": "Qube",
-      "source": "producthunt"
-    },
-    "f8e5fcf37892b516": {
-      "date": "2026-11-25",
-      "title": "GibHub",
-      "source": "producthunt"
-    },
-    "a6bcfeb9e3facea4": {
-      "date": "2026-11-25",
-      "title": "Falcon by Vybe",
-      "source": "producthunt"
-    },
-    "e37f62fb9e5cd83d": {
-      "date": "2026-11-25",
-      "title": "Tray",
-      "source": "producthunt"
-    },
-    "0b515058d605e009": {
-      "date": "2026-11-25",
-      "title": "The Price You Pay for Passion",
-      "source": "devto"
-    },
-    "18228b4d61ff50ad": {
-      "date": "2026-11-25",
-      "title": "Lazy Senior Dev Mode Made My App Smaller. Was It Better?",
-      "source": "devto"
-    },
-    "afa40b1b91020f46": {
-      "date": "2026-11-25",
-      "title": "The Third Cup: You Don't Have to Fly That High",
-      "source": "devto"
-    },
-    "74dd372feabb02ff": {
-      "date": "2026-11-25",
-      "title": "Part 7: What Reading the Code Could Never Find",
-      "source": "devto"
-    },
-    "b70008cb9adf15f5": {
-      "date": "2026-11-25",
-      "title": "Local Means Local: Test Firebase AI Logic Fallback Before Dispatch",
-      "source": "devto"
-    },
-    "a5d22d47af924095": {
-      "date": "2026-11-25",
-      "title": "I Tested My Prompt Against Plain English. One Answer Changed the Result.",
-      "source": "devto"
-    },
-    "e8feee2b7da7f8d9": {
-      "date": "2026-11-25",
-      "title": "Blink",
-      "source": "producthunt"
-    },
-    "3b8ecc5ae59773a2": {
-      "date": "2026-11-25",
-      "title": "OpenEight",
-      "source": "producthunt"
-    },
-    "f65031c97a02a2ed": {
-      "date": "2026-11-25",
-      "title": "RelayRunner",
-      "source": "producthunt"
-    },
-    "24cc0593a591cee2": {
-      "date": "2026-11-25",
-      "title": "MAGI-2",
-      "source": "producthunt"
-    },
-    "5576a05469a2eee8": {
-      "date": "2026-11-25",
-      "title": "Hai",
-      "source": "producthunt"
-    },
-    "4d4d7e9652cc66ce": {
-      "date": "2026-11-25",
-      "title": "TruAstra",
-      "source": "producthunt"
-    },
-    "9e466fd24497dac8": {
-      "date": "2026-11-25",
-      "title": "3way.Social MCP",
-      "source": "producthunt"
-    },
-    "d05f6ca2a539758b": {
-      "date": "2026-11-25",
-      "title": "A few questions for the guy who went snorkeling in a Home Depot retention pond",
-      "source": "hackernews"
-    },
-    "5994a00f26f8ec5e": {
-      "date": "2026-11-25",
-      "title": "Investigating degraded experiences across GitHub products",
-      "source": "hackernews"
-    },
-    "410a7866fd01b974": {
-      "date": "2026-11-25",
-      "title": "Porting Rockbox to an Undocumented $9 Aliexpress 'YP3' MP3 Player with LLMs",
-      "source": "hackernews"
-    },
-    "2d39502199edd8d1": {
-      "date": "2026-11-25",
-      "title": "I checked Clojure's core with Lean and found unreported bugs",
-      "source": "hackernews"
-    },
-    "659c73568a907ee4": {
-      "date": "2026-11-25",
-      "title": "1Password Security Incident",
-      "source": "hackernews"
-    },
-    "5d3387507b69b4fa": {
-      "date": "2026-11-25",
-      "title": "Predicting LoRA size for any dataset",
-      "source": "hackernews"
-    },
-    "1b5776753de18d9a": {
-      "date": "2026-11-25",
-      "title": "The mental toll of working in tech",
-      "source": "devto"
-    },
-    "e1fcd412dbb8bab5": {
-      "date": "2026-11-25",
-      "title": "I Know It's You, But I Can't Prove It",
-      "source": "devto"
-    },
-    "fb61bcff4d660925": {
-      "date": "2026-11-25",
-      "title": "Stop AI Agents Acting on Bluffs? A Strands Decider 2B Tool Gate Test",
-      "source": "devto"
-    },
-    "75a21991382f4238": {
-      "date": "2026-11-25",
-      "title": "I Built My First Multi-Agent System on AWS, and It Was Easier Than I Expected",
-      "source": "devto"
-    },
     "27287bd1c8edd41a": {
       "date": "2026-11-26",
       "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
@@ -8720,6 +8475,41 @@
     "3ce7454030bb0708": {
       "date": "2026-12-25",
       "title": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
+      "source": "devto"
+    },
+    "13acd559f7bd05a8": {
+      "date": "2026-12-26",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "source": "hackernews"
+    },
+    "114f87154f0f7472": {
+      "date": "2026-12-26",
+      "title": "World's largest telescope dome perform its first half-turn",
+      "source": "hackernews"
+    },
+    "c04723f8143d1523": {
+      "date": "2026-12-26",
+      "title": "150 Years of the Telephone",
+      "source": "hackernews"
+    },
+    "00ef49ed5a632a3d": {
+      "date": "2026-12-26",
+      "title": "Evil Attractor States in LLMs",
+      "source": "hackernews"
+    },
+    "3a4fe4b14092c8ed": {
+      "date": "2026-12-26",
+      "title": "Bash is the only tool a coding agent needs",
+      "source": "hackernews"
+    },
+    "1da3e4c9ba81dc28": {
+      "date": "2026-12-26",
+      "title": "Show DEV: readme-common-sense v1.4.0 — Claude.ai Web, OpenCode/jcode Installer & Community Upgrades",
+      "source": "devto"
+    },
+    "be9e0bf6253f2a6e": {
+      "date": "2026-12-26",
+      "title": "My coding agent doesn't decide when it's done. A 9-line script does, and it has two holes",
       "source": "devto"
     }
   }
