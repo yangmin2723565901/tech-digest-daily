@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-26T18:56:36.284238",
+  "last_updated": "2026-12-26T22:36:43.483761",
   "sent_items": {
     "27287bd1c8edd41a": {
       "date": "2026-11-26",
@@ -8740,6 +8740,41 @@
     "160379512105d36c": {
       "date": "2026-12-26",
       "title": "My claims agent would have paid LKR 3 million on claims it should have refused",
+      "source": "devto"
+    },
+    "188345e6fc3d1dbf": {
+      "date": "2026-12-26",
+      "title": "We Built the Saturn V",
+      "source": "hackernews"
+    },
+    "59ffdd5d670261c1": {
+      "date": "2026-12-26",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "source": "hackernews"
+    },
+    "af7e8e72d036717a": {
+      "date": "2026-12-26",
+      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "source": "hackernews"
+    },
+    "07fe8f2437da0adc": {
+      "date": "2026-12-26",
+      "title": "C/C++: Faster Than Light Compiler",
+      "source": "hackernews"
+    },
+    "8c4d61529828fac7": {
+      "date": "2026-12-26",
+      "title": "Embrace the suck",
+      "source": "hackernews"
+    },
+    "4befdc281b6e1263": {
+      "date": "2026-12-26",
+      "title": "I counted every loading screen in a 2009 PS2 game: 124 loads in under 5 hours",
+      "source": "devto"
+    },
+    "c1df9f889220ace3": {
+      "date": "2026-12-26",
+      "title": "One Sentry, Four Architectures: What Traces Revealed About Agents, Extensions, and Hidden Failures",
       "source": "devto"
     }
   }
