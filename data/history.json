@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-26T14:17:43.963076",
+  "last_updated": "2026-12-26T18:56:36.284238",
   "sent_items": {
     "27287bd1c8edd41a": {
       "date": "2026-11-26",
@@ -8680,6 +8680,66 @@
     "4ebe42b00b091da3": {
       "date": "2026-12-26",
       "title": "My local agent scored 0 out of 24 and Sentry showed no errors",
+      "source": "devto"
+    },
+    "66da1a2338e0fd06": {
+      "date": "2026-12-26",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "source": "hackernews"
+    },
+    "621af9adc1cfbbe9": {
+      "date": "2026-12-26",
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "source": "hackernews"
+    },
+    "d6a7f2d0c8b23bfd": {
+      "date": "2026-12-26",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "source": "hackernews"
+    },
+    "5908eb575063d74f": {
+      "date": "2026-12-26",
+      "title": "Global Blackboard service outage due to security incident",
+      "source": "hackernews"
+    },
+    "bac9d954b10417eb": {
+      "date": "2026-12-26",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "source": "hackernews"
+    },
+    "e9e0b1b3d5222dc7": {
+      "date": "2026-12-26",
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "source": "hackernews"
+    },
+    "fe5bc0f37df78fc9": {
+      "date": "2026-12-26",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "source": "hackernews"
+    },
+    "027d12cb85befcc3": {
+      "date": "2026-12-26",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "source": "hackernews"
+    },
+    "292616a50ecaac34": {
+      "date": "2026-12-26",
+      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+      "source": "hackernews"
+    },
+    "fe5f464751175ecd": {
+      "date": "2026-12-26",
+      "title": "agegr / pi-web",
+      "source": "github"
+    },
+    "e1cf51961106a359": {
+      "date": "2026-12-26",
+      "title": "Designing a Streaming Folder Vault in Python: Key Commitment, AAD, and AFA1",
+      "source": "devto"
+    },
+    "160379512105d36c": {
+      "date": "2026-12-26",
+      "title": "My claims agent would have paid LKR 3 million on claims it should have refused",
       "source": "devto"
     }
   }
