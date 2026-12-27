@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-27T01:53:29.639469",
+  "last_updated": "2026-12-27T08:01:40.697441",
   "sent_items": {
     "0e26619b9c77a5fe": {
       "date": "2026-11-27",
@@ -8505,6 +8505,106 @@
     "d4f35d714be4187d": {
       "date": "2026-12-27",
       "title": "If One API Request Takes 120ms, How Can a Server Handle 1,000 Requests per Second?",
+      "source": "devto"
+    },
+    "83bb4de17c0442a7": {
+      "date": "2026-12-27",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "source": "hackernews"
+    },
+    "5ad6a753a30ae793": {
+      "date": "2026-12-27",
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "source": "hackernews"
+    },
+    "d770e0822ce91e82": {
+      "date": "2026-12-27",
+      "title": "Dither is a programming language for creative coding",
+      "source": "hackernews"
+    },
+    "e9234f237445116f": {
+      "date": "2026-12-27",
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "source": "hackernews"
+    },
+    "e22e61622fd4fc29": {
+      "date": "2026-12-27",
+      "title": "Revisiting Windows NT circa April 1991",
+      "source": "hackernews"
+    },
+    "6db089a6efa5b606": {
+      "date": "2026-12-27",
+      "title": "Parrot – Find tests that pass without testing anything",
+      "source": "hackernews"
+    },
+    "b380768f5b42327f": {
+      "date": "2026-12-27",
+      "title": "Dav1d 1.6.0 Concorde",
+      "source": "hackernews"
+    },
+    "eb59f983a7473f07": {
+      "date": "2026-12-27",
+      "title": "Stryker – What is mutation testing?",
+      "source": "hackernews"
+    },
+    "df67d825cc224fcd": {
+      "date": "2026-12-27",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "source": "hackernews"
+    },
+    "e410c2810f7db1d4": {
+      "date": "2026-12-27",
+      "title": "Reverse API Engineer",
+      "source": "producthunt"
+    },
+    "1f50ead1ff6d7aa6": {
+      "date": "2026-12-27",
+      "title": "T3 Code v0.1.18",
+      "source": "producthunt"
+    },
+    "2847110019d9dfe3": {
+      "date": "2026-12-27",
+      "title": "KineForge Walker",
+      "source": "producthunt"
+    },
+    "378686a89bace820": {
+      "date": "2026-12-27",
+      "title": "Hy4.1-flash",
+      "source": "producthunt"
+    },
+    "745545cca50990ec": {
+      "date": "2026-12-27",
+      "title": "Tower of HN",
+      "source": "producthunt"
+    },
+    "945c96c55e7e0db4": {
+      "date": "2026-12-27",
+      "title": "whatthefuck.in",
+      "source": "producthunt"
+    },
+    "4c9eafe3fb62da08": {
+      "date": "2026-12-27",
+      "title": "Traversal: Remote Desktop",
+      "source": "producthunt"
+    },
+    "cf523b012314d010": {
+      "date": "2026-12-27",
+      "title": "Blood Browser",
+      "source": "producthunt"
+    },
+    "bcd3caf01ada67ac": {
+      "date": "2026-12-27",
+      "title": "🛡️ Meet the Armoured Adventurers",
+      "source": "devto"
+    },
+    "26f80c1f2e6a5454": {
+      "date": "2026-12-27",
+      "title": "Build a Rust GPU Driver and Serve Gemma 4 on an RTX 3050, Step by Step",
+      "source": "devto"
+    },
+    "92394c3f05052404": {
+      "date": "2026-12-27",
+      "title": "Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Token",
       "source": "devto"
     }
   }
