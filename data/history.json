@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-27T15:23:46.988059",
+  "last_updated": "2026-12-27T19:58:43.938553",
   "sent_items": {
     "0e26619b9c77a5fe": {
       "date": "2026-11-27",
@@ -8715,6 +8715,51 @@
     "bf1bec5c7d2265e7": {
       "date": "2026-12-27",
       "title": "Work with Purpose",
+      "source": "devto"
+    },
+    "f90e9fa40a57021e": {
+      "date": "2026-12-27",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "source": "hackernews"
+    },
+    "eee55572b669dc3f": {
+      "date": "2026-12-27",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "source": "hackernews"
+    },
+    "fc0a1f236590602f": {
+      "date": "2026-12-27",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "source": "hackernews"
+    },
+    "3d1d88e883827f89": {
+      "date": "2026-12-27",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "source": "hackernews"
+    },
+    "e97d3d71d6931173": {
+      "date": "2026-12-27",
+      "title": "yushui2022 / Moltskin-Browser",
+      "source": "github"
+    },
+    "8659950bf7172466": {
+      "date": "2026-12-27",
+      "title": "I'm 13 and I Just Bought My First .com: akhourisystems.com 🥹",
+      "source": "devto"
+    },
+    "f3795ae8c652e1b8": {
+      "date": "2026-12-27",
+      "title": "🐾 DEV Pet Corner #12: Show Us Your Pets!",
+      "source": "devto"
+    },
+    "387ae15d925c8fbf": {
+      "date": "2026-12-27",
+      "title": "A transit router in plain Python, load-tested on App Platform",
+      "source": "devto"
+    },
+    "cdfed258540cccf6": {
+      "date": "2026-12-27",
+      "title": "DEV.to feels human, while LinkedIn feels like a robot town.",
       "source": "devto"
     }
   }
