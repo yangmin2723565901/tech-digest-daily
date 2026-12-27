@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-27T08:01:40.697441",
+  "last_updated": "2026-12-27T11:23:10.526603",
   "sent_items": {
     "0e26619b9c77a5fe": {
       "date": "2026-11-27",
@@ -8605,6 +8605,56 @@
     "92394c3f05052404": {
       "date": "2026-12-27",
       "title": "Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Token",
+      "source": "devto"
+    },
+    "dafcc5d5cc84be07": {
+      "date": "2026-12-27",
+      "title": "Learning Loop Lab",
+      "source": "producthunt"
+    },
+    "a4f48833be39625c": {
+      "date": "2026-12-27",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "source": "hackernews"
+    },
+    "f1c87304b092a3d0": {
+      "date": "2026-12-27",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "source": "hackernews"
+    },
+    "eab0f2e16b938738": {
+      "date": "2026-12-27",
+      "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+      "source": "hackernews"
+    },
+    "81fb0b6406ba5bb8": {
+      "date": "2026-12-27",
+      "title": "Panniantong / Agent-Reach",
+      "source": "github"
+    },
+    "a6f6ce8cf66ece76": {
+      "date": "2026-12-27",
+      "title": "openai / whisper",
+      "source": "github"
+    },
+    "ab5f9bcbb4f71dc7": {
+      "date": "2026-12-27",
+      "title": "HeyPuter / everything",
+      "source": "github"
+    },
+    "73717d6489b48e63": {
+      "date": "2026-12-27",
+      "title": "lusor-ai / lusor",
+      "source": "github"
+    },
+    "53850f444af23170": {
+      "date": "2026-12-27",
+      "title": "NVIDIA / warp",
+      "source": "github"
+    },
+    "7f5e829995bf26cb": {
+      "date": "2026-12-27",
+      "title": "I planted 7 bugs for my QA agent. Did it say INVALID?",
       "source": "devto"
     }
   }
