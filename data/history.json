@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-27T19:58:43.938553",
+  "last_updated": "2026-12-27T23:32:37.656880",
   "sent_items": {
     "0e26619b9c77a5fe": {
       "date": "2026-11-27",
@@ -8761,6 +8761,21 @@
       "date": "2026-12-27",
       "title": "DEV.to feels human, while LinkedIn feels like a robot town.",
       "source": "devto"
+    },
+    "955cda7169157f5e": {
+      "date": "2026-12-27",
+      "title": "Everything I know about arithmetic tensor geometry",
+      "source": "hackernews"
+    },
+    "15e8a5df360e72a0": {
+      "date": "2026-12-27",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "source": "hackernews"
+    },
+    "4c34ffd71891713f": {
+      "date": "2026-12-27",
+      "title": "Everything Wrong With Anubis('s default configuration)",
+      "source": "hackernews"
     }
   }
 }
