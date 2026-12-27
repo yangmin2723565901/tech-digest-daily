@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-27T11:23:10.526603",
+  "last_updated": "2026-12-27T15:23:46.988059",
   "sent_items": {
     "0e26619b9c77a5fe": {
       "date": "2026-11-27",
@@ -8655,6 +8655,66 @@
     "7f5e829995bf26cb": {
       "date": "2026-12-27",
       "title": "I planted 7 bugs for my QA agent. Did it say INVALID?",
+      "source": "devto"
+    },
+    "1362d353de890824": {
+      "date": "2026-12-27",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "source": "hackernews"
+    },
+    "e1efd1bb238ed895": {
+      "date": "2026-12-27",
+      "title": "I spent 4 days trying to fake a human mouse",
+      "source": "hackernews"
+    },
+    "e4ee16461b5c8c3c": {
+      "date": "2026-12-27",
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "source": "hackernews"
+    },
+    "cba44e6a6d188b00": {
+      "date": "2026-12-27",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "source": "hackernews"
+    },
+    "3df3c1aa3539966c": {
+      "date": "2026-12-27",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "source": "hackernews"
+    },
+    "3132dcf3afe03bd8": {
+      "date": "2026-12-27",
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "source": "hackernews"
+    },
+    "437a20e94453bd68": {
+      "date": "2026-12-27",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "source": "hackernews"
+    },
+    "0045c4435e178415": {
+      "date": "2026-12-27",
+      "title": "Portfolio Museum Night 🌙🏛️",
+      "source": "devto"
+    },
+    "e0fa129c54624418": {
+      "date": "2026-12-27",
+      "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+      "source": "devto"
+    },
+    "6991830c2106b7c0": {
+      "date": "2026-12-27",
+      "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+      "source": "devto"
+    },
+    "a6a34d315338edf0": {
+      "date": "2026-12-27",
+      "title": "The Startup Café Weekly ☕ Edition 3, the holiday table",
+      "source": "devto"
+    },
+    "bf1bec5c7d2265e7": {
+      "date": "2026-12-27",
+      "title": "Work with Purpose",
       "source": "devto"
     }
   }
