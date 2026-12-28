@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-28T03:14:28.318388",
+  "last_updated": "2026-12-28T11:40:04.214383",
   "sent_items": {
     "ad63488950df2db9": {
       "date": "2026-11-28",
@@ -8555,6 +8555,81 @@
     "fb3d565894f59139": {
       "date": "2026-12-28",
       "title": "The Permission Was True When My AI Agent Checked. It Wasn't When the Email Landed.",
+      "source": "devto"
+    },
+    "d4071d5c9f06e5bf": {
+      "date": "2026-12-28",
+      "title": "Conjuro",
+      "source": "producthunt"
+    },
+    "592c499e0b4fb245": {
+      "date": "2026-12-28",
+      "title": "ZigZag",
+      "source": "producthunt"
+    },
+    "4c7de38c8d68b76d": {
+      "date": "2026-12-28",
+      "title": "visiongrep",
+      "source": "producthunt"
+    },
+    "1bd9cd0e13ad6c32": {
+      "date": "2026-12-28",
+      "title": "Willow Notetaker for iOS",
+      "source": "producthunt"
+    },
+    "9a680224b00c7a41": {
+      "date": "2026-12-28",
+      "title": "Grind",
+      "source": "producthunt"
+    },
+    "ff8bc6d764d4cad4": {
+      "date": "2026-12-28",
+      "title": "Writing Leads to Thinking",
+      "source": "hackernews"
+    },
+    "053ded0247604654": {
+      "date": "2026-12-28",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "source": "hackernews"
+    },
+    "6b1b6a9de07e329b": {
+      "date": "2026-12-28",
+      "title": "Playing Chess with Astra and Fable",
+      "source": "hackernews"
+    },
+    "38c4148afa504cee": {
+      "date": "2026-12-28",
+      "title": "I Give Up on Games",
+      "source": "hackernews"
+    },
+    "d2618cf4e858c4a2": {
+      "date": "2026-12-28",
+      "title": "Joining Thinking Machines",
+      "source": "hackernews"
+    },
+    "22c7fc098d616486": {
+      "date": "2026-12-28",
+      "title": "thisnick / agent-wechat",
+      "source": "github"
+    },
+    "25b5f4806844321e": {
+      "date": "2026-12-28",
+      "title": "The Third Cup: Uneventful Days",
+      "source": "devto"
+    },
+    "3e28ff64fe9ac59e": {
+      "date": "2026-12-28",
+      "title": "Trying to Get Hired While AI Writes the Code?",
+      "source": "devto"
+    },
+    "fc17f30e9fe66d3d": {
+      "date": "2026-12-28",
+      "title": "I Injected 16 Bugs Into My ML Experiment. The Tests Caught Only 5.",
+      "source": "devto"
+    },
+    "145a7c556a8ab93d": {
+      "date": "2026-12-28",
+      "title": "Over 400 comments fixed my AI audit record",
       "source": "devto"
     }
   }
