@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-28T11:40:04.214383",
+  "last_updated": "2026-12-28T13:36:43.106275",
   "sent_items": {
     "ad63488950df2db9": {
       "date": "2026-11-28",
@@ -8630,6 +8630,36 @@
     "145a7c556a8ab93d": {
       "date": "2026-12-28",
       "title": "Over 400 comments fixed my AI audit record",
+      "source": "devto"
+    },
+    "cdeae0cf77f31aba": {
+      "date": "2026-12-28",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "source": "hackernews"
+    },
+    "a3ed7568e9816f9c": {
+      "date": "2026-12-28",
+      "title": "NetHack 5.0.1",
+      "source": "hackernews"
+    },
+    "97701190b7a23d1c": {
+      "date": "2026-12-28",
+      "title": "Using Codex for echolocation on a Pixel 8",
+      "source": "hackernews"
+    },
+    "acd22df10faad6e1": {
+      "date": "2026-12-28",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "source": "hackernews"
+    },
+    "e23900a770a8f80f": {
+      "date": "2026-12-28",
+      "title": "Fsend – Computer-to-computer file transfer",
+      "source": "hackernews"
+    },
+    "f0bb906a914294b9": {
+      "date": "2026-12-28",
+      "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
       "source": "devto"
     }
   }
