@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-28T13:36:43.106275",
+  "last_updated": "2026-12-28T21:41:34.539766",
   "sent_items": {
     "ad63488950df2db9": {
       "date": "2026-11-28",
@@ -8660,6 +8660,86 @@
     "f0bb906a914294b9": {
       "date": "2026-12-28",
       "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
+      "source": "devto"
+    },
+    "b40cecab82c4f7b8": {
+      "date": "2026-12-28",
+      "title": "Claymation with Three.js",
+      "source": "hackernews"
+    },
+    "e72943c31c2a5499": {
+      "date": "2026-12-28",
+      "title": "OpenSSH 10.7",
+      "source": "hackernews"
+    },
+    "331d22111f919a6c": {
+      "date": "2026-12-28",
+      "title": "Major breach of Ansible's official registry",
+      "source": "hackernews"
+    },
+    "99c95dc0cb9006c9": {
+      "date": "2026-12-28",
+      "title": "Time to DeClaude",
+      "source": "hackernews"
+    },
+    "4a8479704a8ac255": {
+      "date": "2026-12-28",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "source": "hackernews"
+    },
+    "4565a6f70d920185": {
+      "date": "2026-12-28",
+      "title": "Check if Claude's trojan ran on your device",
+      "source": "hackernews"
+    },
+    "09d7ff3fa5cdcc54": {
+      "date": "2026-12-28",
+      "title": "What will enter the public domain in 2027?",
+      "source": "hackernews"
+    },
+    "532417b02dc5c4c9": {
+      "date": "2026-12-28",
+      "title": "The Mind of a DeepSeek Engineer",
+      "source": "hackernews"
+    },
+    "938b0844bd9a12c2": {
+      "date": "2026-12-28",
+      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+      "source": "hackernews"
+    },
+    "3e46977964fa63e4": {
+      "date": "2026-12-28",
+      "title": "Old cRPGs on a Cheap Plastic Handheld",
+      "source": "hackernews"
+    },
+    "1b59c6f58e667f73": {
+      "date": "2026-12-28",
+      "title": "Finding a fair café to meet at on Sofia's transit",
+      "source": "devto"
+    },
+    "7a310038323d55fd": {
+      "date": "2026-12-28",
+      "title": "Billy Debug needs testers: will you play it with me?",
+      "source": "devto"
+    },
+    "4ce1d7f4c5789b00": {
+      "date": "2026-12-28",
+      "title": "Inside Google Antigravity's Google Cloud Plugin: 17 Official Skills That Turn AI Coding Agents into ",
+      "source": "devto"
+    },
+    "669062a6e1e2e9ba": {
+      "date": "2026-12-28",
+      "title": "My agent scored all 10 jobs, then submitted an empty list. The status said success.",
+      "source": "devto"
+    },
+    "41801d27a83c1134": {
+      "date": "2026-12-28",
+      "title": "My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?",
+      "source": "devto"
+    },
+    "23237f48a87e1af4": {
+      "date": "2026-12-28",
+      "title": "Sometimes, the best learning resource is another curious person.",
       "source": "devto"
     }
   }
