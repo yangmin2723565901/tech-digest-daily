@@ -1,267 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-27T23:32:37.656880",
+  "last_updated": "2026-12-28T03:14:28.318388",
   "sent_items": {
-    "0e26619b9c77a5fe": {
-      "date": "2026-11-27",
-      "title": "SuperLoupe",
-      "source": "producthunt"
-    },
-    "bf128a40e86408e5": {
-      "date": "2026-11-27",
-      "title": "Bifura",
-      "source": "producthunt"
-    },
-    "07f7bd3b40043ab2": {
-      "date": "2026-11-27",
-      "title": "Claude-Mem Cloud Sync",
-      "source": "producthunt"
-    },
-    "db346c81e0555ae4": {
-      "date": "2026-11-27",
-      "title": "AI made self-hosting fun again",
-      "source": "hackernews"
-    },
-    "fc03cd6499edd13e": {
-      "date": "2026-11-27",
-      "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
-      "source": "hackernews"
-    },
-    "3b2c2f0f0c715333": {
-      "date": "2026-11-27",
-      "title": "Company Culture = Slack Emoji ÷ √Headcount",
-      "source": "hackernews"
-    },
-    "bbc6bf2686617bd2": {
-      "date": "2026-11-27",
-      "title": "Rvoip: VoIP stack in Rust",
-      "source": "hackernews"
-    },
-    "30d51c007a721cff": {
-      "date": "2026-11-27",
-      "title": "Largest 2D Chart library in the world using BUI: BlenderUI",
-      "source": "hackernews"
-    },
-    "68a20b125f0d6158": {
-      "date": "2026-11-27",
-      "title": "Novita, StreamLake, etc. are ByteDance Ark wrappers",
-      "source": "hackernews"
-    },
-    "b716ad5b7ae967a7": {
-      "date": "2026-11-27",
-      "title": "Your Second Brain Is Just A Digital Hoarding Pile (And How To Fix It)",
-      "source": "devto"
-    },
-    "b5cfb7c453afc2d5": {
-      "date": "2026-11-27",
-      "title": "Before You Trust the Canary, Plant a Bug",
-      "source": "devto"
-    },
-    "33882702ca4a1d3f": {
-      "date": "2026-11-27",
-      "title": "Benchmarking Gemma 4 E2B with Long Contexts",
-      "source": "devto"
-    },
-    "acf392fa0d7ebe14": {
-      "date": "2026-11-27",
-      "title": "Hard Drive pricing has gotten bad",
-      "source": "hackernews"
-    },
-    "b631f142bc5f2add": {
-      "date": "2026-11-27",
-      "title": "The group chat where your AI talks behind your back",
-      "source": "hackernews"
-    },
-    "dd0b2546a9624e17": {
-      "date": "2026-11-27",
-      "title": "The need for a formally verifiable mainstream programming language",
-      "source": "hackernews"
-    },
-    "6c9ffd3597ce81aa": {
-      "date": "2026-11-27",
-      "title": "RightFont 2026",
-      "source": "producthunt"
-    },
-    "7a3a2fd2a1135bb1": {
-      "date": "2026-11-27",
-      "title": "Spark AI",
-      "source": "producthunt"
-    },
-    "524c5d949a728106": {
-      "date": "2026-11-27",
-      "title": "slay",
-      "source": "producthunt"
-    },
-    "6696d03e6fb90aa1": {
-      "date": "2026-11-27",
-      "title": "Wizstar R1",
-      "source": "producthunt"
-    },
-    "e92137e8f6c7e12c": {
-      "date": "2026-11-27",
-      "title": "Form Action Store",
-      "source": "producthunt"
-    },
-    "5b30578e4e9512df": {
-      "date": "2026-11-27",
-      "title": "Remove Silence",
-      "source": "producthunt"
-    },
-    "6081070e7715c727": {
-      "date": "2026-11-27",
-      "title": "Ploid",
-      "source": "producthunt"
-    },
-    "8e9301117455a25e": {
-      "date": "2026-11-27",
-      "title": "Onset",
-      "source": "producthunt"
-    },
-    "53b65e8344f660e1": {
-      "date": "2026-11-27",
-      "title": "Run an LLM and Whisper on the Phone, With No Server Bill",
-      "source": "devto"
-    },
-    "fd816766be799971": {
-      "date": "2026-11-27",
-      "title": "[Kalamos Devlog] After Open-Sourcing: v0.2 to v0.7 Feature Evolution and Using Multi-Agents to Revie",
-      "source": "devto"
-    },
-    "cd0953810cbe132f": {
-      "date": "2026-11-27",
-      "title": "Half of the F1 Car Power Now Comes From Battery Nobody Else Can See. We Read It From the Speed Trace",
-      "source": "devto"
-    },
-    "f2fe1d08069e1f10": {
-      "date": "2026-11-27",
-      "title": "C# 15 Unpacked: Popping the Hood on Labeled Loops and Finding No Labels at All",
-      "source": "devto"
-    },
-    "0147e564ee4ddade": {
-      "date": "2026-11-27",
-      "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
-      "source": "hackernews"
-    },
-    "35f182f97281f62e": {
-      "date": "2026-11-27",
-      "title": "Kimi for Science: More scientific ideas, made possible",
-      "source": "hackernews"
-    },
-    "db210b9dc43536ad": {
-      "date": "2026-11-27",
-      "title": "US Air Force's cloud computing platform hacked",
-      "source": "hackernews"
-    },
-    "85e4941dfa0a27d1": {
-      "date": "2026-11-27",
-      "title": "New York and California Age Gating Rules Go into Effect in the New Year",
-      "source": "hackernews"
-    },
-    "61495ea243450a14": {
-      "date": "2026-11-27",
-      "title": "snibl",
-      "source": "producthunt"
-    },
-    "df59538242cc7b4b": {
-      "date": "2026-11-27",
-      "title": "ChickyTutor",
-      "source": "producthunt"
-    },
-    "2acf69edfeccf12e": {
-      "date": "2026-11-27",
-      "title": "What was your win this week!?",
-      "source": "devto"
-    },
-    "7df969fc7a652b5d": {
-      "date": "2026-11-27",
-      "title": "Introducing a Website That Absolutely Nobody Asked For",
-      "source": "devto"
-    },
-    "46f88ea32c2906f7": {
-      "date": "2026-11-27",
-      "title": "How I built my own OS",
-      "source": "devto"
-    },
-    "0864056403301444": {
-      "date": "2026-11-27",
-      "title": "I Got Two AI Agents Talking. Then I Found Out They Weren't Hearing Each Other.",
-      "source": "devto"
-    },
-    "bdc0330a83f36616": {
-      "date": "2026-11-27",
-      "title": "Depost AI",
-      "source": "producthunt"
-    },
-    "30241c5ca17818a6": {
-      "date": "2026-11-27",
-      "title": "Woomool",
-      "source": "producthunt"
-    },
-    "d29b86f0dfe40f63": {
-      "date": "2026-11-27",
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "source": "hackernews"
-    },
-    "53fe902a8ac92f1f": {
-      "date": "2026-11-27",
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "source": "hackernews"
-    },
-    "f2bfbfd313525f36": {
-      "date": "2026-11-27",
-      "title": "I'm Scared of AI",
-      "source": "hackernews"
-    },
-    "ecec1e852966e8a8": {
-      "date": "2026-11-27",
-      "title": "First images of the impact of DART asteroid deflection experiment",
-      "source": "hackernews"
-    },
-    "c9bd287ced80f3f2": {
-      "date": "2026-11-27",
-      "title": "False computer-checked proofs",
-      "source": "hackernews"
-    },
-    "277f65ff2789828f": {
-      "date": "2026-11-27",
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "source": "hackernews"
-    },
-    "5100948ff0654071": {
-      "date": "2026-11-27",
-      "title": "Michael Nielsen took down his book on neural nets",
-      "source": "hackernews"
-    },
-    "060cdfc00dfd7204": {
-      "date": "2026-11-27",
-      "title": "Show HN: DragDropMath – Learn math by feel",
-      "source": "hackernews"
-    },
-    "3bb37b730258055e": {
-      "date": "2026-11-27",
-      "title": "Dev Opportunity Radar #27: $400K Google AI Competition, Vercel X AI Accelerator, and Fully Funded AI",
-      "source": "devto"
-    },
-    "2c1272353ae3dabb": {
-      "date": "2026-11-27",
-      "title": "Writing Is Really Fun, But My Luck Had Other Plans 🐿",
-      "source": "devto"
-    },
-    "1714ab92815cef78": {
-      "date": "2026-11-27",
-      "title": "The Best Café in Town Turns People Away. Your System Should Too",
-      "source": "devto"
-    },
-    "4c9e974af5f3ecb5": {
-      "date": "2026-11-27",
-      "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
-      "source": "devto"
-    },
-    "fc7da58c6bf823b7": {
-      "date": "2026-11-27",
-      "title": "Chasing down why Ansible stalled on a fresh Ubuntu 26.04 box",
-      "source": "devto"
-    },
     "ad63488950df2db9": {
       "date": "2026-11-28",
       "title": "GPT 6.2 Astra Solves a Historical Mystery",
@@ -8776,6 +8516,46 @@
       "date": "2026-12-27",
       "title": "Everything Wrong With Anubis('s default configuration)",
       "source": "hackernews"
+    },
+    "7459cc682189e17f": {
+      "date": "2026-12-28",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "source": "hackernews"
+    },
+    "279a0dce26478c34": {
+      "date": "2026-12-28",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "hackernews"
+    },
+    "8d375a48574ab0e7": {
+      "date": "2026-12-28",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "source": "hackernews"
+    },
+    "a0ca24a0393a6c7a": {
+      "date": "2026-12-28",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "source": "hackernews"
+    },
+    "57258d6f625ddd1b": {
+      "date": "2026-12-28",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "source": "hackernews"
+    },
+    "99f51a2be549f779": {
+      "date": "2026-12-28",
+      "title": "We Moved Our Production Cloud Off Spring Boot. Here's What Broke.",
+      "source": "devto"
+    },
+    "ebeed5d2d5884e5a": {
+      "date": "2026-12-28",
+      "title": "Pretend to Be Asleep: shut your real eyes before mum opens the door",
+      "source": "devto"
+    },
+    "fb3d565894f59139": {
+      "date": "2026-12-28",
+      "title": "The Permission Was True When My AI Agent Checked. It Wasn't When the Email Landed.",
+      "source": "devto"
     }
   }
 }
