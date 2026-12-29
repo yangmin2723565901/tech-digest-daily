@@ -1,292 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-28T21:41:34.539766",
+  "last_updated": "2026-12-29T04:05:41.958460",
   "sent_items": {
-    "ad63488950df2db9": {
-      "date": "2026-11-28",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "source": "hackernews"
-    },
-    "e3645970c8ef3efe": {
-      "date": "2026-11-28",
-      "title": "Citroën Hydraulic System",
-      "source": "hackernews"
-    },
-    "4260980a42a07640": {
-      "date": "2026-11-28",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "source": "hackernews"
-    },
-    "1fbd0c597f682fec": {
-      "date": "2026-11-28",
-      "title": "The Balatro Timeline",
-      "source": "hackernews"
-    },
-    "f534775ea8486ab8": {
-      "date": "2026-11-28",
-      "title": "9/UX: a Macintosh-inspired desktop for 9front",
-      "source": "hackernews"
-    },
-    "d570c6c1d6a119b2": {
-      "date": "2026-11-28",
-      "title": "Source Control from Hell",
-      "source": "hackernews"
-    },
-    "a30316a7629bef94": {
-      "date": "2026-11-28",
-      "title": "Passkey blues",
-      "source": "hackernews"
-    },
-    "6eaa9ee99079e3af": {
-      "date": "2026-11-28",
-      "title": "Cyberpunk Television Shows",
-      "source": "hackernews"
-    },
-    "ec6ed36cf2f8e74a": {
-      "date": "2026-11-28",
-      "title": "Thinking on Constrained Deployments: Gemma E4B on 4GB 1650",
-      "source": "devto"
-    },
-    "21dfc4d5206b2484": {
-      "date": "2026-11-28",
-      "title": "Porting an ADK Research and Judge Loop to Strands on Bedrock AgentCore, With A2A 1.x",
-      "source": "devto"
-    },
-    "f44fded8b37c9417": {
-      "date": "2026-11-28",
-      "title": "How to Add Crash Reporting and Session Replay to a React Native App",
-      "source": "devto"
-    },
-    "20e0bc09d36dd6c6": {
-      "date": "2026-11-28",
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "source": "hackernews"
-    },
-    "5f5cc23b7cd12d32": {
-      "date": "2026-11-28",
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "source": "hackernews"
-    },
-    "1946c80e46bc1896": {
-      "date": "2026-11-28",
-      "title": "Knuth: Moratorium on Error Reports",
-      "source": "hackernews"
-    },
-    "2b16dca40ff43e4e": {
-      "date": "2026-11-28",
-      "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-      "source": "hackernews"
-    },
-    "f6a54a9f484939f1": {
-      "date": "2026-11-28",
-      "title": "Sydney Fire Ant Infestation",
-      "source": "hackernews"
-    },
-    "73d1d4d63b6c6a8b": {
-      "date": "2026-11-28",
-      "title": "Coherent Energy Transformations: What elements can you make?",
-      "source": "hackernews"
-    },
-    "0db09ae5a7583521": {
-      "date": "2026-11-28",
-      "title": "Tano",
-      "source": "producthunt"
-    },
-    "a546c7045918f540": {
-      "date": "2026-11-28",
-      "title": "gutcheck",
-      "source": "producthunt"
-    },
-    "60fbb55db68f28d6": {
-      "date": "2026-11-28",
-      "title": "RankTheSearch",
-      "source": "producthunt"
-    },
-    "72dd0b87de3a68b9": {
-      "date": "2026-11-28",
-      "title": "NOVA",
-      "source": "producthunt"
-    },
-    "2e50c89f53ae4587": {
-      "date": "2026-11-28",
-      "title": "Bento",
-      "source": "producthunt"
-    },
-    "e4f58565668ae07e": {
-      "date": "2026-11-28",
-      "title": "Cognition SWE-2.1",
-      "source": "producthunt"
-    },
-    "c6549331daeadb07": {
-      "date": "2026-11-28",
-      "title": "Superrelay",
-      "source": "producthunt"
-    },
-    "03bb39e668f23501": {
-      "date": "2026-11-28",
-      "title": "ro",
-      "source": "producthunt"
-    },
-    "5ea7b3e32b53e5e1": {
-      "date": "2026-11-28",
-      "title": "I Opened My Diary to Solve His Problem. He Didn't Expect What He Saw.",
-      "source": "devto"
-    },
-    "04a41419efdfaaf7": {
-      "date": "2026-11-28",
-      "title": "One Developer, Five Roles",
-      "source": "devto"
-    },
-    "0db51e6bdd0bb3b8": {
-      "date": "2026-11-28",
-      "title": "Farewell",
-      "source": "hackernews"
-    },
-    "d09e8118739d86e7": {
-      "date": "2026-11-28",
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "source": "hackernews"
-    },
-    "2db2dbaeed8c4ad4": {
-      "date": "2026-11-28",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "source": "hackernews"
-    },
-    "8674f5254d6a7612": {
-      "date": "2026-11-28",
-      "title": "Diablo II",
-      "source": "hackernews"
-    },
-    "1cc1bfe473565ae5": {
-      "date": "2026-11-28",
-      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-      "source": "hackernews"
-    },
-    "87f08ba642653ee0": {
-      "date": "2026-11-28",
-      "title": "Two Sisters Tinctures, Now in Motion: An AI Ad Made with Migoo",
-      "source": "devto"
-    },
-    "b1440c9303d6644a": {
-      "date": "2026-11-28",
-      "title": "30 minutes, they said 😅",
-      "source": "devto"
-    },
-    "e400b7891ea4e250": {
-      "date": "2026-11-28",
-      "title": "Audible removes download option for purchased audiobooks",
-      "source": "hackernews"
-    },
-    "a21da8fb3e203227": {
-      "date": "2026-11-28",
-      "title": "Silently degrading the model's capabilities IS sabotage",
-      "source": "hackernews"
-    },
-    "1bd6705b792fea48": {
-      "date": "2026-11-28",
-      "title": "Physics Breakthrough Simulator",
-      "source": "hackernews"
-    },
-    "6df9fa92e3826420": {
-      "date": "2026-11-28",
-      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-      "source": "hackernews"
-    },
-    "e0924c9a2df9a8db": {
-      "date": "2026-11-28",
-      "title": "Computer Disease",
-      "source": "hackernews"
-    },
-    "7f8c0568a01a2e0c": {
-      "date": "2026-11-28",
-      "title": "GTA 6 Graphics Rendering: What We Know So Far",
-      "source": "hackernews"
-    },
-    "ac27b45d41392bee": {
-      "date": "2026-11-28",
-      "title": "The race is not inevitable",
-      "source": "hackernews"
-    },
-    "1492048b3fc0302e": {
-      "date": "2026-11-28",
-      "title": "Patrick Collison you are WRONG about street furniture!!!",
-      "source": "hackernews"
-    },
-    "0d73e125c3ff587b": {
-      "date": "2026-11-28",
-      "title": "airoom",
-      "source": "producthunt"
-    },
-    "b7666e52dcd190d9": {
-      "date": "2026-11-28",
-      "title": "What If Every AI Model Was a Pokémon? I Built It.",
-      "source": "devto"
-    },
-    "a46879c1cac5e3c5": {
-      "date": "2026-11-28",
-      "title": "I put a ghost on Kiro's Approve button",
-      "source": "devto"
-    },
-    "7ddd94c140fa824d": {
-      "date": "2026-11-28",
-      "title": "The Evolution of etcd Storage: A Distributed /etc in RAM (v0.1 - v0.4)",
-      "source": "devto"
-    },
-    "aba83dd96a1d772d": {
-      "date": "2026-11-28",
-      "title": "In Defense of the Software Factory",
-      "source": "devto"
-    },
-    "237b3857d1434ee7": {
-      "date": "2026-11-28",
-      "title": "Building The Wisp Family: Local Sub-30ms Code-Autocomplete Models Trained on One Mac",
-      "source": "devto"
-    },
-    "df1f915d7a9a2a3e": {
-      "date": "2026-11-28",
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "source": "hackernews"
-    },
-    "6cd974416386243a": {
-      "date": "2026-11-28",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "source": "hackernews"
-    },
-    "0471e892b71b790a": {
-      "date": "2026-11-28",
-      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-      "source": "hackernews"
-    },
-    "49dd66cd5806d279": {
-      "date": "2026-11-28",
-      "title": "PocketBase has moved off GitHub",
-      "source": "hackernews"
-    },
-    "347e66e8164dbc68": {
-      "date": "2026-11-28",
-      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-      "source": "hackernews"
-    },
-    "445f422a704d1b70": {
-      "date": "2026-11-28",
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "source": "hackernews"
-    },
-    "764111be6c7e4384": {
-      "date": "2026-11-28",
-      "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
-      "source": "devto"
-    },
-    "fdd9715d84543e9d": {
-      "date": "2026-11-28",
-      "title": "Per My Last Email.",
-      "source": "devto"
-    },
-    "50299f8299fceff8": {
-      "date": "2026-11-28",
-      "title": "I'm an AI engineer in Egypt. Here's what I've actually built.",
-      "source": "devto"
-    },
     "046699d5377fbbf6": {
       "date": "2026-11-29",
       "title": "The importance of understanding what the fuck is going on",
@@ -8740,6 +8455,41 @@
     "23237f48a87e1af4": {
       "date": "2026-12-28",
       "title": "Sometimes, the best learning resource is another curious person.",
+      "source": "devto"
+    },
+    "b476f39c8c4729da": {
+      "date": "2026-12-29",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "source": "hackernews"
+    },
+    "355d647bfaee46e8": {
+      "date": "2026-12-29",
+      "title": "Humane",
+      "source": "hackernews"
+    },
+    "938af9866a0e0174": {
+      "date": "2026-12-29",
+      "title": "OpenRouter for Uncensored Models",
+      "source": "hackernews"
+    },
+    "b12aa1c5bccc4c32": {
+      "date": "2026-12-29",
+      "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+      "source": "devto"
+    },
+    "e23dddcb1c0861ac": {
+      "date": "2026-12-29",
+      "title": "What happens when you resize a running DigitalOcean Droplet",
+      "source": "devto"
+    },
+    "7d9e18a53cd313b4": {
+      "date": "2026-12-29",
+      "title": "Nobody Writes Epitaphs Anymore",
+      "source": "devto"
+    },
+    "4eb3eac49cdeb33f": {
+      "date": "2026-12-29",
+      "title": "I hid seven bits in a lowercase g. Then I deleted it.",
       "source": "devto"
     }
   }
