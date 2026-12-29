@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-29T12:39:51.911524",
+  "last_updated": "2026-12-29T12:58:03.320668",
   "sent_items": {
     "046699d5377fbbf6": {
       "date": "2026-11-29",
@@ -8611,6 +8611,21 @@
       "date": "2026-12-29",
       "title": "pbakaus / impeccable",
       "source": "github"
+    },
+    "9554e43a0c7da336": {
+      "date": "2026-12-29",
+      "title": "Andromedus",
+      "source": "producthunt"
+    },
+    "201412b6b0487d55": {
+      "date": "2026-12-29",
+      "title": "TinyASR by Telegram",
+      "source": "producthunt"
+    },
+    "7313bd3790af8cbe": {
+      "date": "2026-12-29",
+      "title": "Dinghy Chat",
+      "source": "producthunt"
     }
   }
 }
