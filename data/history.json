@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-29T04:05:41.958460",
+  "last_updated": "2026-12-29T12:39:51.911524",
   "sent_items": {
     "046699d5377fbbf6": {
       "date": "2026-11-29",
@@ -8491,6 +8491,126 @@
       "date": "2026-12-29",
       "title": "I hid seven bits in a lowercase g. Then I deleted it.",
       "source": "devto"
+    },
+    "c41c440b86bcdbd4": {
+      "date": "2026-12-29",
+      "title": "Removing a fraud prevention test from Claude",
+      "source": "hackernews"
+    },
+    "d9d89a00c725b045": {
+      "date": "2026-12-29",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "source": "hackernews"
+    },
+    "3e7fe3994f51b64b": {
+      "date": "2026-12-29",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "source": "hackernews"
+    },
+    "6ffc0c8594378123": {
+      "date": "2026-12-29",
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "source": "hackernews"
+    },
+    "28b57513ec97c5f8": {
+      "date": "2026-12-29",
+      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "source": "hackernews"
+    },
+    "323a8e7f62c2a314": {
+      "date": "2026-12-29",
+      "title": "Ask by AllthingsPM",
+      "source": "producthunt"
+    },
+    "859fa9c64b4dcc51": {
+      "date": "2026-12-29",
+      "title": "Rimlet",
+      "source": "producthunt"
+    },
+    "d97019002fdbdc88": {
+      "date": "2026-12-29",
+      "title": "MiniArtisan",
+      "source": "producthunt"
+    },
+    "7bd374441b5064f3": {
+      "date": "2026-12-29",
+      "title": "Latte",
+      "source": "producthunt"
+    },
+    "c9be0ee9ea4691f2": {
+      "date": "2026-12-29",
+      "title": "Cloudy",
+      "source": "producthunt"
+    },
+    "1b0d60662d14d4c0": {
+      "date": "2026-12-29",
+      "title": "Nuko",
+      "source": "producthunt"
+    },
+    "eccfcc5ea46fd362": {
+      "date": "2026-12-29",
+      "title": "ClipStyles",
+      "source": "producthunt"
+    },
+    "0a3005c2a4164754": {
+      "date": "2026-12-29",
+      "title": "Jife",
+      "source": "producthunt"
+    },
+    "6195b454b7077a1a": {
+      "date": "2026-12-29",
+      "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
+      "source": "devto"
+    },
+    "ac7de73e568cb0c2": {
+      "date": "2026-12-29",
+      "title": "Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree",
+      "source": "devto"
+    },
+    "93bfd980ae23c7ec": {
+      "date": "2026-12-29",
+      "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+      "source": "devto"
+    },
+    "13e41d78388894fa": {
+      "date": "2026-12-29",
+      "title": "Hand Out a Link, Approve Your Beta Testers Later",
+      "source": "devto"
+    },
+    "f186d7f4596c2dff": {
+      "date": "2026-12-29",
+      "title": "Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React",
+      "source": "devto"
+    },
+    "1f90cf074758398b": {
+      "date": "2026-12-29",
+      "title": "Four lines in OpenSSH's changelog I decided to test",
+      "source": "devto"
+    },
+    "486b25a765a59156": {
+      "date": "2026-12-29",
+      "title": "The Voice Agent Best Practices Skill",
+      "source": "devto"
+    },
+    "cc5571b7b30ba41f": {
+      "date": "2026-12-29",
+      "title": "Before You Let Your Agent Cook, Blow Its Mind",
+      "source": "devto"
+    },
+    "3e548f05b94594c4": {
+      "date": "2026-12-29",
+      "title": "shinyobjectz / raea",
+      "source": "github"
+    },
+    "d7078bd140381c80": {
+      "date": "2026-12-29",
+      "title": "infiniflow / ragflow",
+      "source": "github"
+    },
+    "be8acfaf11180d2a": {
+      "date": "2026-12-29",
+      "title": "pbakaus / impeccable",
+      "source": "github"
     }
   }
 }
