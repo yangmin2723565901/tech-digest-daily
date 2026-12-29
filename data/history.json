@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-29T12:58:03.320668",
+  "last_updated": "2026-12-29T20:28:10.216018",
   "sent_items": {
     "046699d5377fbbf6": {
       "date": "2026-11-29",
@@ -8626,6 +8626,96 @@
       "date": "2026-12-29",
       "title": "Dinghy Chat",
       "source": "producthunt"
+    },
+    "0a3614bbc5e28baf": {
+      "date": "2026-12-29",
+      "title": "Wee Woo",
+      "source": "producthunt"
+    },
+    "d70fe09b06e0461a": {
+      "date": "2026-12-29",
+      "title": "NVIDIA Open Computer Agent (NOCA)",
+      "source": "producthunt"
+    },
+    "dcf91714e9a8b526": {
+      "date": "2026-12-29",
+      "title": "Step Code",
+      "source": "producthunt"
+    },
+    "63cef4fba8634b78": {
+      "date": "2026-12-29",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "source": "hackernews"
+    },
+    "3c708f969da5dbce": {
+      "date": "2026-12-29",
+      "title": "Europe's Electricity, Live",
+      "source": "hackernews"
+    },
+    "6fd7d68b957706ab": {
+      "date": "2026-12-29",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "source": "hackernews"
+    },
+    "c0f88f2fbf8a3cc0": {
+      "date": "2026-12-29",
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "source": "hackernews"
+    },
+    "0254970be368f413": {
+      "date": "2026-12-29",
+      "title": "Building language models from scratch [video]",
+      "source": "hackernews"
+    },
+    "3cff5380de8d8be3": {
+      "date": "2026-12-29",
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "source": "hackernews"
+    },
+    "7647ce32842c8c67": {
+      "date": "2026-12-29",
+      "title": "SBCL 2.7.0 Released",
+      "source": "hackernews"
+    },
+    "85f0b64df23526b6": {
+      "date": "2026-12-29",
+      "title": "Discovery of radio emission from the exoplanet β Pictoris b",
+      "source": "hackernews"
+    },
+    "c9b34351c5439b20": {
+      "date": "2026-12-29",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "source": "hackernews"
+    },
+    "1630177dc210c41c": {
+      "date": "2026-12-29",
+      "title": "An Open-Source Rust GPU Driver in Early Alpha Runs Gemma 4 Within 5% of NVIDIA's",
+      "source": "devto"
+    },
+    "3355fc4cfc47f35d": {
+      "date": "2026-12-29",
+      "title": "My AI agent said it cleared two queues. It never made the call.",
+      "source": "devto"
+    },
+    "cfff035dc2d02028": {
+      "date": "2026-12-29",
+      "title": "mouse click test",
+      "source": "devto"
+    },
+    "8f9dfa485af15d57": {
+      "date": "2026-12-29",
+      "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
+      "source": "devto"
+    },
+    "46d5abf68c1f0c62": {
+      "date": "2026-12-29",
+      "title": "OpenAI's researchers couldn't say what their own AI agents decided",
+      "source": "devto"
+    },
+    "98c6dbde28a0be56": {
+      "date": "2026-12-29",
+      "title": "Why Does MLflow Return Empty Spans? A TypeScript Reproduction",
+      "source": "devto"
     }
   }
 }
