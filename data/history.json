@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-30T01:33:32.079870",
+  "last_updated": "2026-12-30T08:34:24.986717",
   "sent_items": {
     "726cb17a94282561": {
       "date": "2026-11-30",
@@ -8490,6 +8490,76 @@
     "62e38b72370b5bd7": {
       "date": "2026-12-30",
       "title": "When Content Becomes Abundant, What Happens to Its Value?",
+      "source": "devto"
+    },
+    "7d665f009faa6162": {
+      "date": "2026-12-30",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "source": "hackernews"
+    },
+    "ff6b64ca32c8ad09": {
+      "date": "2026-12-30",
+      "title": "Beating Neural Nets with Code",
+      "source": "hackernews"
+    },
+    "e8028158d337424f": {
+      "date": "2026-12-30",
+      "title": "Surging electricity investment is transforming life in the global south",
+      "source": "hackernews"
+    },
+    "7c47fd8b72aa4655": {
+      "date": "2026-12-30",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "source": "hackernews"
+    },
+    "227da8d41e9e167b": {
+      "date": "2026-12-30",
+      "title": "AI USB Hub",
+      "source": "producthunt"
+    },
+    "7d6b1c89624294f5": {
+      "date": "2026-12-30",
+      "title": "workflou",
+      "source": "producthunt"
+    },
+    "85d045aa866395a9": {
+      "date": "2026-12-30",
+      "title": "Tesser",
+      "source": "producthunt"
+    },
+    "5ea77293c17838db": {
+      "date": "2026-12-30",
+      "title": "Left on README",
+      "source": "producthunt"
+    },
+    "5365f691c2758376": {
+      "date": "2026-12-30",
+      "title": "YapShelf",
+      "source": "producthunt"
+    },
+    "93c974cce82e96b6": {
+      "date": "2026-12-30",
+      "title": "Anvil",
+      "source": "producthunt"
+    },
+    "d76276c739583412": {
+      "date": "2026-12-30",
+      "title": "TapeREC - Cassette Memo",
+      "source": "producthunt"
+    },
+    "6c266548ddc0a768": {
+      "date": "2026-12-30",
+      "title": "Who’s at Your Table? Come Sit for a While at The Third Cup",
+      "source": "devto"
+    },
+    "0014001e23afa9bf": {
+      "date": "2026-12-30",
+      "title": "Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions",
+      "source": "devto"
+    },
+    "a1753e6be487d207": {
+      "date": "2026-12-30",
+      "title": "My agent team costs 3.3x one chat. Here is what it bought.",
       "source": "devto"
     }
   }
