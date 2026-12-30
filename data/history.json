@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-30T08:34:24.986717",
+  "last_updated": "2026-12-30T12:10:45.398920",
   "sent_items": {
     "726cb17a94282561": {
       "date": "2026-11-30",
@@ -8561,6 +8561,66 @@
       "date": "2026-12-30",
       "title": "My agent team costs 3.3x one chat. Here is what it bought.",
       "source": "devto"
+    },
+    "7fe94fd60f5fa183": {
+      "date": "2026-12-30",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "source": "hackernews"
+    },
+    "4cdbcd4063b27c19": {
+      "date": "2026-12-30",
+      "title": "Ttf.wtf – Lying with Ligatures",
+      "source": "hackernews"
+    },
+    "888991909939fe17": {
+      "date": "2026-12-30",
+      "title": "Remote for Aware Sessions",
+      "source": "producthunt"
+    },
+    "c6cbc406c2b44563": {
+      "date": "2026-12-30",
+      "title": "Wislet",
+      "source": "producthunt"
+    },
+    "ad139dbc7ca7b90a": {
+      "date": "2026-12-30",
+      "title": "CPM-o Desktop",
+      "source": "producthunt"
+    },
+    "6afd3da937307a72": {
+      "date": "2026-12-30",
+      "title": "Bloodmotion",
+      "source": "producthunt"
+    },
+    "4c266752fd8549e8": {
+      "date": "2026-12-30",
+      "title": "GitHub Copilot Automations for JetBrains",
+      "source": "producthunt"
+    },
+    "21302fb12d0b2e2d": {
+      "date": "2026-12-30",
+      "title": "cursor / plugins",
+      "source": "github"
+    },
+    "78ddb48b10aef7ae": {
+      "date": "2026-12-30",
+      "title": "OpenBMB / VoxCPM",
+      "source": "github"
+    },
+    "7344796a1c663646": {
+      "date": "2026-12-30",
+      "title": "coreyhaines31 / marketingskills",
+      "source": "github"
+    },
+    "49a1c7e387a4e695": {
+      "date": "2026-12-30",
+      "title": "firecrawl / firecrawl",
+      "source": "github"
+    },
+    "3b20bea83af5247c": {
+      "date": "2026-12-30",
+      "title": "physicsdolphin / nv-uefi-unlocker",
+      "source": "github"
     }
   }
 }
