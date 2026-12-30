@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-30T17:38:11.801183",
+  "last_updated": "2026-12-30T22:26:00.469966",
   "sent_items": {
     "726cb17a94282561": {
       "date": "2026-11-30",
@@ -8685,6 +8685,71 @@
     "b5af93fa7d4d1804": {
       "date": "2026-12-30",
       "title": "A Clean MLflow Preview Can Still Hide the Original Input",
+      "source": "devto"
+    },
+    "20a8452fad606787": {
+      "date": "2026-12-30",
+      "title": "Outpost",
+      "source": "producthunt"
+    },
+    "1f71e3854dd54990": {
+      "date": "2026-12-30",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "source": "hackernews"
+    },
+    "846821535b5fe282": {
+      "date": "2026-12-30",
+      "title": "Down the USB-C rabbit hole",
+      "source": "hackernews"
+    },
+    "7e01014b3817d754": {
+      "date": "2026-12-30",
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "source": "hackernews"
+    },
+    "2c5b9332fe7a5ba8": {
+      "date": "2026-12-30",
+      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+      "source": "hackernews"
+    },
+    "cfb022063f50e013": {
+      "date": "2026-12-30",
+      "title": "Terminal Graphics Kit",
+      "source": "hackernews"
+    },
+    "a60a84a0948056c5": {
+      "date": "2026-12-30",
+      "title": "My Dinner with Rasputin (1924)",
+      "source": "hackernews"
+    },
+    "ac0aa46e46e527b1": {
+      "date": "2026-12-30",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "source": "hackernews"
+    },
+    "b25f716a087a5b50": {
+      "date": "2026-12-30",
+      "title": "Grace: a systems language that proves its own code",
+      "source": "hackernews"
+    },
+    "4d5e27d6eb085e5d": {
+      "date": "2026-12-30",
+      "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+      "source": "devto"
+    },
+    "8229c246ca9a8645": {
+      "date": "2026-12-30",
+      "title": "I tracked down what happened to the studio behind Sony's 2009 Indian PS2 game",
+      "source": "devto"
+    },
+    "d655f55346bd4fcc": {
+      "date": "2026-12-30",
+      "title": "When should each of us leave to be there at 19:00?",
+      "source": "devto"
+    },
+    "f60fad1270ad4d38": {
+      "date": "2026-12-30",
+      "title": "5 ways to build a habit in 2027 (that's still alive in February)",
       "source": "devto"
     }
   }
