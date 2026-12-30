@@ -1,282 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-29T20:28:10.216018",
+  "last_updated": "2026-12-30T01:33:32.079870",
   "sent_items": {
-    "046699d5377fbbf6": {
-      "date": "2026-11-29",
-      "title": "The importance of understanding what the fuck is going on",
-      "source": "hackernews"
-    },
-    "323e299e2a1cd4ea": {
-      "date": "2026-11-29",
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "source": "hackernews"
-    },
-    "fe8efe20376f3db5": {
-      "date": "2026-11-29",
-      "title": "Optimizing Rustc's next trait solver",
-      "source": "hackernews"
-    },
-    "bea8d666256d76ae": {
-      "date": "2026-11-29",
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "source": "hackernews"
-    },
-    "6e6bf811ac0e255c": {
-      "date": "2026-11-29",
-      "title": "The Rise of Low Precision Floating Point",
-      "source": "hackernews"
-    },
-    "f4fcd1ca20842430": {
-      "date": "2026-11-29",
-      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-      "source": "hackernews"
-    },
-    "f903181cdafb343b": {
-      "date": "2026-11-29",
-      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-      "source": "hackernews"
-    },
-    "642ecc3b531ae116": {
-      "date": "2026-11-29",
-      "title": "Can AI agents maintain our software architecture documentation?",
-      "source": "devto"
-    },
-    "2f976c07e66eb59d": {
-      "date": "2026-11-29",
-      "title": "Your MCP tool is an API for an unreliable caller",
-      "source": "devto"
-    },
-    "d24cf7cdb90d4b1d": {
-      "date": "2026-11-29",
-      "title": "Build a Portfolio That Opens Doors and Launch It as a Website with AI.",
-      "source": "devto"
-    },
-    "eb04afdfa90f4044": {
-      "date": "2026-11-29",
-      "title": "Back to Programming: One Year, Three Continents, and a Little Rust",
-      "source": "devto"
-    },
-    "a0b316801db54e38": {
-      "date": "2026-11-29",
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "source": "hackernews"
-    },
-    "914adc758fd7021b": {
-      "date": "2026-11-29",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "source": "hackernews"
-    },
-    "b2b0d1c40d36a9e6": {
-      "date": "2026-11-29",
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "source": "hackernews"
-    },
-    "3c2af98f4acd5ed6": {
-      "date": "2026-11-29",
-      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-      "source": "hackernews"
-    },
-    "20fe8b50cff12be6": {
-      "date": "2026-11-29",
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "source": "hackernews"
-    },
-    "656e0664c545837f": {
-      "date": "2026-11-29",
-      "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
-      "source": "hackernews"
-    },
-    "b4309d2225dfd343": {
-      "date": "2026-11-29",
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "source": "hackernews"
-    },
-    "db7912174b3fb33d": {
-      "date": "2026-11-29",
-      "title": "Disk Utility needs loving care and attention",
-      "source": "hackernews"
-    },
-    "9ae75ec39219d890": {
-      "date": "2026-11-29",
-      "title": "An exhaustive review of design tool hover areas",
-      "source": "hackernews"
-    },
-    "cb368831e1af9408": {
-      "date": "2026-11-29",
-      "title": "PostMount",
-      "source": "producthunt"
-    },
-    "beefe3e023c0b041": {
-      "date": "2026-11-29",
-      "title": "Nextcloud Office Desktop",
-      "source": "producthunt"
-    },
-    "82c4e51005f39c22": {
-      "date": "2026-11-29",
-      "title": "Rudimate",
-      "source": "producthunt"
-    },
-    "adf13b6386f08ad0": {
-      "date": "2026-11-29",
-      "title": "T-Scriptor for iPhone & iPad",
-      "source": "producthunt"
-    },
-    "3ff845b8a0dd4517": {
-      "date": "2026-11-29",
-      "title": "Aide",
-      "source": "producthunt"
-    },
-    "bc727c3bfe4e6e22": {
-      "date": "2026-11-29",
-      "title": "GLM-5.4",
-      "source": "producthunt"
-    },
-    "d4e408f348b92524": {
-      "date": "2026-11-29",
-      "title": "mellow",
-      "source": "producthunt"
-    },
-    "ee7ce57d4d479e12": {
-      "date": "2026-11-29",
-      "title": "Bobble.do",
-      "source": "producthunt"
-    },
-    "5c822cadb22e885e": {
-      "date": "2026-11-29",
-      "title": "Node can finally mask WebSocket frames without a native addon",
-      "source": "devto"
-    },
-    "8dad5d466a070080": {
-      "date": "2026-11-29",
-      "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
-      "source": "devto"
-    },
-    "af6cb4e16589d43e": {
-      "date": "2026-11-29",
-      "title": "Why I Moved Some of My Packages from Python to Rust",
-      "source": "devto"
-    },
-    "7ab61205debb3c03": {
-      "date": "2026-11-29",
-      "title": "Google account banned due to Gemini usage",
-      "source": "hackernews"
-    },
-    "8148c3dcc18f9fdf": {
-      "date": "2026-11-29",
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "source": "hackernews"
-    },
-    "16d47e3eaa30a4f4": {
-      "date": "2026-11-29",
-      "title": "Your family should have a shared two-factor authentication code",
-      "source": "hackernews"
-    },
-    "cd11586c43073d6d": {
-      "date": "2026-11-29",
-      "title": "Voice Cursor",
-      "source": "producthunt"
-    },
-    "a9f703c06df23ec9": {
-      "date": "2026-11-29",
-      "title": "Yalqen Browser",
-      "source": "producthunt"
-    },
-    "436df540586f60df": {
-      "date": "2026-11-29",
-      "title": "DissNation",
-      "source": "producthunt"
-    },
-    "3dc084713f9ccabf": {
-      "date": "2026-11-29",
-      "title": "🐾 DEV Pet Corner #8: Show Us Your Pets!",
-      "source": "devto"
-    },
-    "87bd0ec62fe49d80": {
-      "date": "2026-11-29",
-      "title": "I planted 7 bugs in my Terraform for local LLMs to find. The best find was one I didn't plant.",
-      "source": "devto"
-    },
-    "0c0069559b9cb2f8": {
-      "date": "2026-11-29",
-      "title": "Why I can't sell you a €1 email inbox",
-      "source": "hackernews"
-    },
-    "391a8805ce46d4e1": {
-      "date": "2026-11-29",
-      "title": "If you want failover to work well, use it often",
-      "source": "hackernews"
-    },
-    "9a5961f7f12fd285": {
-      "date": "2026-11-29",
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "source": "hackernews"
-    },
-    "3f44aef14997cbf3": {
-      "date": "2026-11-29",
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "source": "hackernews"
-    },
-    "648ac0e95385574d": {
-      "date": "2026-11-29",
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "source": "hackernews"
-    },
-    "08c29f83f3faab57": {
-      "date": "2026-11-29",
-      "title": "I Fucking Hate Snaps",
-      "source": "hackernews"
-    },
-    "4522925eae48c4e3": {
-      "date": "2026-11-29",
-      "title": "Microplastics in household dust",
-      "source": "hackernews"
-    },
-    "a640df61b0d8f27a": {
-      "date": "2026-11-29",
-      "title": "How the US Economy Works – an interactive map",
-      "source": "hackernews"
-    },
-    "0630ccfa5dadc9cb": {
-      "date": "2026-11-29",
-      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-      "source": "hackernews"
-    },
-    "78ce8c3ef6e6767c": {
-      "date": "2026-11-29",
-      "title": "Pulldog",
-      "source": "producthunt"
-    },
-    "57e9f2243c27490f": {
-      "date": "2026-11-29",
-      "title": "🍲 Welcome to the OSS Potluck Party! 🎉",
-      "source": "devto"
-    },
-    "b4c10eee651dc093": {
-      "date": "2026-11-29",
-      "title": "I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly ",
-      "source": "devto"
-    },
-    "21cff4b3dc2fd2e6": {
-      "date": "2026-11-29",
-      "title": "No model grades the model. Then who grades the gate?",
-      "source": "devto"
-    },
-    "2e936e9b1f12221c": {
-      "date": "2026-11-29",
-      "title": "A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome",
-      "source": "devto"
-    },
-    "958c4c231e391193": {
-      "date": "2026-11-29",
-      "title": "C# 15 Unpacked: Collection Expressions Finally Take Arguments",
-      "source": "devto"
-    },
-    "a12538f01d65afe0": {
-      "date": "2026-11-29",
-      "title": "Day 95: An Empty List That Is True and an Empty List That Is Not",
-      "source": "devto"
-    },
     "726cb17a94282561": {
       "date": "2026-11-30",
       "title": "Banned from Google?",
@@ -8715,6 +8440,56 @@
     "98c6dbde28a0be56": {
       "date": "2026-12-29",
       "title": "Why Does MLflow Return Empty Spans? A TypeScript Reproduction",
+      "source": "devto"
+    },
+    "67943802fdc83b0b": {
+      "date": "2026-12-30",
+      "title": "Why is everyone making the same game?",
+      "source": "hackernews"
+    },
+    "b710b61dbc4d0f62": {
+      "date": "2026-12-30",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "source": "hackernews"
+    },
+    "5008a886173f082f": {
+      "date": "2026-12-30",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "source": "hackernews"
+    },
+    "0f204de7a40623da": {
+      "date": "2026-12-30",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "source": "hackernews"
+    },
+    "1ee63e379e382659": {
+      "date": "2026-12-30",
+      "title": "The next wave of software innovation will come from removing layers",
+      "source": "hackernews"
+    },
+    "8c4761e612c6b4d5": {
+      "date": "2026-12-30",
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "source": "hackernews"
+    },
+    "46a5b21429035370": {
+      "date": "2026-12-30",
+      "title": "Building a joyful and extensive font-testing machine",
+      "source": "hackernews"
+    },
+    "809c602d4c1fa4d2": {
+      "date": "2026-12-30",
+      "title": "SwapCap",
+      "source": "producthunt"
+    },
+    "1c6d5be570d24852": {
+      "date": "2026-12-30",
+      "title": "CI/CD is underrated",
+      "source": "devto"
+    },
+    "62e38b72370b5bd7": {
+      "date": "2026-12-30",
+      "title": "When Content Becomes Abundant, What Happens to Its Value?",
       "source": "devto"
     }
   }
