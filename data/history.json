@@ -1,227 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-30T22:26:00.469966",
+  "last_updated": "2026-12-31T03:00:39.560052",
   "sent_items": {
-    "726cb17a94282561": {
-      "date": "2026-11-30",
-      "title": "Banned from Google?",
-      "source": "hackernews"
-    },
-    "46f4a8a1bb1e495e": {
-      "date": "2026-11-30",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "source": "hackernews"
-    },
-    "39ddf24b717da94f": {
-      "date": "2026-11-30",
-      "title": "Claude and I found a dwarf planet candidate",
-      "source": "hackernews"
-    },
-    "04048d64bc691229": {
-      "date": "2026-11-30",
-      "title": "Post-Quantum Encryption Adoption",
-      "source": "hackernews"
-    },
-    "36ed469d2d4e8172": {
-      "date": "2026-11-30",
-      "title": "Self-hosted software development factory",
-      "source": "hackernews"
-    },
-    "56047620beb78009": {
-      "date": "2026-11-30",
-      "title": "Cyanobacterium can adapt to simulated Martian conditions",
-      "source": "hackernews"
-    },
-    "4110d6929546353f": {
-      "date": "2026-11-30",
-      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
-      "source": "hackernews"
-    },
-    "61294944bcec8a81": {
-      "date": "2026-11-30",
-      "title": "How to Brew Solar Powered Coffee",
-      "source": "hackernews"
-    },
-    "103858afdf4e900e": {
-      "date": "2026-11-30",
-      "title": "DeskVac",
-      "source": "producthunt"
-    },
-    "e02ac0a0191bf502": {
-      "date": "2026-11-30",
-      "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
-      "source": "devto"
-    },
-    "8380a778f3d0a992": {
-      "date": "2026-11-30",
-      "title": "BeeLadybug: born from a daydream",
-      "source": "devto"
-    },
-    "2ada430cf63704df": {
-      "date": "2026-11-30",
-      "title": "fastn",
-      "source": "producthunt"
-    },
-    "9f3474ac9e76b38d": {
-      "date": "2026-11-30",
-      "title": "Trophy 2.0",
-      "source": "producthunt"
-    },
-    "02a676a83fa6f5e6": {
-      "date": "2026-11-30",
-      "title": "nullfar",
-      "source": "producthunt"
-    },
-    "ddce92d7aaf807de": {
-      "date": "2026-11-30",
-      "title": "Stackpulse",
-      "source": "producthunt"
-    },
-    "cf54c72bb5f87bb0": {
-      "date": "2026-11-30",
-      "title": "not24get.me",
-      "source": "producthunt"
-    },
-    "3d3bafd9da32ccce": {
-      "date": "2026-11-30",
-      "title": "August Cyber",
-      "source": "producthunt"
-    },
-    "b1d367c4bb29e7b1": {
-      "date": "2026-11-30",
-      "title": "AdCtrl",
-      "source": "producthunt"
-    },
-    "7a5ad53b632b4dbd": {
-      "date": "2026-11-30",
-      "title": "Parallel AI for Google Ads",
-      "source": "producthunt"
-    },
-    "49ea31092dc4bd88": {
-      "date": "2026-11-30",
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "source": "hackernews"
-    },
-    "482595392a615ffb": {
-      "date": "2026-11-30",
-      "title": "Sudoku's Hidden Rule",
-      "source": "hackernews"
-    },
-    "e57e928bc3d250c3": {
-      "date": "2026-11-30",
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "source": "hackernews"
-    },
-    "3cbb0093f4402b2d": {
-      "date": "2026-11-30",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-      "source": "hackernews"
-    },
-    "73868ef479b886e3": {
-      "date": "2026-11-30",
-      "title": "The state of Rust allocators in 2026: stabilised",
-      "source": "hackernews"
-    },
-    "2cbe99a8401724ae": {
-      "date": "2026-11-30",
-      "title": "Roc version 0.1.0, eight years in the making",
-      "source": "hackernews"
-    },
-    "13127ea593fad836": {
-      "date": "2026-11-30",
-      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
-      "source": "hackernews"
-    },
-    "9df69e6cacc0f91a": {
-      "date": "2026-11-30",
-      "title": "Zen of Palm (2003) [pdf]",
-      "source": "hackernews"
-    },
-    "fe3de3b231b05270": {
-      "date": "2026-11-30",
-      "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
-      "source": "hackernews"
-    },
-    "e100c2642280c986": {
-      "date": "2026-11-30",
-      "title": "Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance",
-      "source": "hackernews"
-    },
-    "d1ef801048399f88": {
-      "date": "2026-11-30",
-      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
-      "source": "devto"
-    },
-    "5bda4906946258f0": {
-      "date": "2026-11-30",
-      "title": "The Third Cup: Still Unfinished Things",
-      "source": "devto"
-    },
-    "590fe513b9601794": {
-      "date": "2026-11-30",
-      "title": "Meme Monday",
-      "source": "devto"
-    },
-    "76af65dfce97543b": {
-      "date": "2026-11-30",
-      "title": "How a Language Made Me Cry Before I Even Started Learning It",
-      "source": "devto"
-    },
-    "cd0f161f89b2c161": {
-      "date": "2026-11-30",
-      "title": "LiteLLM Rust vs Bifrost: Which AI Gateway Can Handle Production Traffic?",
-      "source": "devto"
-    },
-    "b7e942ef1c460646": {
-      "date": "2026-11-30",
-      "title": "Who Pages You When Your Incident Bot Breaks?",
-      "source": "devto"
-    },
-    "fcbc80ea83a45a41": {
-      "date": "2026-11-30",
-      "title": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
-      "source": "hackernews"
-    },
-    "2e6250d568cae778": {
-      "date": "2026-11-30",
-      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "source": "hackernews"
-    },
-    "2ba30bc34fc0ab0f": {
-      "date": "2026-11-30",
-      "title": "Letter to a Junior Technical Writer",
-      "source": "hackernews"
-    },
-    "96380e985f093394": {
-      "date": "2026-11-30",
-      "title": "The TV Mahjong Game: Straight and to the Point",
-      "source": "hackernews"
-    },
-    "3ae71ca393be344d": {
-      "date": "2026-11-30",
-      "title": "Kogvio 2.0",
-      "source": "producthunt"
-    },
-    "df9f1c37e1cc5b28": {
-      "date": "2026-11-30",
-      "title": "Velocity CMS",
-      "source": "producthunt"
-    },
-    "1202ce4b94e00b94": {
-      "date": "2026-11-30",
-      "title": "🗓️ Monthly Dev Report: November 2026",
-      "source": "devto"
-    },
-    "56fadcec54b75c63": {
-      "date": "2026-11-30",
-      "title": "ModelDex Hit 200+ Visitors — Here’s What I Shipped From Your Comments (v1.3.0)",
-      "source": "devto"
-    },
-    "dadb40914481465a": {
-      "date": "2026-11-30",
-      "title": "Why I Switched from Linux Mint to Debian 13 🐧",
-      "source": "devto"
-    },
     "ee05ccb0cb31f21b": {
       "date": "2026-12-01",
       "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
@@ -8750,6 +8530,51 @@
     "f60fad1270ad4d38": {
       "date": "2026-12-30",
       "title": "5 ways to build a habit in 2027 (that's still alive in February)",
+      "source": "devto"
+    },
+    "49c1761fc65471c8": {
+      "date": "2026-12-31",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "source": "hackernews"
+    },
+    "c04c8eb67735ebb6": {
+      "date": "2026-12-31",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "source": "hackernews"
+    },
+    "506b1178d2e0112c": {
+      "date": "2026-12-31",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "source": "hackernews"
+    },
+    "16475392b2f2bf8f": {
+      "date": "2026-12-31",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "source": "hackernews"
+    },
+    "2d0a33a758330418": {
+      "date": "2026-12-31",
+      "title": "Why I love Julia",
+      "source": "hackernews"
+    },
+    "2f9210996fedde72": {
+      "date": "2026-12-31",
+      "title": "Computer, Please",
+      "source": "hackernews"
+    },
+    "e9d5ce26a7e1b398": {
+      "date": "2026-12-31",
+      "title": "Embracing the Delulu in 2027",
+      "source": "devto"
+    },
+    "629eeb14d094beea": {
+      "date": "2026-12-31",
+      "title": "I Optimized My Database. Then PostgreSQL Made Me Ask Better Questions.",
+      "source": "devto"
+    },
+    "a7755154c52ce21c": {
+      "date": "2026-12-31",
+      "title": "Nobody Attacked My AI Agent. It Picked Up a Password Anyway",
       "source": "devto"
     }
   }
