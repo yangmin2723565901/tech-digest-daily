@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-31T18:50:15.428367",
+  "last_updated": "2026-12-31T23:57:42.502418",
   "sent_items": {
     "ee05ccb0cb31f21b": {
       "date": "2026-12-01",
@@ -8760,6 +8760,56 @@
     "19d36c35a2b5329f": {
       "date": "2026-12-31",
       "title": "I wanted to add borders to my GitHub README images automatically. Here is a small website I built. 😊",
+      "source": "devto"
+    },
+    "5298cbdfe27d4b96": {
+      "date": "2026-12-31",
+      "title": "Grok 5",
+      "source": "hackernews"
+    },
+    "dffbcd69ed014293": {
+      "date": "2026-12-31",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "source": "hackernews"
+    },
+    "f5cf5967c2873025": {
+      "date": "2026-12-31",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "source": "hackernews"
+    },
+    "efb3cc5a396d7352": {
+      "date": "2026-12-31",
+      "title": "Open Problems in History",
+      "source": "hackernews"
+    },
+    "cf3daedd6a624f43": {
+      "date": "2026-12-31",
+      "title": "No One Knows What's Coming",
+      "source": "hackernews"
+    },
+    "551d4a77ffc9bdc5": {
+      "date": "2026-12-31",
+      "title": "Fil-C Forks",
+      "source": "hackernews"
+    },
+    "52cbf072d2ab0ea3": {
+      "date": "2026-12-31",
+      "title": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
+      "source": "hackernews"
+    },
+    "3a48eef78de47556": {
+      "date": "2026-12-31",
+      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "source": "hackernews"
+    },
+    "f5a7b9ae00404edf": {
+      "date": "2026-12-31",
+      "title": "Monthly Dev Report: GRAND FINALE",
+      "source": "devto"
+    },
+    "8587058f937cd6de": {
+      "date": "2026-12-31",
+      "title": "When Should a Local Agent Test Write MLflow Feedback?",
       "source": "devto"
     }
   }
