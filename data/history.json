@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-31T03:00:39.560052",
+  "last_updated": "2026-12-31T11:05:43.046176",
   "sent_items": {
     "ee05ccb0cb31f21b": {
       "date": "2026-12-01",
@@ -8576,6 +8576,101 @@
       "date": "2026-12-31",
       "title": "Nobody Attacked My AI Agent. It Picked Up a Password Anyway",
       "source": "devto"
+    },
+    "eea0ff4136973bb8": {
+      "date": "2026-12-31",
+      "title": "Claude Sift Beacon Evidence",
+      "source": "hackernews"
+    },
+    "8e71a108d4db650a": {
+      "date": "2026-12-31",
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "source": "hackernews"
+    },
+    "f32c193eb55c6ac8": {
+      "date": "2026-12-31",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "source": "hackernews"
+    },
+    "782e967ec7e70eb9": {
+      "date": "2026-12-31",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "source": "hackernews"
+    },
+    "cd0de28b8383f167": {
+      "date": "2026-12-31",
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "source": "hackernews"
+    },
+    "c4f953af2e152157": {
+      "date": "2026-12-31",
+      "title": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
+      "source": "hackernews"
+    },
+    "7cb5ac7e32e4fc46": {
+      "date": "2026-12-31",
+      "title": "Unsloth Creative Studio",
+      "source": "producthunt"
+    },
+    "610fdb9f2b9a884a": {
+      "date": "2026-12-31",
+      "title": "0security",
+      "source": "producthunt"
+    },
+    "91702cafe55039f4": {
+      "date": "2026-12-31",
+      "title": "blood-dav",
+      "source": "producthunt"
+    },
+    "b58ffa21d36583e5": {
+      "date": "2026-12-31",
+      "title": "Firecrawl People Search",
+      "source": "producthunt"
+    },
+    "d8c5e11a1ddf2861": {
+      "date": "2026-12-31",
+      "title": "git-jukebox",
+      "source": "producthunt"
+    },
+    "0c395b5c58554d6c": {
+      "date": "2026-12-31",
+      "title": "In 2027, I Want to Ask “What Happened Next?” More Often",
+      "source": "devto"
+    },
+    "83307469159c42e6": {
+      "date": "2026-12-31",
+      "title": "2026: The Year I Found My Identity. The Year That Changed Everything. ❤️",
+      "source": "devto"
+    },
+    "f98d6555a1f0300e": {
+      "date": "2026-12-31",
+      "title": "The newest Claude is on AWS. If your data stays in the UK, you want the older one",
+      "source": "devto"
+    },
+    "4b1c7c797877f959": {
+      "date": "2026-12-31",
+      "title": "Building an N-Dimensional Autograd Engine in Pure Python (Zero NumPy, Zero PyTorch)",
+      "source": "devto"
+    },
+    "32d41bca1d59120c": {
+      "date": "2026-12-31",
+      "title": "soxoj / maigret",
+      "source": "github"
+    },
+    "6a3218732e1f489b": {
+      "date": "2026-12-31",
+      "title": "hatchet-dev / hatchet",
+      "source": "github"
+    },
+    "8715d70f7c6f5657": {
+      "date": "2026-12-31",
+      "title": "bytedance / deer-flow",
+      "source": "github"
+    },
+    "fd46f9049b4b951e": {
+      "date": "2026-12-31",
+      "title": "OpenBMB / MiniCPM-o",
+      "source": "github"
     }
   }
 }
