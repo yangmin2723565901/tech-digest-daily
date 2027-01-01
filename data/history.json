@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2027-01-01T13:06:13.678631",
+  "last_updated": "2027-01-01T13:56:09.060306",
   "sent_items": {
     "7f2ed0b99ea6d538": {
       "date": "2026-12-02",
@@ -8746,6 +8746,26 @@
       "date": "2027-01-01",
       "title": "DavidHDev / react-bits",
       "source": "github"
+    },
+    "ea934d3601c9a8ad": {
+      "date": "2027-01-01",
+      "title": "Graphify",
+      "source": "producthunt"
+    },
+    "752f73d81e8d5288": {
+      "date": "2027-01-01",
+      "title": "Kelvin",
+      "source": "producthunt"
+    },
+    "bb85457d16d0a45e": {
+      "date": "2027-01-01",
+      "title": "localhost has automatic subdomains",
+      "source": "hackernews"
+    },
+    "8c7c7c485f3ba0fe": {
+      "date": "2027-01-01",
+      "title": "I made a kabaddi game. It was too easy, then nauseating, then it froze for everyone",
+      "source": "devto"
     }
   }
 }
