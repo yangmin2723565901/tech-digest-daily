@@ -1,237 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-31T23:57:42.502418",
+  "last_updated": "2027-01-01T05:36:26.459001",
   "sent_items": {
-    "ee05ccb0cb31f21b": {
-      "date": "2026-12-01",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "source": "hackernews"
-    },
-    "6fe4d8f1e646b281": {
-      "date": "2026-12-01",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "source": "hackernews"
-    },
-    "98a009051d032f76": {
-      "date": "2026-12-01",
-      "title": "Best Buy will officially sell physical media in stores again",
-      "source": "hackernews"
-    },
-    "b5e5f9cdf7d82eb3": {
-      "date": "2026-12-01",
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "source": "hackernews"
-    },
-    "a3cf768beb04b02a": {
-      "date": "2026-12-01",
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "source": "hackernews"
-    },
-    "6eed03434833293f": {
-      "date": "2026-12-01",
-      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "source": "hackernews"
-    },
-    "2e01e60a6be4d82f": {
-      "date": "2026-12-01",
-      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "source": "hackernews"
-    },
-    "73b8a7ea39752560": {
-      "date": "2026-12-01",
-      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "source": "hackernews"
-    },
-    "d5671b2584847e09": {
-      "date": "2026-12-01",
-      "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
-      "source": "hackernews"
-    },
-    "b11fcc8ece4abe51": {
-      "date": "2026-12-01",
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "source": "hackernews"
-    },
-    "2053abf6a265f49c": {
-      "date": "2026-12-01",
-      "title": "HeyArlo",
-      "source": "producthunt"
-    },
-    "4099b7d7ceb1a826": {
-      "date": "2026-12-01",
-      "title": "Placeholder não é instrução: uma lição de UX no meu MVP",
-      "source": "devto"
-    },
-    "bc98f0b9f5018f84": {
-      "date": "2026-12-01",
-      "title": "2026 Developer Advent Calendars.",
-      "source": "devto"
-    },
-    "f07b71b69b0ae92a": {
-      "date": "2026-12-01",
-      "title": "What to do when users create multiple accounts to abuse your AI",
-      "source": "devto"
-    },
-    "af5c16b957191a98": {
-      "date": "2026-12-01",
-      "title": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?",
-      "source": "devto"
-    },
-    "993444833640d507": {
-      "date": "2026-12-01",
-      "title": "Should you split your agent's brain from its hands?",
-      "source": "devto"
-    },
-    "3d3a044859d719af": {
-      "date": "2026-12-01",
-      "title": "Dev Insights and Predictions and their Relevance",
-      "source": "devto"
-    },
-    "8d6dc08cb394bf45": {
-      "date": "2026-12-01",
-      "title": "What do you do when your side project stops being fun?",
-      "source": "devto"
-    },
-    "bc06204c311bf28f": {
-      "date": "2026-12-01",
-      "title": "AWS Quick Docs, Sheets & Slides",
-      "source": "producthunt"
-    },
-    "9f7f3676ab818234": {
-      "date": "2026-12-01",
-      "title": "Obvious",
-      "source": "producthunt"
-    },
-    "439cce19a5479c5a": {
-      "date": "2026-12-01",
-      "title": "Bare Page",
-      "source": "producthunt"
-    },
-    "2bd70440e7273ccf": {
-      "date": "2026-12-01",
-      "title": "Besydr",
-      "source": "producthunt"
-    },
-    "be6775bd35524056": {
-      "date": "2026-12-01",
-      "title": "Reckon",
-      "source": "producthunt"
-    },
-    "0cff7215e622292e": {
-      "date": "2026-12-01",
-      "title": "Inba : Slack for Agents & Humans",
-      "source": "producthunt"
-    },
-    "e5ac93b8c12d03d6": {
-      "date": "2026-12-01",
-      "title": "Mistral Clipstral",
-      "source": "producthunt"
-    },
-    "cf3788d18b9d10c9": {
-      "date": "2026-12-01",
-      "title": "Rho Incorporation",
-      "source": "producthunt"
-    },
-    "8d05515c5ba37a78": {
-      "date": "2026-12-01",
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "source": "hackernews"
-    },
-    "95e1018e60936654": {
-      "date": "2026-12-01",
-      "title": "Cryptopocalypse",
-      "source": "hackernews"
-    },
-    "82935bd2bc163df9": {
-      "date": "2026-12-01",
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "source": "hackernews"
-    },
-    "506640075bc515c5": {
-      "date": "2026-12-01",
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "source": "hackernews"
-    },
-    "4120e03c855e0740": {
-      "date": "2026-12-01",
-      "title": "Advent of Code 2026",
-      "source": "hackernews"
-    },
-    "21aab45e076fdb71": {
-      "date": "2026-12-01",
-      "title": "ATProto's private data protocol is now in beta",
-      "source": "hackernews"
-    },
-    "3ae6b34a79f6efbd": {
-      "date": "2026-12-01",
-      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-      "source": "hackernews"
-    },
-    "bba757b95aa667f1": {
-      "date": "2026-12-01",
-      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
-      "source": "hackernews"
-    },
-    "64735358d2a635d7": {
-      "date": "2026-12-01",
-      "title": "Unnatural Maths",
-      "source": "hackernews"
-    },
-    "39777dfa6e909275": {
-      "date": "2026-12-01",
-      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-      "source": "hackernews"
-    },
-    "fb9dac6334de3165": {
-      "date": "2026-12-01",
-      "title": "I didn't know what a \"git forge\" was until last month",
-      "source": "devto"
-    },
-    "18b674b6dba3c1a3": {
-      "date": "2026-12-01",
-      "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
-      "source": "devto"
-    },
-    "0e196c95b49f6216": {
-      "date": "2026-12-01",
-      "title": "Trying My Hand at Writing WGSL Shaders",
-      "source": "devto"
-    },
-    "7c045687e0232ca8": {
-      "date": "2026-12-01",
-      "title": "The Third Cup: Where Do I Go From Here?",
-      "source": "devto"
-    },
-    "e9d9d708b002cbe6": {
-      "date": "2026-12-01",
-      "title": "TorchTPU Performance: Execution Modes, XProf and Pallas Kernels",
-      "source": "devto"
-    },
-    "75f9c6a7b533a2d1": {
-      "date": "2026-12-01",
-      "title": "Your Network Is Your Net Worth. Does It Actually Matter?",
-      "source": "devto"
-    },
-    "3af11dd17f88a0c1": {
-      "date": "2026-12-01",
-      "title": "Connect Claude Code or Codex to a Raspberry Pi Without Sharing Your Password",
-      "source": "devto"
-    },
-    "3c714a2c34633a7d": {
-      "date": "2026-12-01",
-      "title": "Sealing My Own Experiment",
-      "source": "devto"
-    },
-    "cb8ab9ee8a5a4822": {
-      "date": "2026-12-01",
-      "title": "[Antigravity in Action] Building a Fully Automated Dev Team with Google Antigravity Swarm: Playbook ",
-      "source": "devto"
-    },
-    "8653f3a0b93b819c": {
-      "date": "2026-12-01",
-      "title": "My nightly backup job had been green for months. I never restored it once.",
-      "source": "devto"
-    },
     "7f2ed0b99ea6d538": {
       "date": "2026-12-02",
       "title": "Warren Buffett has died",
@@ -8810,6 +8580,56 @@
     "8587058f937cd6de": {
       "date": "2026-12-31",
       "title": "When Should a Local Agent Test Write MLflow Feedback?",
+      "source": "devto"
+    },
+    "659f4550117f754c": {
+      "date": "2027-01-01",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "source": "hackernews"
+    },
+    "fd66a0bac537490e": {
+      "date": "2027-01-01",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "source": "hackernews"
+    },
+    "aa7ae4a07a7b5116": {
+      "date": "2027-01-01",
+      "title": "Keeping SSH keys off my laptop",
+      "source": "hackernews"
+    },
+    "0aa2877dadf0d31c": {
+      "date": "2027-01-01",
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "source": "hackernews"
+    },
+    "ba71eca5c5b47e10": {
+      "date": "2027-01-01",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "source": "hackernews"
+    },
+    "513abe786d1e9228": {
+      "date": "2027-01-01",
+      "title": "Bliss lies on the other side of boredom",
+      "source": "hackernews"
+    },
+    "cfe3e9d1448bf419": {
+      "date": "2027-01-01",
+      "title": "The Joy of Kintsugi",
+      "source": "hackernews"
+    },
+    "80479ec9b9a06344": {
+      "date": "2027-01-01",
+      "title": "6 months in: thank you, DEV, and the over 10,000 of you",
+      "source": "devto"
+    },
+    "4d0d2ed7b8b62680": {
+      "date": "2027-01-01",
+      "title": "Happy New Year 2027 ☕ A Thank You, a Story and a Request to The Startup Cafe",
+      "source": "devto"
+    },
+    "c8b0cfb3578e9b0a": {
+      "date": "2027-01-01",
+      "title": "Stop Writing New Year's Dev Resolutions — Run a 30-Minute Career Post-Mortem Instead",
       "source": "devto"
     }
   }
