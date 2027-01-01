@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2027-01-01T05:36:26.459001",
+  "last_updated": "2027-01-01T13:06:13.678631",
   "sent_items": {
     "7f2ed0b99ea6d538": {
       "date": "2026-12-02",
@@ -8631,6 +8631,121 @@
       "date": "2027-01-01",
       "title": "Stop Writing New Year's Dev Resolutions — Run a 30-Minute Career Post-Mortem Instead",
       "source": "devto"
+    },
+    "a1c0dc4d478480fd": {
+      "date": "2027-01-01",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "source": "hackernews"
+    },
+    "8146ca9907da25b4": {
+      "date": "2027-01-01",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "source": "hackernews"
+    },
+    "3f92ec8cf34443d5": {
+      "date": "2027-01-01",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "source": "hackernews"
+    },
+    "0f1c15acbc248394": {
+      "date": "2027-01-01",
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "source": "hackernews"
+    },
+    "c72781d644154146": {
+      "date": "2027-01-01",
+      "title": "Lisp Interpreter in SQL (2025)",
+      "source": "hackernews"
+    },
+    "571099ea02ba8271": {
+      "date": "2027-01-01",
+      "title": "How not to release historic source code",
+      "source": "hackernews"
+    },
+    "e45bae4801ee8c98": {
+      "date": "2027-01-01",
+      "title": "Xiaomi-Robotics-2",
+      "source": "producthunt"
+    },
+    "d83cbc0adb62c9f6": {
+      "date": "2027-01-01",
+      "title": "mindmirror",
+      "source": "producthunt"
+    },
+    "b95eb43308784d3b": {
+      "date": "2027-01-01",
+      "title": "meadow",
+      "source": "producthunt"
+    },
+    "4bcebee9cdd1a83a": {
+      "date": "2027-01-01",
+      "title": "VM Bridge",
+      "source": "producthunt"
+    },
+    "75ca4c1d90ffe0a3": {
+      "date": "2027-01-01",
+      "title": "Blober.io",
+      "source": "producthunt"
+    },
+    "fc0259b7f4f42054": {
+      "date": "2027-01-01",
+      "title": "Convoza",
+      "source": "producthunt"
+    },
+    "0e030fce8bfe1769": {
+      "date": "2027-01-01",
+      "title": "Skope",
+      "source": "producthunt"
+    },
+    "74b69fbf66e0ffec": {
+      "date": "2027-01-01",
+      "title": "Metal",
+      "source": "producthunt"
+    },
+    "8c0ec1137ccfbdb5": {
+      "date": "2027-01-01",
+      "title": "I Turned 102 DEV Posts Into an Interactive Chinese Handscroll. The Last Page Is Yours.",
+      "source": "devto"
+    },
+    "10455051b0c775e2": {
+      "date": "2027-01-01",
+      "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
+      "source": "devto"
+    },
+    "2a2b6c89aaf9905e": {
+      "date": "2027-01-01",
+      "title": "DevSecOps Full Course on AWS: The Plan, the Tools and a Safe Budget",
+      "source": "devto"
+    },
+    "cc6198cb8b49496f": {
+      "date": "2027-01-01",
+      "title": "t8y2 / motty",
+      "source": "github"
+    },
+    "6920173d65fd847a": {
+      "date": "2027-01-01",
+      "title": "google / osv-scanner",
+      "source": "github"
+    },
+    "b4c1f3891d0e98fc": {
+      "date": "2027-01-01",
+      "title": "LadybirdBrowser / ladybird",
+      "source": "github"
+    },
+    "861d4c5ecdfff7a8": {
+      "date": "2027-01-01",
+      "title": "huggingface / speech-to-speech",
+      "source": "github"
+    },
+    "882ce923c486c28e": {
+      "date": "2027-01-01",
+      "title": "NVIDIA / SkillEvaluator",
+      "source": "github"
+    },
+    "2648ca5648c9a0a3": {
+      "date": "2027-01-01",
+      "title": "DavidHDev / react-bits",
+      "source": "github"
     }
   }
 }
