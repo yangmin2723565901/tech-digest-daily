@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2027-01-01T13:56:09.060306",
+  "last_updated": "2027-01-01T21:07:51.391185",
   "sent_items": {
     "7f2ed0b99ea6d538": {
       "date": "2026-12-02",
@@ -8765,6 +8765,101 @@
     "8c7c7c485f3ba0fe": {
       "date": "2027-01-01",
       "title": "I made a kabaddi game. It was too easy, then nauseating, then it froze for everyone",
+      "source": "devto"
+    },
+    "917a1a8254a7881d": {
+      "date": "2027-01-01",
+      "title": "TRELLIS.3",
+      "source": "hackernews"
+    },
+    "776438defddcd463": {
+      "date": "2027-01-01",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "source": "hackernews"
+    },
+    "dba379297197ce40": {
+      "date": "2027-01-01",
+      "title": "OoOpsie: A new project from Matt Godbolt",
+      "source": "hackernews"
+    },
+    "9462b29e5b7d5ec0": {
+      "date": "2027-01-01",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "source": "hackernews"
+    },
+    "669c764dcfef70b5": {
+      "date": "2027-01-01",
+      "title": "Chongqing on Cyberpunk 35mm",
+      "source": "hackernews"
+    },
+    "c810805a4bf13a5f": {
+      "date": "2027-01-01",
+      "title": "Public Domain Day 2027 in Literature",
+      "source": "hackernews"
+    },
+    "d5df63cad84eb9c4": {
+      "date": "2027-01-01",
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "source": "hackernews"
+    },
+    "2de11d48aec4dd9b": {
+      "date": "2027-01-01",
+      "title": "Fil-C's Legacy Capability Models",
+      "source": "hackernews"
+    },
+    "506f26a9ef764eb8": {
+      "date": "2027-01-01",
+      "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+      "source": "hackernews"
+    },
+    "da6453beefb6bcbf": {
+      "date": "2027-01-01",
+      "title": "Lucebox",
+      "source": "producthunt"
+    },
+    "061ad57cb38a2cdd": {
+      "date": "2027-01-01",
+      "title": "StarVessel",
+      "source": "producthunt"
+    },
+    "9a92b562a51f0c7d": {
+      "date": "2027-01-01",
+      "title": "DoTell",
+      "source": "producthunt"
+    },
+    "dcc241af77b57ecf": {
+      "date": "2027-01-01",
+      "title": "Omi TeamUp",
+      "source": "producthunt"
+    },
+    "febaa9bea9282664": {
+      "date": "2027-01-01",
+      "title": "Sturdy",
+      "source": "producthunt"
+    },
+    "0ebda4424cd57a90": {
+      "date": "2027-01-01",
+      "title": "6 New Year's Resolutions for a Developer Who Can't Slow Down",
+      "source": "devto"
+    },
+    "363c0be270defdc7": {
+      "date": "2027-01-01",
+      "title": "Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally",
+      "source": "devto"
+    },
+    "1a89803d7b1589e9": {
+      "date": "2027-01-01",
+      "title": "Pip and the Lantern Workshop: A Storybook Guide to AI Agent Factories",
+      "source": "devto"
+    },
+    "352347a3a568f147": {
+      "date": "2027-01-01",
+      "title": "My 2027 Goals: Better Side Projects, 10 Research Papers and Some Very Small Models",
+      "source": "devto"
+    },
+    "8de502dcdac45a4b": {
+      "date": "2027-01-01",
+      "title": "A Rust GPU Driver on a Google Cloud T4: Gemma 4 at the Speed of NVIDIA's Own",
       "source": "devto"
     }
   }
