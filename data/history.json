@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2027-01-02T08:55:44.668804",
+  "last_updated": "2027-01-02T11:42:43.963818",
   "sent_items": {
     "e682cf2128f55a64": {
       "date": "2026-12-03",
@@ -8821,6 +8821,51 @@
       "date": "2027-01-02",
       "title": "Code or timeline? Two ways to time a title card",
       "source": "devto"
+    },
+    "93b10dc6a973155b": {
+      "date": "2027-01-02",
+      "title": "Repertoire",
+      "source": "producthunt"
+    },
+    "0a47978ebbe335ee": {
+      "date": "2027-01-02",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "source": "hackernews"
+    },
+    "9a4db45e0787cffb": {
+      "date": "2027-01-02",
+      "title": "My 250-kilowatt home radar system",
+      "source": "hackernews"
+    },
+    "7fba3039deb8d457": {
+      "date": "2027-01-02",
+      "title": "I'm 53, I work all day, and my Bee projects don't have a finish line",
+      "source": "devto"
+    },
+    "e0c117f1dd01f059": {
+      "date": "2027-01-02",
+      "title": "Install Jenkins on EC2 Amazon Linux 2023 with User Data",
+      "source": "devto"
+    },
+    "d8a2269509b89690": {
+      "date": "2027-01-02",
+      "title": "anefzaoui / misterdownloadmanager",
+      "source": "github"
+    },
+    "e1c50167c671e17d": {
+      "date": "2027-01-02",
+      "title": "storytold / craft-anything",
+      "source": "github"
+    },
+    "8b56349f7e857961": {
+      "date": "2027-01-02",
+      "title": "stanfordnlp / dspy",
+      "source": "github"
+    },
+    "f510f2759acb2b45": {
+      "date": "2027-01-02",
+      "title": "monicahq / monica",
+      "source": "github"
     }
   }
 }
