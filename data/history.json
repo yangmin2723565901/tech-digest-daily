@@ -1,182 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2027-01-01T21:07:51.391185",
+  "last_updated": "2027-01-02T01:59:49.092442",
   "sent_items": {
-    "7f2ed0b99ea6d538": {
-      "date": "2026-12-02",
-      "title": "Warren Buffett has died",
-      "source": "hackernews"
-    },
-    "bce55fc7e6e646cc": {
-      "date": "2026-12-02",
-      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-      "source": "hackernews"
-    },
-    "33a6dfb488d8b3d1": {
-      "date": "2026-12-02",
-      "title": "The Moat Is Sinking",
-      "source": "hackernews"
-    },
-    "5cdfaf0b5561f10f": {
-      "date": "2026-12-02",
-      "title": "TrueDraft CAD",
-      "source": "producthunt"
-    },
-    "f47a7fd4ee7078d4": {
-      "date": "2026-12-02",
-      "title": "Aulopolis 2.0",
-      "source": "producthunt"
-    },
-    "42732129e22c59e7": {
-      "date": "2026-12-02",
-      "title": "Raybeam",
-      "source": "producthunt"
-    },
-    "0eb1552d24e89866": {
-      "date": "2026-12-02",
-      "title": "Xiaomi-Lens-0",
-      "source": "producthunt"
-    },
-    "390ce2ccc54b80cd": {
-      "date": "2026-12-02",
-      "title": "What to Make of the NSA Advisory",
-      "source": "hackernews"
-    },
-    "fec0ae7a209f5fa0": {
-      "date": "2026-12-02",
-      "title": "The end of freelance web development",
-      "source": "hackernews"
-    },
-    "ad37e15b29a03791": {
-      "date": "2026-12-02",
-      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "source": "hackernews"
-    },
-    "f2bf0bab508d930b": {
-      "date": "2026-12-02",
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "source": "hackernews"
-    },
-    "a72d3f2be6b38cca": {
-      "date": "2026-12-02",
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "source": "hackernews"
-    },
-    "adf518f62dbb8aec": {
-      "date": "2026-12-02",
-      "title": "Zig gets improved float parser/formatter",
-      "source": "hackernews"
-    },
-    "14636c9bc3144887": {
-      "date": "2026-12-02",
-      "title": "Subminute CI",
-      "source": "hackernews"
-    },
-    "868f1a3d36a8e9ce": {
-      "date": "2026-12-02",
-      "title": "Truss: A programming language optimized for agent-written software",
-      "source": "hackernews"
-    },
-    "e0f6a8cba4e2ead1": {
-      "date": "2026-12-02",
-      "title": "AI Adoption Is an Org Design Problem",
-      "source": "hackernews"
-    },
-    "b28f2c653960e97e": {
-      "date": "2026-12-02",
-      "title": "OpenSSH Post-Quantum Cryptography",
-      "source": "hackernews"
-    },
-    "da1be9aaae5c8000": {
-      "date": "2026-12-02",
-      "title": "Wellows 2.0",
-      "source": "producthunt"
-    },
-    "04197ad25a74f696": {
-      "date": "2026-12-02",
-      "title": "REA Cloud",
-      "source": "producthunt"
-    },
-    "a6146ee529b31588": {
-      "date": "2026-12-02",
-      "title": "Atelier by Drippy",
-      "source": "producthunt"
-    },
-    "fa2eb64c9b55a8aa": {
-      "date": "2026-12-02",
-      "title": "Phanera",
-      "source": "producthunt"
-    },
-    "0a8ff202eec25068": {
-      "date": "2026-12-02",
-      "title": "Ritemark",
-      "source": "producthunt"
-    },
-    "166d941ae0880a53": {
-      "date": "2026-12-02",
-      "title": "Rebound",
-      "source": "producthunt"
-    },
-    "e259658e2b631e63": {
-      "date": "2026-12-02",
-      "title": "jager.social",
-      "source": "producthunt"
-    },
-    "4509fa76e659ee8c": {
-      "date": "2026-12-02",
-      "title": "HobCrew",
-      "source": "producthunt"
-    },
-    "9f49e8adb0a3f9ae": {
-      "date": "2026-12-02",
-      "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
-      "source": "devto"
-    },
-    "f0a244bab546c946": {
-      "date": "2026-12-02",
-      "title": "Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught u",
-      "source": "devto"
-    },
-    "56093bb956d2d057": {
-      "date": "2026-12-02",
-      "title": "The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With Numbers You Can Check",
-      "source": "devto"
-    },
-    "03024c5c1e5317fd": {
-      "date": "2026-12-02",
-      "title": "I Provisioned My Keycloak Infrastructure With Terraform. Here’s What I’d Automate",
-      "source": "devto"
-    },
-    "336b4a2b97c7868a": {
-      "date": "2026-12-02",
-      "title": "Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?",
-      "source": "devto"
-    },
-    "361514c2e1cc1e96": {
-      "date": "2026-12-02",
-      "title": "Claude Code Sabotage: My engine ran 300x slower, every motion ballooned to 2,000 lines, and the logi",
-      "source": "devto"
-    },
-    "dd40838a95763f36": {
-      "date": "2026-12-02",
-      "title": "How a Small Team Ships Four Products: Our AI-Assisted Workflow, Start to Finish",
-      "source": "devto"
-    },
-    "35a9191d7e794aa6": {
-      "date": "2026-12-02",
-      "title": "Approved, but Locked Outside My Own House 🐝🔑",
-      "source": "devto"
-    },
-    "7c3c9f31bba035d2": {
-      "date": "2026-12-02",
-      "title": "Declarative WebMCP in React: Read the Form Before Updating State",
-      "source": "devto"
-    },
-    "b2d34f96fd44ca38": {
-      "date": "2026-12-02",
-      "title": "Does FastAPI's own code still pass the type checker it adopted?",
-      "source": "devto"
-    },
     "e682cf2128f55a64": {
       "date": "2026-12-03",
       "title": "NSA advises immediate transition to post-quantum cryptography",
@@ -8860,6 +8685,56 @@
     "8de502dcdac45a4b": {
       "date": "2027-01-01",
       "title": "A Rust GPU Driver on a Google Cloud T4: Gemma 4 at the Speed of NVIDIA's Own",
+      "source": "devto"
+    },
+    "9b210abefe04103d": {
+      "date": "2027-01-02",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "source": "hackernews"
+    },
+    "4a7648751ac9f7a4": {
+      "date": "2027-01-02",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "source": "hackernews"
+    },
+    "660a8e381488f64d": {
+      "date": "2027-01-02",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "source": "hackernews"
+    },
+    "565c76b3d090c8c2": {
+      "date": "2027-01-02",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "source": "hackernews"
+    },
+    "f9274fe5cb3418f4": {
+      "date": "2027-01-02",
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "source": "hackernews"
+    },
+    "e6e5ff6eed695f27": {
+      "date": "2027-01-02",
+      "title": "OpenAudible Has Been Discontinued",
+      "source": "hackernews"
+    },
+    "59625773368c9d96": {
+      "date": "2027-01-02",
+      "title": "Grumbo",
+      "source": "producthunt"
+    },
+    "128bbcf5ccfa0499": {
+      "date": "2027-01-02",
+      "title": "Spotyum",
+      "source": "producthunt"
+    },
+    "092a4ea092eef668": {
+      "date": "2027-01-02",
+      "title": "How to Read Python MLflow Expectations in TypeScript Without Losing false",
+      "source": "devto"
+    },
+    "2e41a49dca559ea5": {
+      "date": "2027-01-02",
+      "title": "Dev Opportunity Radar #32: $500K YC Funding, AI Safety Fellowship, Kaggle's $50K Agent Challenge",
       "source": "devto"
     }
   }
