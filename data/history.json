@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2027-01-02T11:42:43.963818",
+  "last_updated": "2027-01-02T15:57:30.192027",
   "sent_items": {
     "e682cf2128f55a64": {
       "date": "2026-12-03",
@@ -8866,6 +8866,61 @@
       "date": "2027-01-02",
       "title": "monicahq / monica",
       "source": "github"
+    },
+    "f13ba3dfffedb448": {
+      "date": "2027-01-02",
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "source": "hackernews"
+    },
+    "b91844f9299198f0": {
+      "date": "2027-01-02",
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "source": "hackernews"
+    },
+    "310f998889da5d9f": {
+      "date": "2027-01-02",
+      "title": "Greece becomes first EU country to ban social media for children under 15",
+      "source": "hackernews"
+    },
+    "efadf4dfb5b94b5e": {
+      "date": "2027-01-02",
+      "title": "Toronto Subway (Typeface)",
+      "source": "hackernews"
+    },
+    "90b92e9e68ca8615": {
+      "date": "2027-01-02",
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
+      "source": "hackernews"
+    },
+    "d64d2c5904717d1f": {
+      "date": "2027-01-02",
+      "title": "The Death of the Screen, for the Better",
+      "source": "hackernews"
+    },
+    "7c4a65f535a632d1": {
+      "date": "2027-01-02",
+      "title": "CP/M 2.2 on Physical Hardware",
+      "source": "hackernews"
+    },
+    "de35275e4db99280": {
+      "date": "2027-01-02",
+      "title": "I audited DEV.to's Accessibility (And found a 240 HP Boss)",
+      "source": "devto"
+    },
+    "7134888328667957": {
+      "date": "2027-01-02",
+      "title": "Why my container ignored the shutdown signal I sent it",
+      "source": "devto"
+    },
+    "53c481a599e61ba7": {
+      "date": "2027-01-02",
+      "title": "Giving the Sofia transit app an API, and what App Platform's edge did with it",
+      "source": "devto"
+    },
+    "00b3e063f04cebe3": {
+      "date": "2027-01-02",
+      "title": "A Glance At 2026",
+      "source": "devto"
     }
   }
 }
