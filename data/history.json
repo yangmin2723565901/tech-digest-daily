@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2027-01-02T01:59:49.092442",
+  "last_updated": "2027-01-02T08:55:44.668804",
   "sent_items": {
     "e682cf2128f55a64": {
       "date": "2026-12-03",
@@ -8735,6 +8735,91 @@
     "2e41a49dca559ea5": {
       "date": "2027-01-02",
       "title": "Dev Opportunity Radar #32: $500K YC Funding, AI Safety Fellowship, Kaggle's $50K Agent Challenge",
+      "source": "devto"
+    },
+    "bb5d90a91c377a74": {
+      "date": "2027-01-02",
+      "title": "Stewart Brand has died",
+      "source": "hackernews"
+    },
+    "20a19a1c8daf04f2": {
+      "date": "2027-01-02",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "source": "hackernews"
+    },
+    "f28c1c57dd89b394": {
+      "date": "2027-01-02",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "source": "hackernews"
+    },
+    "7e7a2c64d8c90434": {
+      "date": "2027-01-02",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "source": "hackernews"
+    },
+    "0aca0df5bb9a8613": {
+      "date": "2027-01-02",
+      "title": "3D printing: How we print our own server parts",
+      "source": "hackernews"
+    },
+    "f799454ba87305d6": {
+      "date": "2027-01-02",
+      "title": "How many hours does it take to make a friend?",
+      "source": "hackernews"
+    },
+    "0b18c9558c70480b": {
+      "date": "2027-01-02",
+      "title": "Spotter",
+      "source": "producthunt"
+    },
+    "f64ac1bf2dbd688e": {
+      "date": "2027-01-02",
+      "title": "Fluid",
+      "source": "producthunt"
+    },
+    "0d2cdb7d96315314": {
+      "date": "2027-01-02",
+      "title": "Lusor",
+      "source": "producthunt"
+    },
+    "de9040af264f2f4f": {
+      "date": "2027-01-02",
+      "title": "Timbrel",
+      "source": "producthunt"
+    },
+    "6f3b0f3b4ba83dfe": {
+      "date": "2027-01-02",
+      "title": "TypeKite",
+      "source": "producthunt"
+    },
+    "cc5f46ccf9690212": {
+      "date": "2027-01-02",
+      "title": "Memo",
+      "source": "producthunt"
+    },
+    "96791272d71a1372": {
+      "date": "2027-01-02",
+      "title": "Pastry",
+      "source": "producthunt"
+    },
+    "9c984c8333d6f7f1": {
+      "date": "2027-01-02",
+      "title": "iClare Mail",
+      "source": "producthunt"
+    },
+    "3f996196a8d403d1": {
+      "date": "2027-01-02",
+      "title": "I added a \"Pause Log\" button to my debug overlay, because I couldn't read my own logs",
+      "source": "devto"
+    },
+    "8d9bb8e9fe6e7aa4": {
+      "date": "2027-01-02",
+      "title": "OpenAI Codex: From Sequential to Parallel Software Engineering",
+      "source": "devto"
+    },
+    "d4909714094469ec": {
+      "date": "2027-01-02",
+      "title": "Code or timeline? Two ways to time a title card",
       "source": "devto"
     }
   }
